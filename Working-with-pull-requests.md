@@ -1,13 +1,12 @@
-## Use of pull requests within the deegree repositories
+## Use of pull requests within the deegree project
 
-With GitHub, we have a lot more freedom to decide what should be added to deegree and what not. To make best use of this facility (see eg. https://help.github.com/articles/fork-a-repo) we use the following procedure.
+To make best use of GitHub's pull request facility (see eg. https://help.github.com/articles/fork-a-repo) we use the following procedure:
 
-* no major changes happen in the main deegree3 repository in the deegree group directly
-* documentation changes/minor bugfixes are allowed (do we still want this?)
-* every contributor is invited to fork the project on GitHub (possibly on a per organisation basis, but personal forks are of course also welcome)
-* every contribution should be prepared as a pull request: https://help.github.com/articles/using-pull-requests
-* every two weeks the TMC goes (quickly...) over the pull requests and decides if it goes into the main branch or not
-* everybody is invited to join the TMC meetings (IRC channel #deegree on freenode) to talk about the pull requests, especially the actual implementers!
+* No major changes happen in the main repositories of the deegree group directly
+* Everybody is invited to fork the deegree repositories on GitHub (possibly on a per organisation basis, but personal forks are of course also welcome)
+* Every contribution should be prepared as a pull request: https://help.github.com/articles/using-pull-requests
+* Every two weeks the TMC goes over the pull requests and decides if it goes into the main repository or not
+* Everybody is invited to join the TMC meetings (IRC channel #deegree on freenode) to talk about the pull requests, especially the actual implementers!
 
 As noted on https://help.github.com/articles/using-pull-requests, we think that this follows the best practices for OpenSource projects.
 
