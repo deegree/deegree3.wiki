@@ -4,5 +4,5 @@
 * [Downloading deegree artifacts] (http://repo.deegree.org/)
 * [Reporting bugs and feature request] (http://tracker.deegree.org/)
 * [Coding Guidelines] (https://wiki.deegree.org/deegreeWiki/deegree3/CodingPractices)
-* Working with [pull requests](wiki/PullRequests)
+* Working with [pull requests](wiki/Working-with-pull-requests)
 * [Contributor guidelines] (http://wiki.deegree.org/deegreeWiki/deegreeCommitterGuidelines)
