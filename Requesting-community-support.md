@@ -1,4 +1,4 @@
-If you encounter problems configuring deegree or are unsure, whether the behaviour you observe is a bug, please post your question to one of the deegree mailing lists:
+If you encounter problems configuring deegree-webservices or are unsure, whether the behaviour you observe is a bug, please post your question to one of the deegree mailing lists:
 
 * deegree-users (http://lists.sourceforge.net/lists/listinfo/deegree-users)
 * deegree-devel (http://lists.sourceforge.net/lists/listinfo/deegree-devel)
