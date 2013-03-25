@@ -38,3 +38,5 @@ A couple of modules I'm not sure about:
 
 * `deegree-processprovider-sextante` - should we keep it? It pulls a lot of dependencies and is not maintained.
 * `deegree-featurestore-geocouch` - as long as there's no interest from the community, we should move this to `uncoupled`
+
+I'd propose to move these modules to `uncoupled` and add a proper building process there, then fix the dependency versions to the other deegree modules to `3.2.0`.
