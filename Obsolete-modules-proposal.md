@@ -23,7 +23,7 @@ Anybody knows the state of the `deegree-mdeditor`?
 
 ### Modules to be moved to `uncoupled`
 
-The following modules are marked as unmaintained in the [stability status page](http://buildserver.deegree.org/job/deegree3-site/site/module-stability-status.html) and should be `uncoupled` IMHO:
+The following modules are marked as unmaintained in the [stability status page](http://apidoc.deegree.org/3.2.0/module-stability-status.html) and should be `uncoupled` IMHO:
 
 * `deegree-api-examples`
 * `deegree-core-3d`
