@@ -7,3 +7,4 @@
 * [Coding Guidelines] (https://wiki.deegree.org/deegreeWiki/deegree3/CodingPractices)
 * Working with [pull requests](wiki/Working-with-pull-requests)
 * [Contributor guidelines] (http://wiki.deegree.org/deegreeWiki/deegreeCommitterGuidelines)
+* [Obsolete modules proposal](wiki/Obsolete-modules-proposal)
