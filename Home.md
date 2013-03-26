@@ -8,3 +8,4 @@
 * Working with [pull requests](wiki/Working-with-pull-requests)
 * [Contributor guidelines] (http://wiki.deegree.org/deegreeWiki/deegreeCommitterGuidelines)
 * [Obsolete modules proposal](wiki/Obsolete-modules-proposal)
+* [Jenkins CI] (http://buildserver.deegree.org) and [Maven site of current nightly build] (http://buildserver.deegree.org/job/deegree3-site/site/)
