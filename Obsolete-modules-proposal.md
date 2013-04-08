@@ -1,3 +1,9 @@
+## Implemented change
+
+The changes are implemented in pull request https://github.com/deegree/deegree3/pull/94 , except that the 3D modules have not been moved as discussed in the TMC. The unmaintained modules are now in `uncoupled/orphaned-after-3.2/`. There is a root `pom.xml` which can be used to build all these, and the versions have all been set to `3.2.0`.
+
+Here's a copy of the original proposal:
+
 This is a discussion page to discuss how we can clean up the deegree modules a little bit.
 
 ## Current situation:
