@@ -30,6 +30,39 @@ The workspace is tightly bound to the XML formats which are used to configure re
 
 ## Basic workspace concepts
 
+### Resources
+
+So, let's have a look at the basics. The workspace revolves around _resources_. A resource is an instance of a specific class of object deegree works with. Example: a feature store is a resource, a WFS is a resource, a layer is a resource, a JDBC connection is a resource.
+
+Resources are grouped together by their _type_. So all feature stores are in a group, all services are in a group, all layers, all JDBC connections etc. The workspace is responsible to manage these resources, and provide access to them.
+
+### The workspace
+
+The workspace manages resources, and provides access to them. That means that the lifecycle of resources is controlled by the workspace.
+
+Typically your interaction with the workspace will be to initialize it, and to access resources contained within.
+
+Resources are identified by `ResourceIdentifier` objects. This is a two part or _qualified_ identifier, consisting of a string ID (usually the basename of the `.xml` configuration file) and a provider class.
+
+We'll have a look at the provider classes later.
+
+### The lifecycle
+
+In order to understand how the workspace works internally, you'll need to understand the lifecycle a resource goes through. We've got a couple of phases:
+
+* scanning
+* preparing
+* building
+* initializing
+
+In the scanning phase, the workspace _finds_ resources. This results in a bunch of `ResourceMetadata` objects. These metadata objects are uninitialized.
+
+In the preparing phase, which operates on `ResourceMetadata` objects, the resources determine what they need to be built. This includes finding out what other resources they depend on. This results in the `ResourceMetadata` to be initialized, and a bunch of `ResourceBuilder` objects. After this phase the `ResourceMetadata` can be sorted, taking into account their dependencies.
+
+In the building phase, the `ResourceBuilder` objects are used actually build `Resource` objects, the result is a bunch of uninitialized `Resource` objects.
+
+In the initialization phase, the `Resource` objects are being initialized. After this, they can be properly used.
+
 ## How to work with the workspace
 
 ### How to implement a new resource type
