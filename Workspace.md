@@ -102,16 +102,23 @@ To implement a new resource type, it's generally advisable to have a look at exi
 
 In order to make life simple, just extend the `DefaultResourceManager`. Add a default constructor, in which you call the super constructor like this:
 
-`
-public class MyResourceManager extends DefaultResourceManager<MyResource> {
+    public class MyResourceManager extends DefaultResourceManager<MyResource> {
 
-  public MyResourceManager() {
-        super( new DefaultResourceManagerMetadata<MyResource>( MyResourceProvider.class, "my resources",
+      public MyResourceManager() {
+            super( new DefaultResourceManagerMetadata<MyResource>( MyResourceProvider.class, "my resources",
                                                                  "datasources/myresources" ) );
-  }
+      }
 
-}
-`
+    }
+
+Extend the `AbstractResourceProvider` to have the marker provider class:
+
+    public abstract class MyResourceProvider extends AbstractResourceProvider<MyResource> {
+    }
+
+Then don't forget to add a `META-INF/services/org.deegree.workspace.ResourceManager` file containing your fully qualified `ResourceManager` class name.
+
+That's all you need! If you have implementations of your resource provider on the class path, they'll get loaded automatically, and any resources your provider wants to handle will be initialzed automatically.
 
 ### How to implement a new resource
 
