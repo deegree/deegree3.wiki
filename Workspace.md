@@ -63,8 +63,55 @@ In the building phase, the `ResourceBuilder` objects are used actually build `Re
 
 In the initialization phase, the `Resource` objects are being initialized. After this, they can be properly used.
 
+### The bigger picture
+
+This section introduces a couple of interfaces, and explains what implementations are responsible for.
+
+Some interfaces have been introduced above in the lifecycle section.
+
+`ResourceLocation` objects are an abstraction of where the configuration files live. Instead of `URL` or `File` objects they are used to obtain the actual configuration file content. This allows for other implementations that eg. pull the files off the net or so.
+
+`ResourceManager` objects are responsible for initially creating `ResourceMetadata` objects during the scanning phase, and for knowing which `ResourceProvider` implementations are available.
+
+`ResourceProvider` objects are used by the manager to actually create a `ResourceMetadata` object for a resource. For each type of resource, there must be an abstract class or interface that all concrete providers implement. This serves as an SPI extension point (so the resource manager knows who can create metadata objects for a given location). The abstract `ResourceProvider` for a specific type of resource is also used to qualify the `ResourceIdentfier` objects. While the providers are usually not very big, they're still very central to how the workspace works.
+
 ## How to work with the workspace
+
+This section describes how you can work with the workspace. The first subsection shows how you can work with resources. The second subsection describes how a new resource _type_ can be implemented, the third subsection describes how a new resource can be implemented.
+
+### Working with resources
+
+First, you'll need a workspace:
+
+`Workspace workspace = new DefaultWorkspace( "/path/to/workspace" );`
+
+Then you'll need to initialize the resources:
+
+`workspace.initAll();`
+
+Now you're ready to go:
+
+`FeatureStore fs = workspace.getResource( NewFeatureStoreManager.class, "myfeature" );`
+`ConnectionProvider prov = workspace.getResource( ConnectionProviderProvider.class, "postgresonsecundum" );`
+
+As you can see, the workspace doesn't explicitly want a `ResourceIdentifier`, but still requests the two identifier parts. Just give him the base provider class of the resource you'd like, and the actual ID.
 
 ### How to implement a new resource type
 
+To implement a new resource type, it's generally advisable to have a look at existing code. For a new resource type, you typically need two classes, a new `ResourceManager` and a new abstract `ResourceProvider`.
+
+In order to make life simple, just extend the `DefaultResourceManager`. Add a default constructor, in which you call the super constructor like this:
+
+`
+public class MyResourceManager extends DefaultResourceManager<MyResource> {
+
+  public MyResourceManager() {
+        super( new DefaultResourceManagerMetadata<MyResource>( MyResourceProvider.class, "my resources",
+                                                                 "datasources/myresources" ) );
+  }
+
+}
+`
+
 ### How to implement a new resource
+
