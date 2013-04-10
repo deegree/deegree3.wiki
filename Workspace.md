@@ -116,9 +116,28 @@ Extend the `AbstractResourceProvider` to have the marker provider class:
     public abstract class MyResourceProvider extends AbstractResourceProvider<MyResource> {
     }
 
+Don't forget to actually add your `Resource` interface:
+
+    public interface MyResource extends Resource {
+      // add fancy methods
+    }
+
 Then don't forget to add a `META-INF/services/org.deegree.workspace.ResourceManager` file containing your fully qualified `ResourceManager` class name.
 
 That's all you need! If you have implementations of your resource provider on the class path, they'll get loaded automatically, and any resources your provider wants to handle will be initialzed automatically.
 
 ### How to implement a new resource
 
+To implement a new resource, it's advisable to browse through existing implementations of the same resource.
+
+You typically need at least four new classes for a new implementation.
+
+The first is the implementation of your `ResourceProvider`. This should be easy enough. When implementing `#createFromLocation` you'll notice that you'll need a `ResourceMetadata` implementation. There's really not much besides the metadata instantiation that usually needs to be done here.
+
+The `ResourceMetadata` implementation should also not provide a lot of trouble. The only thing to keep in mind is that you'll need to figure out the dependencies of your resource during `#prepare`. In order to make life easy, just extend the `AbstractResourceMetadata` class, just add your dependencies to the `dependencies` field.
+
+While implementing `#prepare`, you'll realize you also need a `ResourceBuilder`. At this stage, you'll probably still have the JAXB parsed configuration object. The idea is that you deconstruct the JAXB stuff and construct a proper `Resource` object during `#build`. Make sure you pass the `ResourceMetadata` object to the resource.
+
+Last but not least, of course you'll need a `Resource` implementation. What that means exactly, is up to you of course. Just make sure the `#getMetadata` returns the proper metadata object (passed down during initialization), and you clean up after yourself in `#destroy`.
+
+Don't forget to add a `META-INF/services/my.resource.provider.package.MyResourceProvider` with your provider fully qualified class name in it!
