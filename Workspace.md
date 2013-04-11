@@ -96,32 +96,30 @@ Now you're ready to go:
 
 As you can see, the workspace doesn't explicitly want a `ResourceIdentifier`, but still requests the two identifier parts. Just give him the base provider class of the resource you'd like, and the actual ID.
 
-### How to implement a new resource (e.g. a new type of feature store or a new OGC web service)
+### How to implement a new resource (e.g. a new feature store or a new OGC web service)
 
-To implement a new resource, it's advisable to browse through existing implementations of the same resource, e.g. if you want to implement a new feature store, check out the SimpleSQLFeatureStore implementation.
+To implement a new resource, it's advisable to browse through existing implementations of the same resource, e.g. if you want to implement a new feature store, check out the SimpleSQLFeatureStore implementation (module deegree-featurestore-simplesql).
 
-You typically need at least four new classes to implement a new resource:
+You typically need at least four new classes to implement a new resource that automatically plugs into the workspace:
 
 1. A `ResourceProvider` implementation: Invoked by the `Workspace` to create `ResourceMetadata` objects
 1. A `ResourceMetadata` implementation: Provides information on the required dependencies (depending on the configuration)
 1. A `ResourceBuilder` for the new `Resource`: Creates a `Resource` instances from a JAXB object (the XML configuration)
 1. The actual `Resource` class that implements the respective `Resource` subinterface (e.g. FeatureStore)
 
-The first is the implementation of your `ResourceProvider`. This should be easy enough. When implementing `#createFromLocation` you'll notice that you'll need a `ResourceMetadata` implementation. There's really not much besides the metadata instantiation that usually needs to be done here.
+The first is the implementation of your `ResourceProvider`. This should be easy enough. When implementing `#createFromLocation` you'll notice that you'll need a `ResourceMetadata` implementation. There's really not much besides the metadata instantiation that needs to be done here. Don't forget to add file `META-INF/services/my.resource.provider.package.MyResourceProvider` with the fully qualified class name of the provider in it (the workspace learns about available providers using the classic Java SPI mechanism).
 
-The `ResourceMetadata` implementation should also not provide a lot of trouble. The only thing to keep in mind is that you'll need to figure out the dependencies of your resource during `#prepare`. In order to make life easy, just extend the `AbstractResourceMetadata` class, just add your dependencies to the `dependencies` field.
+The `ResourceMetadata` implementation should also not provide a lot of trouble. The only thing to keep in mind is that you'll need to figure out the dependencies of your resource during `#prepare`. In order to make life easy, just extend the `AbstractResourceMetadata` class and add your dependencies to the `dependencies` field.
 
 While implementing `#prepare`, you'll realize you also need a `ResourceBuilder`. At this stage, you'll probably still have the JAXB parsed configuration object. The idea is that you deconstruct the JAXB stuff and construct a proper `Resource` object during `#build`. Make sure you pass the `ResourceMetadata` object to the resource.
 
-Last but not least, of course you'll need a `Resource` implementation. What that means exactly, is up to you of course. Just make sure the `#getMetadata` returns the proper metadata object (passed down during initialization), and you clean up after yourself in `#destroy`.
+Last but not least, of course you'll need a `Resource` implementation. What that means exactly, is defined by the respective resource type (e.g. `FeatureStore`) and your concrete implementation. Just make sure the `#getMetadata` returns the proper metadata object (passed down during initialization), and you clean up after yourself in `#destroy`.
 
-Don't forget to add a `META-INF/services/my.resource.provider.package.MyResourceProvider` with your provider fully qualified class name in it!
-
-### How to implement a new resource type (e.g. a new kind of data access)
+### How to implement a new resource type (e.g. a new kind of datastore)
 
 To implement a new resource type, it's generally advisable to have a look at existing code. For a new resource type, you typically need two classes, a new `ResourceManager` and a new abstract `ResourceProvider`.
 
-In order to make life simple, just extend the `DefaultResourceManager`. Add a default constructor, in which you call the super constructor like this:
+In order to make life simple, just extend `DefaultResourceManager`. Add a default constructor, in which you call the super constructor like this:
 
     public class MyResourceManager extends DefaultResourceManager<MyResource> {
 
@@ -143,6 +141,6 @@ Don't forget to actually add your `Resource` interface:
       // add fancy methods
     }
 
-Then don't forget to add a `META-INF/services/org.deegree.workspace.ResourceManager` file containing your fully qualified `ResourceManager` class name.
+Then don't forget to add a `META-INF/services/org.deegree.workspace.ResourceManager` file containing your fully qualified `ResourceManager` class name (the workspace finds out about resource types via Java SPI).
 
-That's all you need! If you have implementations of your resource provider on the class path, they'll get loaded automatically, and any resources your provider wants to handle will be initialzed automatically.
+That's all you need! If you have implementations of your resource provider on the class path, they'll get loaded automatically, and any resources your provider wants to handle will be initialized automatically.
