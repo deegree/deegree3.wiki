@@ -98,14 +98,14 @@ As you can see, the workspace doesn't explicitly want a `ResourceIdentifier`, bu
 
 ### How to implement a new resource (e.g. a new type of feature store or a new OGC web service)
 
-To implement a new resource, it's advisable to browse through existing implementations of the same resource, e.g. if you want to implement a new feature store, check out the SQLFeatureStore implementation.
+To implement a new resource, it's advisable to browse through existing implementations of the same resource, e.g. if you want to implement a new feature store, check out the SimpleSQLFeatureStore implementation.
 
 You typically need at least four new classes to implement a new resource:
 
-1. The actual `Resource` class
-1. A `ResourceBuilder` for the new `Resource`: Creates a `Resource` instances from a configuration
-1. A `ResourceProvider` implementation: 
-1. A `ResourceMetadata` implementation: 
+1. A `ResourceProvider` implementation: Creates `ResourceMetadata` objects
+1. A `ResourceMetadata` implementation: Provides information on the required dependencies (depending on the configuration)
+1. A `ResourceBuilder` for the new `Resource`: Creates a `Resource` instances from a JAXB object (the XML configuration)
+1. The actual `Resource` class that implements the respective `Resource` subinterface (e.g. FeatureStore)
 
 The first is the implementation of your `ResourceProvider`. This should be easy enough. When implementing `#createFromLocation` you'll notice that you'll need a `ResourceMetadata` implementation. There's really not much besides the metadata instantiation that usually needs to be done here.
 
