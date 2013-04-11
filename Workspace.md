@@ -102,7 +102,7 @@ To implement a new resource, it's advisable to browse through existing implement
 
 You typically need at least four new classes to implement a new resource:
 
-1. A `ResourceProvider` implementation: Creates `ResourceMetadata` objects
+1. A `ResourceProvider` implementation: Invoked by the `Workspace` to create `ResourceMetadata` objects
 1. A `ResourceMetadata` implementation: Provides information on the required dependencies (depending on the configuration)
 1. A `ResourceBuilder` for the new `Resource`: Creates a `Resource` instances from a JAXB object (the XML configuration)
 1. The actual `Resource` class that implements the respective `Resource` subinterface (e.g. FeatureStore)
