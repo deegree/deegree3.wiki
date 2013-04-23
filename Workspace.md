@@ -79,6 +79,8 @@ Some interfaces have been introduced above in the lifecycle section.
 
 This section describes how you can work with the workspace. The first subsection shows how you can work with resources. The second subsection describes how a new resource _type_ can be implemented, the third subsection describes how a new resource can be implemented.
 
+If you're looking for random bits check out the `WorkspaceUtils` class (in the `org.deegree.workspace` package). While it contains some useful shortcut methods to achieve simple tasks, its code also demonstrates how to manually work with the workspace.
+
 ### Working with resources
 
 First, you'll need a workspace:
