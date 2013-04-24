@@ -123,25 +123,31 @@ To implement a new resource type, it's generally advisable to have a look at exi
 
 In order to make life simple, just extend `DefaultResourceManager`. Add a default constructor, in which you call the super constructor like this:
 
-    public class MyResourceManager extends DefaultResourceManager<MyResource> {
+```java
+public class MyResourceManager extends DefaultResourceManager<MyResource> {
 
-      public MyResourceManager() {
-            super( new DefaultResourceManagerMetadata<MyResource>( MyResourceProvider.class, "my resources",
-                                                                 "datasources/myresources" ) );
-      }
+  public MyResourceManager() {
+        super( new DefaultResourceManagerMetadata<MyResource>( MyResourceProvider.class, "my resources",
+                                                               "datasources/myresources" ) );
+  }
 
-    }
+}
+```
 
 Extend the `AbstractResourceProvider` to have the marker provider class:
 
-    public abstract class MyResourceProvider extends AbstractResourceProvider<MyResource> {
-    }
+```java
+public abstract class MyResourceProvider extends AbstractResourceProvider<MyResource> {
+}
+```
 
 Don't forget to actually add your `Resource` interface:
 
-    public interface MyResource extends Resource {
-      // add fancy methods
-    }
+```java
+public interface MyResource extends Resource {
+  // add fancy methods
+}
+```
 
 Then don't forget to add a `META-INF/services/org.deegree.workspace.ResourceManager` file containing your fully qualified `ResourceManager` class name (the workspace finds out about resource types via Java SPI).
 
