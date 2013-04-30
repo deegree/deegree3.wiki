@@ -18,13 +18,13 @@ You'll probably want to fork the deegree3 repository and clone your fork instead
 
 # Choosing the version to build
 
-Now, change to the ```deegree3``` directory and check out the version that you want to build, e.g.
+Now, change to the ``deegree3`` directory and check out the version that you want to build, e.g.
 
 ```bash
 git checkout deegree-3.2.2
 ```
 
-Note: Use ```git checkout master``` to get the latest development version. Use ``git tag`` to find out all tags (versions) that can be checked out.
+Note: Use ``git checkout master`` to get the latest development version. Use ``git tag`` to find out all tags (versions) that can be checked out.
 
 # Invoking Maven
 
@@ -34,7 +34,7 @@ Invoke Maven to start the build process:
 mvn install
 ```
 
-This will build deegree-webservices and all dependent deegree3 modules. You can find the deegree-webservices artifacts in ```deegree-services/deegree-webservices/target```.
+This will build deegree-webservices and all dependent deegree3 modules. You can find the deegree-webservices artifacts in ``deegree-services/deegree-webservices/target``.
 
 # List of Maven profiles
 
@@ -48,7 +48,7 @@ to enable support for Oracle Spatial and Microsoft SQL Server.
 
 Here's a full list of available Maven profiles:
 
-* handbook
-* integration-tests:
-* mssql:
-* oracle:
+* handbook: builds the deegree webservices handbook
+* integration-tests: runs integration tests (these take a couple of minutes)
+* mssql: builds the MSSQL Server SQL dialect
+* oracle: builds the Oracle SQL dialect
