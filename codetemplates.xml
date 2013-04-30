@@ -14,7 +14,7 @@
  */</template><template autoinsert="true" context="methodcomment_context" deleted="false" description="Comment for non-overriding methods" enabled="true" id="org.eclipse.jdt.ui.text.codetemplates.methodcomment" name="methodcomment">/**
  * ${tags}
  */</template><template autoinsert="false" context="typecomment_context" deleted="false" description="Comment for created types" enabled="true" id="org.eclipse.jdt.ui.text.codetemplates.typecomment" name="typecomment">/**
- * TODO add class documentation here
+ * This class is responsible for these things.
  * 
  * @author &lt;a href="mailto:schmitz@occamlabs.de"&gt;Andreas Schmitz&lt;/a&gt;
  *
