@@ -34,7 +34,7 @@ mvn install
 
 This will build deegree-webservices and all dependent deegree3 modules. You can find the deegree-webservices artifacts in ```deegree-services/deegree-webservices/target```.
 
-# Profiles
+# List of Maven profiles
 
 The are several Maven profiles available to modify the build process, e.g. use
 
