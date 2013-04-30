@@ -1,4 +1,4 @@
-This page describes how to build deegree3 from the commmand line.
+This page describes how to build deegree3 from the command line.
 
 # System requirements
 
