@@ -1,12 +1,12 @@
-## Source code formatting in eclipse
+## Source code formatting in Eclipse
 
-In case you're using the deegree maven plugin, your eclipse can be automatically configured to use the deegree formatter. See https://github.com/deegree/deegree-maven-plugin/wiki/EclipseMojo or https://github.com/deegree/deegree-maven-plugin/wiki/EclipseProjectLinkerMojo to see how that's done.
+Contributors should use the official conventions for formatting source code. You can download the offical deegree formatter settings for Eclipse here: https://raw.github.com/wiki/deegree/deegree3/formatter.xml
 
-You can also import the formatter manually, download the https://raw.github.com/wiki/deegree/deegree3/formatter.xml .
+Note that you can automatically apply the formatter settings to your Eclipe workspace, by using the deegree maven plugin. See https://github.com/deegree/deegree-maven-plugin/wiki/EclipseMojo or https://github.com/deegree/deegree-maven-plugin/wiki/EclipseProjectLinkerMojo.
 
 ## File headers
 
-I'd like to propose an adapted file header. Download https://raw.github.com/wiki/deegree/deegree3/codetemplates.xml for easy eclipse import (includes the class headers).
+I'd like to propose an adapted file header. Download https://raw.github.com/wiki/deegree/deegree3/codetemplates.xml for easy Eclipse import (includes class headers).
 
 See it here:
 
