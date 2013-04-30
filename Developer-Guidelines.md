@@ -6,7 +6,7 @@ Note that you can automatically apply the formatter settings to your Eclipe work
 
 ## File headers
 
-I'd like to propose an adapted file header. Download https://raw.github.com/wiki/deegree/deegree3/codetemplates.xml for easy Eclipse import (includes class headers).
+This is the header to use for new java files. Download https://raw.github.com/wiki/deegree/deegree3/codetemplates.xml for easy Eclipse import (includes class headers).
 
 See it here:
 
@@ -42,7 +42,7 @@ See it here:
 
 ## Class headers
 
-I propose the removal of the obsolete svn replacement tags for class headers.
+This is the template to be used for class javadocs.
 
 Download https://raw.github.com/wiki/deegree/deegree3/codetemplates.xml for easy eclipse import (includes the file headers).
 
@@ -50,7 +50,7 @@ See an example here:
 
 ```java
 /**
- * TODO add class documentation here
+ * This class is responsible for these things.
  * 
  * @author <a href="mailto:schmitz@occamlabs.de">Andreas Schmitz</a>
  *
