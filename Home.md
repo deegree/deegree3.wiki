@@ -6,6 +6,6 @@
 * [Jenkins CI] (http://buildserver.deegree.org) and [Maven site of current nightly build] (http://buildserver.deegree.org/job/deegree3-site/site/)
 * [Building deegree3] (https://wiki.deegree.org/deegreeWiki/deegree3/BuildProcess)
 * [Coding Guidelines] (https://wiki.deegree.org/deegreeWiki/deegree3/CodingPractices)
-* Working with [pull requests](wiki/Working-with-pull-requests)
 * [Contributor guidelines] (http://wiki.deegree.org/deegreeWiki/deegreeCommitterGuidelines)
 * [Developer documentation] (wiki/Developer-documentation)
+* Working with [pull requests] (wiki/Working-with-pull-requests)
