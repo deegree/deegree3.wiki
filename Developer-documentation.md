@@ -3,3 +3,5 @@ This page is meant to be the central starting point for developer documentation 
 Most of the existing developer documentation is rather outdated, and can be found in the old wiki.
 
 To start with, I'll describe the concepts of my [new workspace] (Workspace) implementation.
+
+If you'd like to work on deegree, please read the [developer guidelines] (DeveloperGuidelines).
