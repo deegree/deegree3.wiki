@@ -53,5 +53,7 @@ See an example here:
  * TODO add class documentation here
  * 
  * @author <a href="mailto:schmitz@occamlabs.de">Andreas Schmitz</a>
+ *
+ * @since 3.2
  */
 ```
