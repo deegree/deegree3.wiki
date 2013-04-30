@@ -4,4 +4,4 @@ Most of the existing developer documentation is rather outdated, and can be foun
 
 To start with, I'll describe the concepts of my [new workspace] (Workspace) implementation.
 
-If you'd like to work on deegree, please read the [developer guidelines] (DeveloperGuidelines).
+If you'd like to work on deegree, please read the [developer guidelines] (Developer-Guidelines).
