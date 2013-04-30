@@ -1,3 +1,5 @@
+This page describes how to build deegree3 from the commmand line.
+
 # System requirements
 
 * Compatible JDK (OpenJDK 7, Oracle Java 7 or Oracle Java 6)
