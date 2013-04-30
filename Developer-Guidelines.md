@@ -42,6 +42,8 @@ See it here:
 
 ## Class headers
 
+I propose the removal of the obsolete svn replacement tags for class headers.
+
 Download https://raw.github.com/wiki/deegree/deegree3/codetemplates.xml for easy eclipse import (includes the file headers).
 
 See an example here:
