@@ -1,10 +1,15 @@
+Not all information has been transferred from the old wiki yet. Please see:
+
+* [Coding Guidelines (partially outdated)] (https://wiki.deegree.org/deegreeWiki/deegree3/CodingPractices)
+* [Contributor guidelines (partially outdated)] (http://wiki.deegree.org/deegreeWiki/deegreeCommitterGuidelines)
+
 ## Source code formatting in Eclipse
 
 Contributors should use the official conventions for formatting source code. You can download the offical deegree formatter settings for Eclipse here: https://raw.github.com/wiki/deegree/deegree3/formatter.xml
 
 Note that you can automatically apply the formatter settings to your Eclipe workspace, by using the deegree maven plugin. See https://github.com/deegree/deegree-maven-plugin/wiki/EclipseMojo or https://github.com/deegree/deegree-maven-plugin/wiki/EclipseProjectLinkerMojo.
 
-## File headers
+## Java file headers
 
 This is the header to use for new java files. Download https://raw.github.com/wiki/deegree/deegree3/codetemplates.xml for easy Eclipse import (includes class headers).
 
@@ -40,7 +45,7 @@ See it here:
 ----------------------------------------------------------------------------*/
 ```
 
-## Class headers
+## Javadoc class headers
 
 This is the template to be used for class javadocs.
 
