@@ -54,6 +54,6 @@ See an example here:
  * 
  * @author <a href="mailto:schmitz@occamlabs.de">Andreas Schmitz</a>
  *
- * @since 3.2
+ * @since 3.3
  */
 ```
