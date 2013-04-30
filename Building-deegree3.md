@@ -1,13 +1,30 @@
-
 # System requirements
+
+* Compatible JDK (OpenJDK 7, Oracle Java 7 or Oracle Java 6)
+* Apache Maven 3 or better
+* Git
 
 # Cloning the deegree3 repository
 
+First, you will need to clone the deegree3 repository. On the command line, change to a suitable directory and enter:
+
+```bash
+git clone git://github.com/deegree/deegree3.git
+```
+
 # Choosing the version to build
+
+Now, change to the ```deegree3``` directory and check out the version that you want to build, e.g.
+
+```bash
+git checkout deegree-3.2.2
+```
+
+Note: Use ```git checkout master``` to get the latest development version. Use ```git tag`` to find out all tags (versions) that can be checked out.
 
 # Invoking Maven
 
-Now change to the checkout directory and invoke Maven:
+Invoke Maven to start the build process:
 
 ```bash
 mvn install
@@ -17,7 +34,7 @@ This will build deegree-webservices and all dependent deegree3 modules. You can 
 
 # Profiles
 
-The are several Maven profiles available, e.g. use
+The are several Maven profiles available to modify the build process, e.g. use
 
 ```bash
 mvn install -Poracle,mssql
