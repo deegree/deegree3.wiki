@@ -59,8 +59,6 @@ In the scanning phase, the workspace _finds_ resources. This results in a bunch 
 
 In the preparing phase, which operates on `ResourceMetadata` objects, the resources determine what they need to be built. This includes finding out what other resources they depend on. This results in the `ResourceMetadata` to be initialized, and a bunch of `ResourceBuilder` objects. After this phase the `ResourceMetadata` can be ordered in a graph, taking into account their dependencies.
 
-The ordering happens by using the `ResourceGraph`. You can also use the `ResourceGraph` to order any custom subset of `ResourceMetadata` objects, just construct one, add `ResourceMetadata` objects and use the `#toSortedList` method.
-
 In the building phase, the `ResourceBuilder` objects are used actually build `Resource` objects, the result is a bunch of uninitialized `Resource` objects.
 
 In the initialization phase, the `Resource` objects are being initialized. After this, they can be properly used.
@@ -79,7 +77,7 @@ Some interfaces have been introduced above in the lifecycle section.
 
 ## How to work with the workspace
 
-This section describes how you can work with the workspace. The first subsection shows how you can work with resources. The second subsection describes how a new resource _type_ can be implemented, the third subsection describes how a new resource can be implemented.
+This section describes how you can work with the workspace. The first subsection shows how you can work with resources. The second subsection describes how a new resource can be implemented, the third subsection describes how a new resource _type_ can be implemented. The last subsection shows you how to use the `ResourceGraph`.
 
 If you're looking for random bits check out the `WorkspaceUtils` class (in the `org.deegree.workspace` package). While it contains some useful shortcut methods to achieve simple tasks, its code also demonstrates how to manually work with the workspace.
 
@@ -154,3 +152,39 @@ public interface MyResource extends Resource {
 Then don't forget to add a `META-INF/services/org.deegree.workspace.ResourceManager` file containing your fully qualified `ResourceManager` class name (the workspace finds out about resource types via Java SPI).
 
 That's all you need! If you have implementations of your resource provider on the class path, they'll get loaded automatically, and any resources your provider wants to handle will be initialized automatically.
+
+### The resource graph
+
+If you have some metadata objects and want to see how they are ordered dependency wise, you can construct a `ResourceGraph`:
+
+```java
+ResourceGraph graph = new ResourceGraph();
+```
+
+You can also construct a graph with a bunch of `ResourceMetadata` objects:
+
+```java
+List<ResourceMetadata<? extends Resource>> list = new ArrayList<ResourceMetadata<?>>();
+list.add( md1 );
+list.add( md2 );
+// ... add more
+ResourceGraph graph = new ResourceGraph( list );
+```
+
+You can then examine the graph, or add more nodes:
+
+```java
+ResourceMetadata<? extends Resource> metadata = ...;
+graph.insertNode( metadata );
+ResourceNode<? extends Resource> node = graph.getNode( metadata.getIdentifier() );
+```
+
+A `ResourceNode` provides access to its dependencies, soft dependencies and resources, which directly depend  on this resource, the dependents.
+
+A `ResourceGraph` can be flattened by using the `#toSortedList` method:
+
+```java
+List<ResourceMetadata<? extends Resource>> sorted = graph.toSortedList();
+```
+
+This gives you an ordered list, where resources without dependencies are in the front. Every metadata entry is always preceded by its dependencies.
