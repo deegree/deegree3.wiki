@@ -179,7 +179,7 @@ graph.insertNode( metadata );
 ResourceNode<? extends Resource> node = graph.getNode( metadata.getIdentifier() );
 ```
 
-A `ResourceNode` provides access to its dependencies, soft dependencies and resources, which directly depend  on this resource, the dependents.
+A `ResourceNode` provides access to its dependencies, soft dependencies and nodes which directly depend on this resource, the dependents.
 
 A `ResourceGraph` can be flattened by using the `#toSortedList` method:
 
