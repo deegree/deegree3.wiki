@@ -57,7 +57,9 @@ In order to understand how the workspace works internally, you'll need to unders
 
 In the scanning phase, the workspace _finds_ resources. This results in a bunch of `ResourceMetadata` objects. These metadata objects are uninitialized.
 
-In the preparing phase, which operates on `ResourceMetadata` objects, the resources determine what they need to be built. This includes finding out what other resources they depend on. This results in the `ResourceMetadata` to be initialized, and a bunch of `ResourceBuilder` objects. After this phase the `ResourceMetadata` can be sorted, taking into account their dependencies.
+In the preparing phase, which operates on `ResourceMetadata` objects, the resources determine what they need to be built. This includes finding out what other resources they depend on. This results in the `ResourceMetadata` to be initialized, and a bunch of `ResourceBuilder` objects. After this phase the `ResourceMetadata` can be ordered in a graph, taking into account their dependencies.
+
+The ordering happens by using the `ResourceGraph`. You can also use the `ResourceGraph` to order any custom subset of `ResourceMetadata` objects, just construct one, add `ResourceMetadata` objects and use the `#toSortedList` method.
 
 In the building phase, the `ResourceBuilder` objects are used actually build `Resource` objects, the result is a bunch of uninitialized `Resource` objects.
 
