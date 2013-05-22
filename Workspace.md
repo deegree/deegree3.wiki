@@ -83,7 +83,7 @@ Their use is somewhat discouraged (use proper resource managers where possible!)
 
 `Initializable`s are initialized upon workspace startup (before any resources are initialized), `Destroyable`s are destroyed upon workspace destruction (after all resources are destroyed).
 
-Since there was no need yet, there is no dependency concept for these extension points yet.
+Since there was no need yet, there is no dependency concept for these extension points and they may be executed in any random order.
 
 `Initializable` and `Destroyable` can be used independently from each other, the SPI extension points are `org.deegree.workspace.Initializable` and `org.deegree.workspace.Destroyable` respectively.
 
