@@ -75,6 +75,18 @@ Some interfaces have been introduced above in the lifecycle section.
 
 `ResourceProvider` objects are used by the manager to actually create a `ResourceMetadata` object for a resource. For each type of resource, there must be an abstract class or interface that all concrete providers implement. This serves as an SPI extension point (so the resource manager knows who can create metadata objects for a given location). The abstract `ResourceProvider` for a specific type of resource is also used to qualify the `ResourceIdentfier` objects. While the providers are usually not very big, they're still very central to how the workspace works.
 
+## Static initialization
+
+There are two new SPI interfaces, `Initializable` and `Destroyable`. They define `#init(Workspace)` and `#destroy(Workspace)` respectively. They can be used to initialize things that need to be done statically on a JVM global basis, such as initialization of the proxy settings (which need to be VM global).
+
+Their use is somewhat discouraged (use proper resource managers where possible!), but sometimes unavoidable (like the proxy settings) or hard to fix (like the CRS subsystem which needs a rewrite anyway).
+
+`Initializable`s are initialized upon workspace startup (before any resources are initialized), `Destroyable`s are destroyed upon workspace destruction (after all resources are destroyed).
+
+Since there was no need yet, there is no dependency concept for these extension points yet.
+
+`Initializable` and `Destroyable` can be used independently from each other, the SPI extension points are `org.deegree.workspace.Initializable` and `org.deegree.workspace.Destroyable` respectively.
+
 ## How to work with the workspace
 
 This section describes how you can work with the workspace. The first subsection shows how you can work with resources. The second subsection describes how a new resource can be implemented, the third subsection describes how a new resource _type_ can be implemented. The last subsection shows you how to use the `ResourceGraph`.
