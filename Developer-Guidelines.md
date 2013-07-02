@@ -2,7 +2,7 @@ Not all information has been transferred from the old wiki yet. Please see:
 
 * [Coding Guidelines (partially outdated)] (https://wiki.deegree.org/deegreeWiki/deegree3/CodingPractices)
 * [Contributor guidelines (partially outdated)] (http://wiki.deegree.org/deegreeWiki/deegreeCommitterGuidelines)
-* [Dealing with exceptions in deegree] (wiki/Developer-guidelines-exceptions)
+* [Dealing with exceptions in deegree] (wiki/Developer-guidelines-exception-handling)
 
 ## Source code formatting in Eclipse
 
