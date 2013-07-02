@@ -2,7 +2,7 @@ Not all information has been transferred from the old wiki yet. Please see:
 
 * [Coding Guidelines (partially outdated)] (https://wiki.deegree.org/deegreeWiki/deegree3/CodingPractices)
 * [Contributor guidelines (partially outdated)] (http://wiki.deegree.org/deegreeWiki/deegreeCommitterGuidelines)
-* [Dealing with exceptions in deegree] (wiki/Developer-guidelines-exception-handling)
+* [Dealing with exceptions in deegree]
 
 ## Source code formatting in Eclipse
 
@@ -63,3 +63,5 @@ See an example here:
  * @since 3.3
  */
 ```
+
+## Dealing with exceptions in deegree
