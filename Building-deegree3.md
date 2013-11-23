@@ -64,5 +64,5 @@ Here's a full list of available Maven profiles:
 
 To show all available profiles use
 ```bash
-mvn help:all-profiles
+mvn help:all-profiles | grep 'Profile Id' | sort -u
 ```
