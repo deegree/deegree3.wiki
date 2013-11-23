@@ -4,9 +4,9 @@ This page describes how you can load the deegree sources into your favorite IDE.
 
 Tested version: Eclipse EE 4.3.1
 
-Currently, it is not recommended to use the m2eclipse plugin with deegree3 -- it chokes on the number of modules and not all Maven plugins used by deegree3 are supported. The recommended workflow to get deegree3 running in Eclipse is:
+Currently, it is not recommended to use the m2eclipse builder with deegree3 -- it chokes on the number of modules and not all Maven plugins used by deegree3 are supported. The recommended workflow to get deegree3 running in Eclipse is:
 
-* Clone the deegree3 repository in a separate directory (**NOT** into your Eclipse workspace)
+* Clone the deegree3 repository
 * Create the .project files for Eclipse using Maven's Eclipse plugin
 * Import the deegree3 clone directory in Eclipse
 
@@ -14,7 +14,7 @@ Currently, it is not recommended to use the m2eclipse plugin with deegree3 -- it
 
 First, clone the deegree3 repository to a local directory and check out the version that you want to work on. See [Building deegree3] (wiki/Building-deegree3) for details.
 
-Note that you shouldn't clone directly into Eclipse's workspace directory, but into a different folder. Otherwise, the import step may fail, as Eclipse will not recognize the modules correctly.
+**NOTE:** Don't use m2eclipse functionality like "Checkout Maven Projects from SCM" or "Materialize Maven Projects from SCM". It would activate the m2eclipse builder.
 
 ## Run Maven's Eclipse plugin
 
