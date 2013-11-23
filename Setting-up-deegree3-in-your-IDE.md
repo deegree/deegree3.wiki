@@ -7,7 +7,7 @@ Tested version: Eclipse EE 4.3.1
 Currently, it is not recommended to use the m2eclipse builder with deegree3 -- it chokes on the number of modules and not all Maven plugins used by deegree3 are supported. The recommended workflow to get deegree3 running in Eclipse is:
 
 * Clone the deegree3 repository
-* Create the .project files for Eclipse using Maven's Eclipse plugin
+* Run Maven's Eclipse plugin
 * Import the deegree3 clone directory in Eclipse
 
 ## Clone the deegree3 repository
