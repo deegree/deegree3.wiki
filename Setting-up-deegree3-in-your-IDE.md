@@ -21,10 +21,10 @@ Note that you shouldn't clone directly into Eclipse's workspace directory, but i
 On the command line, change to your clone directory and run the following command (you need to have Apache Maven 3 installed):
 
 ```bash
-mvn eclipse:clean eclipse:configure-workspace eclipse:eclipse deegree:eclipse -Declipse.workspace=~/workspace -Dwtpversion=2.0
+mvn eclipse:clean eclipse:configure-workspace eclipse:eclipse deegree:eclipse -Declipse.workspace=/home/kelvin/workspace -Dwtpversion=2.0
 ```
 
-**NOTE:** You may need to adapt the eclipse.workspace parameter to point to your Eclipse workspace directory.
+**NOTE:** You need to adapt the eclipse.workspace parameter to point to your Eclipse workspace directory.
 
 The command will create Eclipse .project files for every deegree module and also apply several settings (e.g formatters) to your Eclipse workspace.
 
