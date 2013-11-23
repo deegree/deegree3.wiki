@@ -36,6 +36,7 @@ It's also easy to run deegree-webservices inside Eclipse: Right click on the "de
 
 # IDEA
 ## Clone the deegree3 repository
+First, clone the deegree3 repository to a local directory and check out the version that you want to work on. See [Building deegree3] (wiki/Building-deegree3) for details.
 
 ## Import the deegree3 project sources
 If you use IDEA it is quite simple to import the sources:
