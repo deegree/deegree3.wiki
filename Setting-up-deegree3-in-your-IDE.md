@@ -7,8 +7,26 @@ Tested version: Eclipse EE 4.3.1
 Currently, it is not recommended to use the m2eclipse plugin with deegree3 -- it chokes on the number of modules and not all Maven plugins used by deegree3 are supported. The recommended workflow to get deegree3 running in Eclipse is:
 
 * Clone the deegree3 repository in a separate directory (**NOT** into your Eclipse workspace)
-* Run Maven's Eclipse plugin from the command line to create the .project files for Eclipse
+* Create the .project files for Eclipse using Maven's Eclipse plugin
 * Import the deegree3 clone directory in Eclipse
+
+## Clone the deegree3 repository
+
+## Run Maven's Eclipse plugin
+
+On the command line, change to your clone directory and run the following command (you need to have Apache Maven 3 installed):
+
+```bash
+mvn eclipse:clean eclipse:configure-workspace eclipse:eclipse deegree:eclipse -Declipse.workspace=/home/kelvin/workspace -Dwtpversion=2.0
+```
+
+This command will create Eclipse .project files for every deegree module and also apply several settings (e.g formatters) to your Eclipse workspace. You need to adapt the eclipse.workspace parameter to point to your Eclipse workspace directory.
+
+## Import the deegree3 clone directory
+
+In Eclipse, select "File" -> "Import..." -> "Existing Projects into Workspace" -> "Next". Click "Browse..." and select the deegree3 clone directory. Click "OK" and "Finish". It will take a moment, but after a while, you should have all deegree3 modules compiled in Eclipse without any errors.
+
+It's also easy to run deegree-webservices inside Eclipse: Right click on the "deegree-webservices" project and select "Run As" -> "Run on Server".
 
 # Netbeans
 
