@@ -14,7 +14,7 @@ Currently, it is not recommended to use the m2eclipse builder with deegree3 -- i
 
 First, clone the deegree3 repository to a local directory and check out the version that you want to work on. See [Building deegree3] (wiki/Building-deegree3) for details.
 
-**NOTE:** Don't use m2eclipse functionality like "Checkout Maven Projects from SCM" or "Materialize Maven Projects from SCM". It would activate the m2eclipse builder.
+**NOTE:** Don't use m2eclipse functionality like "Checkout Maven Projects from SCM" or "Materialize Maven Projects from SCM" for cloning. It would automatically activate the m2eclipse builder.
 
 ## Run Maven's Eclipse plugin
 
@@ -26,13 +26,13 @@ mvn eclipse:clean eclipse:configure-workspace eclipse:eclipse deegree:eclipse -D
 
 **NOTE:** You need to adapt the eclipse.workspace parameter to point to your Eclipse workspace directory.
 
-The command will create Eclipse .project files for every deegree module and also apply several settings (e.g formatters) to your Eclipse workspace.
+The command will create Eclipse config files (.classpath, .project, .settings) for all deegree modules and also apply several settings (e.g formatters) to your Eclipse workspace.
 
-## Import the deegree3 clone directory
+## Import the deegree3 repository directory
 
-In Eclipse, select "File" -> "Import..." -> "Existing Projects into Workspace" -> "Next". Click "Browse..." and select the deegree3 clone directory. Click "OK" and "Finish". After a while, you should have all deegree3 modules compiled in Eclipse without any errors.
+In Eclipse, select "File" -> "Import..." -> "Existing Projects into Workspace" -> "Next". Click "Browse..." and select the deegree3 repository directory. Click "OK" and "Finish". After a while, you should have all deegree3 modules compiled in Eclipse without any errors.
 
-It's also easy to run deegree-webservices inside Eclipse: Right click on the "deegree-webservices" project and select "Run As" -> "Run on Server".
+It's also easy to run deegree-webservices inside Eclipse now: Right click on the "deegree-webservices" project and select "Run As" -> "Run on Server".
 
 # Netbeans
 
