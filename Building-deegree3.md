@@ -52,3 +52,8 @@ Here's a full list of available Maven profiles:
 * integration-tests: runs integration tests (these take a couple of minutes)
 * mssql: builds the MSSQL Server SQL dialect
 * oracle: builds the Oracle SQL dialect
+
+To show all available profiles use
+```bash
+mvn help:all-profiles
+```
