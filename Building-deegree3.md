@@ -24,7 +24,16 @@ Now, change to the ``deegree3`` directory and check out the version that you wan
 git checkout deegree-3.2.2
 ```
 
-Hint: Use ``git checkout master`` to get the latest development version. Use ``git tag`` to find out all tags (versions) that can be checked out.
+Hint: Use ``git checkout master`` to get the latest development version. Use ``git tag`` to find out all tags (versions) that can be checked out. The following command shows the list of all tags:
+
+```bash
+git tag | grep "^deegree-[0-9].*\|^[0-9]." | sort
+```
+
+Pick a tag and enter:
+```bash
+git checkout tags/deegree-3.3.7
+```
 
 # Invoking Maven
 
