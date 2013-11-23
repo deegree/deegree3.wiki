@@ -21,14 +21,16 @@ Note that you shouldn't clone directly into Eclipse's workspace directory, but i
 On the command line, change to your clone directory and run the following command (you need to have Apache Maven 3 installed):
 
 ```bash
-mvn eclipse:clean eclipse:configure-workspace eclipse:eclipse deegree:eclipse -Declipse.workspace=/home/kelvin/workspace -Dwtpversion=2.0
+mvn eclipse:clean eclipse:configure-workspace eclipse:eclipse deegree:eclipse -Declipse.workspace=~/workspace -Dwtpversion=2.0
 ```
 
-This command will create Eclipse .project files for every deegree module and also apply several settings (e.g formatters) to your Eclipse workspace. You need to adapt the eclipse.workspace parameter to point to your Eclipse workspace directory.
+**NOTE:** You may need to adapt the eclipse.workspace parameter to point to your Eclipse workspace directory.
+
+The command will create Eclipse .project files for every deegree module and also apply several settings (e.g formatters) to your Eclipse workspace.
 
 ## Import the deegree3 clone directory
 
-In Eclipse, select "File" -> "Import..." -> "Existing Projects into Workspace" -> "Next". Click "Browse..." and select the deegree3 clone directory. Click "OK" and "Finish". It will take a moment, but after a while, you should have all deegree3 modules compiled in Eclipse without any errors.
+In Eclipse, select "File" -> "Import..." -> "Existing Projects into Workspace" -> "Next". Click "Browse..." and select the deegree3 clone directory. Click "OK" and "Finish". After a while, you should have all deegree3 modules compiled in Eclipse without any errors.
 
 It's also easy to run deegree-webservices inside Eclipse: Right click on the "deegree-webservices" project and select "Run As" -> "Run on Server".
 
