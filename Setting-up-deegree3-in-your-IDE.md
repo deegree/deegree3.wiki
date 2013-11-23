@@ -34,8 +34,6 @@ In Eclipse, select "File" -> "Import..." -> "Existing Projects into Workspace" -
 
 It's also easy to run deegree-webservices inside Eclipse now: Right click on the "deegree-webservices" project and select "Run As" -> "Run on Server".
 
-# Netbeans
-
 # IDEA
 ## Clone the deegree3 repository
 First, clone the deegree3 repository to a local directory and check out the version that you want to work on. See [Building deegree3] (wiki/Building-deegree3) for details.
