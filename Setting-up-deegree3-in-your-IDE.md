@@ -12,6 +12,10 @@ Currently, it is not recommended to use the m2eclipse plugin with deegree3 -- it
 
 ## Clone the deegree3 repository
 
+First, clone the deegree3 repository to a local directory and check out the version that you want to work on. See [Building deegree3] (wiki/Building-deegree3) for details.
+
+Note that you shouldn't clone directly into Eclipse's workspace directory, but into a different folder. Otherwise, the import step may fail, as Eclipse will not recognize the modules correctly.
+
 ## Run Maven's Eclipse plugin
 
 On the command line, change to your clone directory and run the following command (you need to have Apache Maven 3 installed):
