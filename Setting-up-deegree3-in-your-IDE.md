@@ -42,8 +42,4 @@ If you use IDEA it is quite simple to import the sources:
 In the IDE navigate to "File" -> "Import Project", choose the folder containing the deegree sources and click on "okay". In the next window choose "Import Project from external model" and "maven". The next window does not need any configuration and the import should start after clicking on "finish".
 
 ## Use the deegree3 formatter
-At the moment the deegree project provides no formatter settings for IDEA. So the easiest way is possibly to import the eclipse formatter settings using the eclipse formatter plugin [1]. Download the plugin, install it, download the deegree formatter configuration file for eclipse [2] and import the settings.
-
-[1] https://code.google.com/p/eclipse-code-formatter-intellij-plugin/downloads/list?can=1&q=
-
-[2] http://wiki.deegree.org/deegreeWiki/Eclipse?action=AttachFile&do=get&target=deegree-style.xml
+At the moment the deegree project provides no formatter settings for IDEA. So the easiest way is possibly to import the eclipse formatter settings using the [eclipse formatter plugin](https://code.google.com/p/eclipse-code-formatter-intellij-plugin/downloads/list?can=1&q=). Download the plugin, install it, download the [deegree formatter configuration file for eclipse](http://wiki.deegree.org/deegreeWiki/Eclipse?action=AttachFile&do=get&target=deegree-style.xml) and import the settings.
