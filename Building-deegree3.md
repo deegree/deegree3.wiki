@@ -14,7 +14,7 @@ First, you will need to clone the deegree3 repository. On the command line, chan
 git clone git://github.com/deegree/deegree3.git
 ```
 
-You'll probably want to fork the deegree3 repository and clone your fork instead (just replace the deegree part with your GitHub username).
+You'll probably want to [fork](https://help.github.com/articles/fork-a-repo) the deegree3 repository and clone your fork instead (just replace the deegree part with your GitHub username).
 
 # Choosing the version to build
 
