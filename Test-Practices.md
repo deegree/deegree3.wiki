@@ -20,4 +20,6 @@ Tests run: 22, Failures: 0, Errors: 20, Skipped: 1, Time elapsed: 0.041 sec <<< 
 Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 2.35 sec <<< FAILURE!
 ```
 
+I suggest to solve these failures by removing the external dependencies or mocking them.
+
 ## Integration Tests
