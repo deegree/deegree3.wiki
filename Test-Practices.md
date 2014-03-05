@@ -1,4 +1,4 @@
-This pages lines out agreed practices for dealing with Unit / Integration practices in deegree.
+This page lines out agreed practices for dealing with Unit / Integration practices in deegree.
 
 Status: Draft (needs to be discussed)
 
