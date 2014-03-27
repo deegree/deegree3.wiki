@@ -26,7 +26,7 @@ Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 2.35 sec <<< FAI
 I suggest to solve these failures by removing the external dependencies or mocking them.
 
 ## Integration Tests
-* Integration Tests can make use of external systems such as databases, servers, filesystem, or network connections
+* Integration Tests can make use of external systems such as databases, servers, or access the filesystem, or network interfaces
 * Integration Tests are executed by the Maven failsafe plugin during the maven lifecycle phase integration-test
 * Integration Tests are following the naming convention **/*IT.java, **/*IntegrationTest.java, or PerformanceTest.java
 * Integration Tests can be much slower than unit tests
