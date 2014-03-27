@@ -8,7 +8,7 @@ Status: Draft (needs to be discussed)
 * Unit Tests must be self-contained: They are not allowed to access external systems (e.g. databases, HTTP servers, etc.)
 * Unit Tests must not require an Internet connection!
 * Unit Tests should not produce any console output nor produce log messages on TRACE, or DEBUG level
-* Unit Tests are following the naming convention **/*Test.java or **/*TestCase.java
+* Unit Tests are following the naming convention *Test.java or *TestCase.java
 * Unit Tests are executed by the Maven surefire plugin during the maven lifecycle phase test
 
 Found the following issues when building 3.3.7 without network connection
@@ -28,6 +28,6 @@ I suggest to solve these failures by removing the external dependencies or mocki
 ## Integration Tests
 * Integration Tests can make use of external systems such as databases, servers, or access the filesystem, or network interfaces
 * Integration Tests are executed by the Maven failsafe plugin during the maven lifecycle phase integration-test
-* Integration Tests are following the naming convention **/*IT.java, **/*IntegrationTest.java, or PerformanceTest.java
+* Integration Tests are following the naming convention *IT.java, *IntegrationTest.java, or *PerformanceTest.java
 * Integration Tests can be much slower than unit tests
 
