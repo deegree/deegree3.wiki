@@ -1,5 +1,5 @@
 # Welcome to the deegree3 wiki!
-* [README] (../deegree3/#readme)
+* [README] (../blob/master/README.md)
 * [Building deegree3] (wiki/Building-deegree3)
 * [Setting up deegree3 in your IDE] (wiki/Setting-up-deegree3-in-your-IDE)
 * [Developer documentation] (wiki/Developer-documentation)
