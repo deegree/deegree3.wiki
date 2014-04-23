@@ -7,7 +7,7 @@ Basically, axis ordering refers to the order of the axis values in a coordinate.
 * 50.733992,7.099814 (YX-order)
 * 7.099814,50.733992 (XY-order)
 
-This ordering is relevant whenever coordinates are exchanged between different systems or subsystems), e.g.
+This ordering is relevant whenever coordinates are exchanged between different systems or subsystems, e.g.
 
 * Bounding box (in WMS/WFS capabilities)
 * Bounding box (in WMS/WFS requests)
