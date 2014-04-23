@@ -25,7 +25,7 @@ A CRS identifier consists of an authority and a code. Due to historical reasons,
 * urn:x-ogc:def:crs:epsg:6.11.2:4326
 * urn:ogc:def:crs:EPSG:7.4:4326
 
-**NOTE:** The CRS authority defines the parameters of the CRS, including axis order. If the axes of a coordinate keep the official ordering of the authorities' definition, this is sometimes called **axis-awareness**.
+**NOTE:** The CRS authority defines the parameters of the CRS, including axis order. If the axes of a coordinate keep the official ordering of the authorities' definition, this is also called **axis-awareness**. A lot of GIS software (e.g. PostGIS) is not axis-aware at all and always uses XY ordering, regardless of the definition of the CRS.
 
 ### Status in deegree
 
