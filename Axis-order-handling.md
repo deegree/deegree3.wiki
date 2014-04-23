@@ -34,9 +34,9 @@ deegree 3.x supports many different CRS and identifier variants. Each available 
 **NOTE:** The CRS db has a convention to associate axis-awareness with the way an EPSG code is specified:
 
 * EPSG:4326 (not axis-aware, XY)
-* urn:ogc:def:crs:epsg::4326 (axis-aware, YX)
+* "urn:ogc:def:crs:epsg::4326" (axis-aware, YX, "modern")
 
-This means that deegree treats "EPSG:4326" as an XY coordinate system and "urn:ogc:def:crs:epsg::4326" as YX.
+This means that deegree treats "EPSG:4326" as an XY coordinate system and "urn:ogc:def:crs:epsg::4326" as YX. The rational for that is that older (not axis-aware) clients will always use "EPSG:xxxx" to specify a coordinate system, while modern clients that use something like "urn:ogc:def:crs:epsg::4326" will more likely be axis-aware.
 
 ## WMS 1.1.1
 
@@ -68,7 +68,7 @@ Specification mandates official axis ordering (in capabilities and requests). A 
 
 ### Implementation status
 
-* For WMS 1.3.0, deegree 3.x up to version 3.4-pre10 uses the axis-order from the internal CRS database: Modern EPSG identifier variants are treated axis-aware, while "EPSG:xxxx" is treated as XY.
+* For WMS 1.3.0, deegree 3.x up to version 3.4-pre10 uses the axis-order from the internal CRS database: "Modern" EPSG identifier variants are treated axis-aware, while "EPSG:xxxx" is treated as XY.
 * Since deegree 3.4-pre11, all identifier variants are treated axis-aware
 
 ## WFS
@@ -79,4 +79,4 @@ Unclear. Some info needed.
 
 ### Implementation status
 
-For all WFS versions, deegree 3.x keeps to the internal CRS DB. Modern EPSG identifier variants are treated axis-aware, while "EPSG:xxxx" will be treated as XY.
+For all WFS protocol versions, deegree 3.x keeps to the axis-order of the internal CRS DB: "Modern" EPSG identifier variants are axis-aware, while "EPSG:xxxx" will be treated as XY.
