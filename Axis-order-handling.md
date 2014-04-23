@@ -1,4 +1,4 @@
-Axis-ordering issues have a long history in the OGC world. Here are some facts on the requirements from the OGC specifications, the current implementation status and thoughts on how to do it better in the future.
+Axis-ordering issues have a long history in the OGC world. This page collects the requirements from the OGC specifications, the current implementation status in deegree and thoughts on how to do it better in the future.
 
 ## What is axis ordering?
 
