@@ -36,13 +36,13 @@ deegree 3.x supports many different CRS and identifier variants. Each available 
 * EPSG:4326 (not axis-aware, XY)
 * urn:ogc:def:crs:epsg::4326 (axis-aware, YX)
 
-This means that deegree treates "EPSG:4326" as an XY coordinate system and "urn:ogc:def:crs:epsg::4326" as YX.
+This means that deegree treats "EPSG:4326" as an XY coordinate system and "urn:ogc:def:crs:epsg::4326" as YX.
 
 ## WMS 1.1.1
 
 ### Specification
 
-Specification clearly mandates XY-ordering (in capabilities and requests)
+The specification clearly mandates XY-ordering (in capabilities and requests)
 
 ```xml
 <BoundingBox CRS="EPSG:4326" minx="-180" miny="-90" maxx="180" maxy="90">
@@ -51,7 +51,7 @@ Specification clearly mandates XY-ordering (in capabilities and requests)
 
 ### Implementation status
 
-Every deegree 3.x version should behave according to the specification and always treat coordinates as XY-ordered.
+For WMS 1.1.1, every deegree 3.x version should behave according to the specification and always treat coordinates as XY-ordered.
 
 ## WMS 1.3.0
 
