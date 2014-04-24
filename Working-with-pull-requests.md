@@ -25,7 +25,7 @@ In order to create a pull request for a new feature or a bugfix it is advisable 
 
 If the deegree master is changed during your implementation phase, it might be a good idea to merge these changes into your branch from time to time using `git merge deegree/master`. Make sure you've previously fetched the remote changes using `git fetch --all`.
 
-## Creating your own pull request
+## Requirements for pull requests
 
 The technical management committee (TMC) goes over the pull requests and decides if it goes into the main repository or not. This is part of the [biweekly TMC meetings](http://wiki.deegree.org/deegreeWiki/TmcMeeting).
 
