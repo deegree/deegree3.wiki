@@ -1,14 +1,12 @@
 ## Use of pull requests within the deegree project
 
-To make best use of GitHub's pull request facility (see eg. https://help.github.com/articles/fork-a-repo) we use the following procedure:
+To make best use of GitHub's [fork and pull development model] (https://help.github.com/articles/using-pull-requests#fork--pull), we use the following procedure:
 
 * No major changes are pushed into the main repositories of the deegree group directly
 * Everybody is invited to fork the deegree repositories on GitHub
 * If you want to include a code enhancement, please prepare a pull request: https://help.github.com/articles/using-pull-requests
-* The technical management committee (TMC) goes over the pull requests and decides if it goes into the main repository or not. This is part of the [biweekly TMC meetings](http://wiki.deegree.org/deegreeWiki/TmcMeeting).
+* deegree's technical management committee (TMC) review every pending pull requests and decide if it is ready to go into the main repository or not. This is part of the [biweekly TMC meetings](http://wiki.deegree.org/deegreeWiki/TmcMeeting).
 * Everybody is invited to join the TMC meetings (IRC channel #deegree on freenode) to talk about the pull requests, especially the actual implementers!
-
-As noted on https://help.github.com/articles/using-pull-requests, we think that this follows the best practices for OpenSource projects.
 
 ## Creating your own pull request
 
