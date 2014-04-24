@@ -29,8 +29,8 @@ If the deegree master is changed during your implementation phase, it might be a
 
 The technical management committee (TMC) goes over the pull requests and decides if it goes into the main repository or not. This is part of the [biweekly TMC meetings](http://wiki.deegree.org/deegreeWiki/TmcMeeting).
 
-Here are base criteria that the TMC uses to check if your pull request is ready inclusion:
+Here are base criteria that the TMC uses to check if your pull request can be considered for inclusion:
 
-* Your pull request must compile and must not break any existing unit or integration tests. [Here's a description] (Building-deegree3) for checking this yourself.
-* New features that add configuration files / options need to include documentation updates for the handbook
+* Your pull request must compile without errors and must not break any existing unit or integration tests. [Here's a description] (Building-deegree3) for checking this yourself.
+* New features that add configuration files / options need to include corresponding documentation updates for the handbook.
 * A pull request for stable must come with a corresponding pull for master, or otherwise guarantee that we don't loose a bugfix/improvement.
