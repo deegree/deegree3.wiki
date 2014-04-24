@@ -2,9 +2,9 @@
 
 To make best use of GitHub's pull request facility (see eg. https://help.github.com/articles/fork-a-repo) we use the following procedure:
 
-* No major changes happen in the main repositories of the deegree group directly
-* Everybody is invited to fork the deegree repositories on GitHub (possibly on a per organisation basis, but personal forks are of course also welcome)
-* Every contribution should be prepared as a pull request: https://help.github.com/articles/using-pull-requests
+* No major changes are pushed into the main repositories of the deegree group directly
+* Everybody is invited to fork the deegree repositories on GitHub
+* If you want to include a code enhancement, please prepare a pull request: https://help.github.com/articles/using-pull-requests
 * The technical management committee (TMC) goes over the pull requests and decides if it goes into the main repository or not. This is part of the [biweekly TMC meetings](http://wiki.deegree.org/deegreeWiki/TmcMeeting).
 * Everybody is invited to join the TMC meetings (IRC channel #deegree on freenode) to talk about the pull requests, especially the actual implementers!
 
