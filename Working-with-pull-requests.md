@@ -5,8 +5,8 @@ To make best use of GitHub's [fork and pull development model] (https://help.git
 * No major changes are pushed into the main repositories of the deegree group directly
 * Everybody is invited to fork the deegree repositories on GitHub
 * If you want to a code enhancement to be included, please [prepare a pull request] (https://help.github.com/articles/using-pull-requests)
-* deegree's technical management committee (TMC) review every pending pull requests and decide if it is ready to go into the main repository or not. This is part of the [biweekly TMC meetings](http://wiki.deegree.org/deegreeWiki/TmcMeeting).
-* Everybody is invited to join the TMC meetings (IRC channel #deegree on freenode) to talk about the pull requests, especially the actual implementers!
+* deegree's technical management committee (TMC) will review pending pull requests and merge the ones that are ready to go into the main repository. This is part of the [biweekly TMC meetings](http://wiki.deegree.org/deegreeWiki/TmcMeeting).
+* Everybody is invited to join the [TMC meetings] (http://wiki.deegree.org/deegreeWiki/TmcMeeting) to talk about the pull requests, especially the actual implementers!
 
 ## Creating your own pull request
 
