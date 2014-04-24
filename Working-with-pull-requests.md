@@ -31,6 +31,5 @@ The technical management committee (TMC) goes over the pull requests and decides
 
 Here are the common criteria that the TMC uses to check if your pull request is ready inclusion:
 
-* Your pull request must compile and must not break any existing unit or integration tests. See 
-* 
+* Your pull request must compile and must not break any existing unit or integration tests. See [Building-deegree3] to see how to check this yourself.
 
