@@ -4,7 +4,7 @@ This page describes how you can load the deegree sources into your favorite IDE.
 
 Tested version: Eclipse EE 4.3.1
 
-Currently, it is not recommended to use the m2eclipse builder with deegree3 -- it chokes on the number of modules and not all Maven plugins used by deegree3 are supported. The recommended workflow to get deegree3 running in Eclipse is:
+Currently, it is not recommended to use the m2eclipse builder with deegree3 -- it chokes on the number of modules and not all Maven plugins used by deegree3 are supported. Therefore, the recommended workflow to get deegree3 working in Eclipse is:
 
 * Clone the deegree3 repository
 * Run Maven's Eclipse plugin
