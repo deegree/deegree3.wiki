@@ -5,8 +5,6 @@ Additional information:
 
 * [Checklist for pull requests] (../wiki/Working-with-pull-requests#checklist-for-pull-requests)
 * [Running integration tests] (../wiki/Building-deegree3#running-integration-tests)
-
-**NOTE:** Recently, there have been important changes to the integration tests. Before running them, please merge the current master into your branch.
 </pre>
 ***
 # TMC members need your input for discussion:
