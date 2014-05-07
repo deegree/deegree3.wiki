@@ -20,5 +20,5 @@ The TMC would be happy if can find the time to address these shortcomings.
 # Everything is OK
 <pre>
 Thank you for your contribution. Your pull requests has been accepted by the TMC. Please find more information in the meeting chat available at http://wiki.deegree.org/deegreeWiki/TmcMeeting/TmcMeetingYYYYMMDD.
-This pull request will be part of the <Major.Minor.Bugfix> release.
+This pull request will be part of the Major.Minor.Bugfix release.
 </pre>
