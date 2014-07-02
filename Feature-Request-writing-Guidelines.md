@@ -14,7 +14,8 @@ Enter an issue and fill the following fields:
   *  Explain what will be the value of this feature for other deegree users. 
  * Funding
   *   Tell the community if you have money to fund this feature request or not. If you plan to implement the feature yourself this is a kind of funding as well. 
- * Milestone: leave this field empty. The milestone will be set by the TMC members. 
+* Label: Please add the label "feature" to the ticket
+* Milestone: leave this field empty. The milestone will be set by the TMC members. 
 
 # Process and lifecycle of an issue
 
