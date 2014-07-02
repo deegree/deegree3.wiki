@@ -66,13 +66,3 @@ To show all available profiles use
 ```bash
 mvn help:all-profiles | grep 'Profile Id' | sort -u
 ```
-
-# Running integration tests
-
-In order to check if your code changes compile correctly and do not break any existing functionality, perform a clean build and run the integrations tests:
-
-```bash
-export MAVEN_OPTS="-XX:MaxPermSize=128m" (Linux/Mac)
-SET MAVEN_OPTS="-XX:MaxPermSize=128m" (Windows)
-mvn clean install -Pintegration-tests
-```
