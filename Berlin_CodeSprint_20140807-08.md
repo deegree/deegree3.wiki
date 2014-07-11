@@ -9,7 +9,7 @@ Main goal of this code sprint is to get the deegree release version 3.4 ready to
 *A nice co-working space in Berlin. Further details will be announced soon.*
 
 ## Accommodation
-Please organize the accommodation yourself.
+Please organize the accommodation yourself. You can search for bed&breakfast or hostals at <http://www.berlin.de/en/accommodation/>.
 
 ## Travel and transportation
 For public transport please have a look on <http://www.bvg.de>
