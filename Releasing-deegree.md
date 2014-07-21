@@ -1,6 +1,6 @@
 ## Run Jenkins jobs
- * 3.3-master: [Link](http://buildserver.deegree.org/job/deegree-3.3-master/m2release/) -> "Perform Maven Release"
- * 3.4-master: [Link](http://buildserver.deegree.org/job/deegree-3.4-master/m2release/) -> "Perform Maven Release"
+ * 3.3-master: [Link](http://buildserver.deegree.org/job/deegree-3.3-master/) -> "Perform Maven Release"
+ * 3.4-master: [Link](http://buildserver.deegree.org/job/deegree-3.4-master/) -> "Perform Maven Release"
 
 ## Publish the handbook
 Login to plaza.deegree.org (ssh), then:
