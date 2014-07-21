@@ -16,11 +16,12 @@ chown -R www-data:www-data 3.3.11
 ```
 NOTE: You need to exchange 3.3.11 with the correct version.
 
-## Update deegree.org (drupal)
- * Prerequisits:
-  * You need a drupal account
- * Steps:
-  *  TODO
+## Update www.deegree.org
+
+ * Login to Drupal: http://www.deegree.org/?q=user
+ * Update Download page: http://www.deegree.org/Download
+ * Update Documentation page: http://www.deegree.org/Documentation
+ * Update News block: http://www.deegree.org/Documentation#overlay=admin/structure/block/manage/block/1/configure%3Fdestination%3Dnode/3
 
 ## Prepare tmc-meeting page (wiki)
  * Prerequisits:
