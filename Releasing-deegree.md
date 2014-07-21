@@ -4,7 +4,7 @@
  * Steps:
   * TODO
 
-## Publish the handbook on download.deegree.org
+## Publish the handbook
 
 Login to plaza.deegree.org (ssh), then:
 
