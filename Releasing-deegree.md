@@ -1,8 +1,6 @@
-## Run the release job (buildserver.deegree.org)
- * Prerequisits:
-  * You need a hudson account
- * Steps:
-  * TODO
+## Run Jenkins jobs
+ *  [3.3-master](http://buildserver.deegree.org/job/deegree-3.3-master/m2release/)
+ * 3.4:
 
 ## Publish the handbook
 Login to plaza.deegree.org (ssh), then:
