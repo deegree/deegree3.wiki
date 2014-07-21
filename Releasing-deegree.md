@@ -37,13 +37,11 @@ we're happy to be able to announce new official deegree-webservices releases:
 
 - Download: http://www.deegree.org/Download
 - Documentation: http://www.deegree.org/Documentation
-- Changelog:
-https://github.com/deegree/deegree3/issues?milestone=X&state=closed
+- Changelog: https://github.com/deegree/deegree3/issues?milestone=X&state=closed
 
 * New development release: 3.4-X *
 
-- Download:
-http://repo.deegree.org/content/repositories/public/org/deegree/deegree-webservices/3.4-X
+- Download: http://repo.deegree.org/content/repositories/public/org/deegree/deegree-webservices/3.4-X
 - Changelog: See TMC meeting minutes
 
 * Meeting minutes from TMC meeting/pull session *
