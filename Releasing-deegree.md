@@ -1,4 +1,7 @@
 ## Run Jenkins jobs
+
+NOTE: In order to avoid rollbacks, it's a good idea to run the 3.3/3.4 jobs as normal (non-release) jobs first and only to go on if these builds succeeds.
+
  * 3.3: [Link](http://buildserver.deegree.org/job/deegree-3.3-master/) -> "Perform Maven Release"
  * 3.4: [Link](http://buildserver.deegree.org/job/deegree-3.4-master/) -> "Perform Maven Release"
  * Schema Upload (3.4): [Link](http://buildserver.deegree.org/job/deegree-3.4-upload-schemas/) -> "Build Now"
