@@ -24,6 +24,14 @@ NOTE: You need to exchange 3.3.11 with the correct version.
 
 http://wiki.deegree.org/deegreeWiki/TmcMeeting
 
+Hints:
+ * Use former meeting pages as template
+ * Don't forget to attach the IRC log.
+
+## Update GitHub pull requests
+
+TODO: Torsten, please describe what to do.
+
 ## Send release announcement
 
 Subject (adapt versions!): deegree webservices 3.3.11 and 3.4-pre13 available
