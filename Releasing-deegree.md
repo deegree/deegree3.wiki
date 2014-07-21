@@ -6,7 +6,7 @@
 
 #Publish the handbook (buildserver.deegree.org)
  * Prerequisits:
-  * You need a server account for <buildserver.deegree.org> and <download.deegree.org>
+  * You need a server account for buildserver.deegree.org and download.deegree.org
  * Steps:
   *  TODO
 
