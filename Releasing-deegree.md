@@ -21,9 +21,11 @@ NOTE: You need to exchange 3.3.11 with the correct version.
  * Update Documentation page: http://www.deegree.org/Documentation
  * Update News block: http://www.deegree.org/Documentation#overlay=admin/structure/block/manage/block/1/configure%3Fdestination%3Dnode/3
 
-## Update tmc-meeting page (wiki)
+## Update tmc-meeting page
 
-## Send release announcement to mailing list (email)
+http://wiki.deegree.org/deegreeWiki/TmcMeeting
+
+## Send release announcement
 
 Subject (adapt versions!): deegree webservices 3.3.11 and 3.4-pre13 available
 
