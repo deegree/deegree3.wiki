@@ -6,7 +6,8 @@
 Main goal of this code sprint is to get the deegree release version 3.4 ready to deliver. There are still some [blocking issues](http://tracker.deegree.org/deegree-services/query?status=assigned&status=new&status=accepted&status=reopened&group=status&milestone=3.4) which need to be fixed before. During the code sprint we would like to fix those bugs, enhance the documentation and improve our build and developer guidelines.
 
 ## Location
-*A nice co-working space in Berlin. Further details will be announced soon.*
+ * The offices of [delodi UG] <http://www.delodi.net>, Körtestr 21, Berlin-Neukölln (near by station Südstern, line U7)
+  * [OSM map] <http://www.openstreetmap.org/node/1143719497>
 
 ## Accommodation
 Please organize the accommodation yourself. You can search for bed&breakfast or hostals at <http://www.berlin.de/en/accommodation/>.
