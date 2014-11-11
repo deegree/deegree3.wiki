@@ -1,3 +1,8 @@
+# The pull request can not be merged automatically
+<pre>
+Thank you for your contribution. Unfortunately, it cannot be merged automatically. It cannot be considered for inclusion, before this has been fixed. Please rebase it against the target branch.
+</pre>
+***
 # The commit is breaking the build
 <pre>
 Thank you for your contribution. Unfortunately, it does not compile / has test errors. It cannot be considered for inclusion, before this has been fixed. Sorry.
