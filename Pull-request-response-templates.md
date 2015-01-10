@@ -25,3 +25,8 @@ The TMC would be happy if can find the time to address these shortcomings.
 Thank you for your contribution. Your pull requests has been accepted by the TMC. Please find more information in the meeting chat available at http://wiki.deegree.org/deegreeWiki/TmcMeeting/TmcMeetingYYYYMMDD.
 This pull request will be part of the Major.Minor.Bugfix release.
 </pre>
+***
+# The pull request has been rejected
+<pre>
+Thank you for your contribution. Unfortunately, after carefully reviewing your contribution we, the TMC members, came to the conclusion not to merge it into the deegree code base. Of course this is not the final word. If you think, that we did wrong then please re-initiate the Decision Making Process by making a proposal and start a discussion on the mailing list. Perhaps we can reach a consensus then. Anyhow, we do appreciate your commitment to  open source and to deegree in special.
+</pre>
