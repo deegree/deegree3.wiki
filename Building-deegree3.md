@@ -76,3 +76,14 @@ export MAVEN_OPTS="-XX:MaxPermSize=128m" (Linux/Mac)
 SET MAVEN_OPTS="-XX:MaxPermSize=128m" (Windows)
 mvn clean install -Pintegration-tests
 ```
+
+# Building API documentation with JavaDoc
+
+To build the API documentation run:
+```bash
+export MAVEN_OPTS="-Xmx2g -XX:MaxPermSize=1g" (Linux/Mac)
+SET MAVEN_OPTS="-Xmx2g -XX:MaxPermSize=1g" (Windows)
+mvn javadoc:javadoc
+# or to build the complete Maven site:
+mvn site 
+```
