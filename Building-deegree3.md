@@ -87,3 +87,7 @@ mvn javadoc:javadoc
 # or to build the complete Maven site:
 mvn site 
 ```
+To deploy the site use:
+```bash
+site:attach-descriptor site-deploy
+```
