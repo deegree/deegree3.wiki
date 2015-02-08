@@ -1,10 +1,4 @@
-<html>
-<head>
-<meta http-equiv="content-type" content="text/html; charset=UTF-8">
-<title>#deegree</title>
-</head>
-<body>
-<h1>Unterhaltung mit #deegree</h1>
+<h1>TMC meeting minutes 20150206</h1>
 <span style='font-weight: normal;'><font size="2">(13:52:20) </font></span><b><font size="3">StephanR [<i>~StephanR@5.146.117.85</i>] hat den Raum betreten.</font></b><br>
 <span style='font-weight: normal;'><font size="2"><font color="#8f0240">(14:02:02) </font></font></span><span style='font-weight: normal;color: #8f0240;'>tfr42: </span>HI<br>
 <span style='font-weight: normal;'><font size="2"><font color="#710078">(14:03:14) </font></font></span><span style='font-weight: normal;color: #710078;'>StephanR: </span>Hello<br>
@@ -276,5 +270,3 @@
 <span style='font-weight: normal;'><font size="2"><font color="#8f0240">(16:24:19) </font></font></span><span style='font-weight: normal;color: #8f0240;'>tfr42: </span>+1<br>
 <span style='font-weight: normal;'><font size="2"><font color="#204a87">(16:24:32) </font></font></span><span style='font-weight: bold;color: #204a87;'>mrsnyder: </span>merged<br>
 <span style='font-weight: normal;'><font size="2"><font color="#204a87">(16:24:35) </font></font></span><span style='font-weight: bold;color: #204a87;'>mrsnyder: </span>thanks a lot
-</body>
-</html>
