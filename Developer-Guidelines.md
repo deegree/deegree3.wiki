@@ -1,6 +1,6 @@
 Not all information has been transferred from the old wiki yet. Please see:
 
-* [Coding Guidelines (partially outdated)] (https://wiki.deegree.org/deegreeWiki/deegree3/CodingPractices)
+* [Coding Guidelines (partially outdated)] (http://wiki.deegree.org/deegreeWiki/deegree3/CodingPractices)
 * [Contributor guidelines (partially outdated)] (http://wiki.deegree.org/deegreeWiki/deegreeCommitterGuidelines)
 * [Test Practices](Test-Practices)
 
@@ -19,12 +19,10 @@ See it here:
 ```java
 /*----------------------------------------------------------------------------
  This file is part of deegree
- Copyright (C) 2001-2013 by:
+ Copyright (C) 2001-2015 by:
  - Department of Geography, University of Bonn -
  and
  - lat/lon GmbH -
- and
- - Occam Labs UG (haftungsbeschränkt) -
  and others
 
  This library is free software; you can redistribute it and/or modify it under
@@ -58,9 +56,9 @@ See an example here:
 /**
  * This class is responsible for these things.
  * 
- * @author <a href="mailto:schmitz@occamlabs.de">Andreas Schmitz</a>
+ * @author <a href="mailto:john.doe@acme.com">John Doe</a>
  *
- * @since 3.3
+ * @since 3.4
  */
 ```
 
