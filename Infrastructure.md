@@ -13,5 +13,5 @@ At the moment there are three servers for the usage of the deegree project:
  * download: the deegree documentation is provided by this service. 
  * apidoc: through the [apidoc server](http://apidoc.deegree.org) you can access api documentation of a lot of recent deegree versions.
  * schemas: through the [schema server](http://schemas.deegree.org) the deegree project provides a large number of schemas used by the deegree services.
- * issue tracker: The [issue tracker](https://github.com/deegree/deegree3/issues) is hosted by github. It provides access to bugs and feature requests. You can view bugs and feature requests and create new ones.
+ * issue tracker: The [issue tracker](https://github.com/deegree/deegree3/issues) is hosted at github. It provides access to bugs and feature requests. You can view bugs and feature requests and create new ones.
  * wiki: The [deegree wiki](http://wiki.deegree.org) is provided by lat/lon GmbH. You can find various documentation about older deegree version in this wiki. As in most wikis some pages are outdated, others still very helpful.
