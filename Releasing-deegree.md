@@ -18,13 +18,15 @@ chown -R www-data:www-data 3.3.11
 NOTE: You need to exchange 3.3.11 with the correct version.
 
 ## Update homepage
- * Login to Drupal: http://www.deegree.org/?q=user
+ * Login to website: http://www.deegree.org/
  * Update Download page: http://www.deegree.org/Download
  * Update Documentation page: http://www.deegree.org/Documentation
- * Update News block: http://www.deegree.org/Documentation#overlay=admin/structure/block/manage/block/1/configure%3Fdestination%3Dnode/3
+ * Post a new blog entry: http://www.deegree.org/blog
 
 ## Update tmc-meeting page
-
+https://github.com/deegree/deegree3/wiki
+Take https://github.com/deegree/deegree3/wiki/tmc-meeting-minutes-20150206 as an example.
+The history is available here:
 http://wiki.deegree.org/deegreeWiki/TmcMeeting
 
 Hints:
@@ -33,7 +35,8 @@ Hints:
 
 ## Update GitHub pull requests
 
-TODO: Torsten, please describe what to do.
+Tag every pull request with "bug", "enhancement" or "feature". Remove all other tags and assign it to a target version. For PR which have been rejected by TMC add flag "invalid", "duplicate" or "wontfix".
+Then close the current milestone for the stable line and create a new one in https://github.com/deegree/deegree3/milestones. And move all PR to the new milestone which are still open.
 
 ## Send release announcement
 
