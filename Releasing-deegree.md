@@ -37,6 +37,7 @@ Hints:
 
 Tag every pull request with "bug", "enhancement" or "feature". Remove all other tags and assign it to a target version. For PR which have been rejected by TMC add flag "invalid", "duplicate" or "wontfix".
 Then close the current milestone for the stable line and create a new one in https://github.com/deegree/deegree3/milestones. And move all PR to the new milestone which are still open.
+For the unstable version update the link to the download from repo.deegree.org.
 
 ## Send release announcement
 
