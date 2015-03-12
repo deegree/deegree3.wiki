@@ -17,7 +17,7 @@ Enter an issue and fill the following fields:
 * Label: Please add the label "feature" to the ticket
 * Milestone: leave this field empty. The milestone will be set by the TMC members. 
 
-# Process and lifecycle of an issue
+# Process and lifecycle of a feature request
 
  * After submitting your feature request the ticket will have state **waiting for triage**. In this state the TMC will read the request and decide if this fits into deegree webservices or not.
  * As soon as the TMC has accepted this feature it will change to state **in progress**.
