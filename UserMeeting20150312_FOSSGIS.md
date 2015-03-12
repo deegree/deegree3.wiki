@@ -11,5 +11,9 @@
   * travis-ci (https://travis-ci.org/deegree/deegree3)
 
 ### deegree 3.4 current status
-  * [contributions welcome] (https://github.com/deegree/deegree3/issues?q=is%3Aissue+is%3Aopen+label%3A%22contributions+welcome%22)
+* [new features in 3.4-pre17] (https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Aclosed+milestone%3A3.4+label%3Afeature)
+* [improvements in 3.4-pre17] (https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Aclosed+milestone%3A3.4+label%3Aenhancement)
+* [bug fixes in 3.4-pre17] (https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Aclosed+milestone%3A3.4+label%3Abug)
+* What is missing for 3.4 goes final?
+ * [contributions welcome] (https://github.com/deegree/deegree3/issues?q=is%3Aissue+is%3Aopen+label%3A%22contributions+welcome%22)
 
