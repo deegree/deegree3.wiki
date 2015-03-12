@@ -19,7 +19,7 @@ Enter an issue and fill the following fields:
 
 # Process and lifecycle of an issue
 
- * After submitting your feature request the ticket will have state NEW. In this state the TMC will read the request and decide if this fits into deegree webservices or not.
- * As soon as the TMC has accepted this feature it will change to state ACCEPTED.
- *  After the funding is clarified and a developer is available the TMC will assign the ticket to someone. The state will change to ASSIGNED.
- * The assigned developer reviews the issue and sets a fix version. When the work is finished and the  pull request is accepted by the TMC the developer will resolves it with the appropriate resolution and set the state to CLOSED. 
+ * After submitting your feature request the ticket will have state **waiting for triage**. In this state the TMC will read the request and decide if this fits into deegree webservices or not.
+ * As soon as the TMC has accepted this feature it will change to state **in progress**.
+ *  After the funding is clarified and a developer is available the TMC will assign the ticket to someone. If funding is unclear the state will change to **contributions welcome**.
+ * After the work is done the assigned developer reviews the issue and sets a fix version and set the label **ready**. When the work is finished and the pull request is accepted and merged by the TMC the issue and the pull request will be **CLOSED**. 
