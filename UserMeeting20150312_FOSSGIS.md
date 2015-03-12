@@ -5,6 +5,7 @@
 
 * What's new?
  * [deegree.org] (http://www.deegree.org)
+  * Download stable or unstable releases (http://www.deegree.org/download)
  * [project infrastructure] (Infrastructure)
   * git (https://github.com/deegree/deegree3)
   * travis-ci (https://travis-ci.org/deegree/deegree3)
