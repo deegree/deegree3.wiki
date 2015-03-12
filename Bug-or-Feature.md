@@ -16,7 +16,7 @@ This has some implications.
 ## For users
  * MAJOR versions provides new features but can also drop features. Major versions can result in changes to the deegree workspace configuration.
  * MINOR versions will contain enhancements or small improvements and are considered to be backwards-compatible to the previous version of the same release line.
- * PATCH versions contain only backwards-compatible bug fixes. Upgrading to a new release version is considered a easy and safe.
+ * PATCH versions contain only backwards-compatible bug fixes. Upgrading to a new release version is considered  easy and safe.
 
 ## For developers
  * MAJOR versions allow to make incompatible API changes. Changing the signature of a public method, remove or move a public class or interface to a different package. Creating new packages and types are considered as API changes too.
