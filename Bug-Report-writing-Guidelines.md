@@ -2,7 +2,7 @@
 Effective bug reports are the most likely to be fixed. These guidelines explain how to write such reports.
 You can submit all kinds of issues. In case the service configuration does not work or there are strange rendering artefacts or protocol problems, this is the issue tracker to use.
 
-Before reporting a bug please make every effort to resolve the problem yourself. Then check the (Open Bugs Report) [https://github.com/deegree/deegree3/issues?q=is%3Aissue+is%3Aopen+label%3Abug] if a similar issue has been reported already.
+Before reporting a bug please make every effort to resolve the problem yourself. Then check the [Open Bugs Report] (https://github.com/deegree/deegree3/issues?q=is%3Aissue+is%3Aopen+label%3Abug) if a similar issue has been reported already.
 
 If you need help, ask on the [users mailing list] (https://lists.sourceforge.net/lists/listinfo/deegree-users) and read the article [requesting community support] (http://deegree.org/community/guidelines) first. The issue tracker is a tool to track bug reports and feature requests and is **not** a support forum! In case of questions on how to configure your own system, or how to interpret some error message or behaviour that you do not understand, please ask on the [users mailing list] (https://lists.sourceforge.net/lists/listinfo/deegree-users).
 
