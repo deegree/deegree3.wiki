@@ -2,7 +2,7 @@
 * One feature request per ticket
 * Write short and precise requirements such as "deegree shall support the brand new spec YX".
 * Provide as much information as possible as every detail is essential to a good feature request.
-* Earn Votes and Support by involving the community and invite everybody to discuss your feature and to vote for it (votes are +1 , 0 or -1) by sending a message to the deegree-users mailing list. Read the DeegreeVotingProcess. 
+* Earn Votes and Support by involving the community and invite everybody to discuss your feature and to vote for it (votes are +1 , 0 or -1) by sending a message to the deegree-users mailing list. Read the [DeegreeVotingProcess] (deegree-voting-process). 
 
 # Requesting a new feature
 Enter an issue and fill the following fields:
