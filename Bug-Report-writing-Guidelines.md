@@ -27,6 +27,6 @@ If you need help, ask on the [users mailing list] (https://lists.sourceforge.net
 # Ticket lifecycle
 
 * After submitting a bug report the ticket will have state **waiting for triage**. In this state the TMC or the reporter will search for volunteers to fix this bug.
- * As soon as a developer has accepted to solve the bug the ticket will change to state **in progress**.
- * After the funding is clarified and a developer is available the the assignee will change to the assigned developer.
- * The assigned developer implements the bug fix and sets a fix version. When the work is finished and the pull request is accepted by the TMC the issue and the related pull request will change to **CLOSED**.
+* As soon as a developer has accepted to solve the bug the ticket will change to state **in progress**.
+* After the funding is clarified and a developer is available the the assignee will change to the assigned developer.
+* The assigned developer implements the bug fix and sets a fix version. When the work is finished and the pull request is accepted by the TMC the issue and the related pull request will change to **CLOSED**.
