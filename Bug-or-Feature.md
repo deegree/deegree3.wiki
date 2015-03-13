@@ -34,7 +34,7 @@ A stable version is the current line of releases which has been tested and is vi
 ## Unstable version
 An unstable version has not been tested (only automatic unit and integration tests) and is still under development. A unstable version replaces the previous version when it is finally released. It also indicates the public announcement of the launch of any new version (stable). Where the term 'release' indicates a particular version of a deegree web services.
 ## Lifecycle
-The following example shows the lifecycle. Let's assume that we have already released 3.3.0 and move on towards 3.4.:
+The following example shows the lifecycle. Let's assume that we have already released 3.3.0 and move on towards 4.0.:
 
 | Stable | Unstable | Comment |
 | :------:  | :-----: | :------: |
