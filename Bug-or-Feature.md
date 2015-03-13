@@ -48,5 +48,5 @@ The following example shows the lifecycle. Let's assume that we have already rel
 | 3.4.0 | 3.5-pre1 | 3.3 line ends, 3.4 line is now stable, starting new unstable 3.5 line |
 | ... | ... | several bug fixes for 3.4 line |
 | 3.4.7 | 3.5-RC | last bug fix release for 3.4 line, 3.5 release candidate |
-| 3.5.0 | 4.0-pre1 | last bug fix release for 3.3 line, 3.4 release candidate |
+| 3.5.0 | 4.0-pre1 | 3.4 line ends, 3.5 line is now stable, starting new unstable 4.0 line, which contains new features |
 | ... | ... | ... |
