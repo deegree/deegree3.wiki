@@ -22,8 +22,31 @@ This has some implications.
  * PATCH versions contain only backwards-compatible bug fixes. Upgrading to a new release version is considered  easy and safe.
 
 ## For developers
- * MAJOR versions allow to make incompatible API changes. Changing the signature of a public method, remove or move a public class or interface to a different package. Creating new packages and types are considered as API changes too.
+ * MAJOR versions allow to make incompatible API changes. Changing the signature of a public method, remove or move a public class or interface to a different package. Creating new packages and types are considered as API changes too. As well as changes to the configuration files!
  * MINOR versions allow to add functionality in a backwards-compatible manner by adding a protected or private method. 
  * PATCH versions allow to make backwards-compatible bug fixes by changing a method implementation block only! You can add private methods only!
 
 Read more about semantic versioning here: http://semver.org/
+
+# Stable vs unstable version
+## Stable version
+A stable version is the current line of releases which has been tested and is virtually "bug free". 
+## Unstable version
+An unstable version has not been tested (only automatic unit and integration tests) and is still under development. A unstable version replaces the previous version when it is finally released. It also indicates the public announcement of the launch of any new version (stable). Where the term 'release' indicates a particular version of a deegree web services.
+## Lifecycle
+The following example shows the lifecycle. Let's assume that we have already released 3.3.0 and move on towards 3.4.:
+
+| Stable | Unstable | Comment |
+| :------:  | :-----: | :------: |
+| 3.3.0 | 3.4-pre1 | With releasing 3.3.0 the trunk is set to 3.4 |
+| 3.3.1 | 3.4-pre2 | bug fix release for 3.3 line |
+| 3.3.2 | 3.4-pre3 | bug fix release for 3.3 line |
+| 3.3.3 | 3.4-pre4 | bug fix release for 3.3 line |
+| ... | ... | several bug fixes for 3.3 line |
+| 3.3.6 | 3.4-pre6 | bug fix release for 3.3 line |
+| 3.3.7 | 3.4-RC | last bug fix release for 3.3 line, 3.4 release candidate |
+| 3.4.0 | 3.5-pre1 | 3.3 line ends, 3.4 line is now stable, starting new unstable 3.5 line |
+| ... | ... | several bug fixes for 3.4 line |
+| 3.4.7 | 3.5-RC | last bug fix release for 3.4 line, 3.5 release candidate |
+| 3.5.0 | 4.0-pre1 | last bug fix release for 3.3 line, 3.4 release candidate |
+| ... | ... | ... |
