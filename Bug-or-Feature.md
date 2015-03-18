@@ -1,17 +1,23 @@
-This section is meant to clarify when we consider a bug as a defect, enhancement or a feature. 
+This section is meant to clarify when we consider an issue reported as a defect, enhancement or a feature. 
 # Bugs
 Bugs, defects or issues, are things that need to be fixed urgently (ideally, in the next release) and do impair the functionality of the software.
-For users: Please have a look on our [Bug Report writing Guidelines] (Bug-Report-writing-Guidelines).
-For developers: commit a bug fix for the current stable **and** the unstable version as two separate pull requests.
+## For users: 
+Please have a look on our [Bug Report writing Guidelines] (Bug-Report-writing-Guidelines).
+
+## For developers: 
+Please commit a bug fix for the current stable **and** the unstable version as two separate pull requests.
 
 # Enhancements
 Enhancements, improvements are things which are implemented for the current stable version and improve an already implemented feature of deegree.
-For developers: commit an enhancement for the current stable **and** the unstable version as two separate pull requests.
+## For developers: 
+Please commit an enhancement for the current stable **and** the unstable version as two separate pull requests.
 
 # Features
 Feature requests are things that need to be added at some point in the future and will add **new** functionality to the software.
-For users: Please have a look on our [Feature Request writing Guidelines] (Feature-Request-writing-Guidelines).
-For developers: commit a new feature for the unstable version only! The TMC will **not except** new features for the current stable version! Please read the following paragraph about semantic versioning which explains why.
+## For users: 
+Please have a look on our [Feature Request writing Guidelines] (Feature-Request-writing-Guidelines).
+## For developers: 
+Please commit a new feature for the unstable version only! The TMC will **not except** new features for the current stable version! Please read the following paragraph about semantic versioning which explains why.
 
 # Semantic versioning
 Each release of deegree has a version number. The version number has the pattern 3.4.0 or in general MAJOR.MINOR.PATCH.
