@@ -22,6 +22,7 @@ NOTE: You need to exchange 3.3.11 with the correct version.
  * Update Download page: http://www.deegree.org/Download
  * Update Documentation page: http://www.deegree.org/Documentation
  * Post a new blog entry: http://www.deegree.org/blog
+ * Send a tweet for #deegree_org at twitter: https://twitter.com/deegree_org
 
 ## Update tmc-meeting page
 https://github.com/deegree/deegree3/wiki
