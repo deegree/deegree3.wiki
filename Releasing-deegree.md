@@ -1,6 +1,13 @@
 ## Run Jenkins jobs
 
-NOTE: In order to avoid rollbacks, it's a good idea to run the 3.3/3.4 jobs as normal (non-release) jobs first and only to go on if these builds succeed.
+NOTE: You need to be logged in to Jenkins, otherwise the relevant actions are not available.
+
+In order to avoid the need for manual rollbacks, always run the 3.3/3.4 jobs as normal (non-release) jobs first and only to go on if these builds succeed:
+
+ * 3.3: [Link](http://buildserver.deegree.org/job/deegree-3.3-master/) -> "Build Now"
+ * 3.4: [Link](http://buildserver.deegree.org/job/deegree-3.4-master/) -> "Build Now"
+
+If both builds worked fine (status: blue), perform the actual release:
 
  * 3.3: [Link](http://buildserver.deegree.org/job/deegree-3.3-master/) -> "Perform Maven Release"
  * 3.4: [Link](http://buildserver.deegree.org/job/deegree-3.4-master/) -> "Perform Maven Release"
