@@ -18,11 +18,9 @@ Login to plaza.deegree.org (ssh), then:
 
 ```
 cd /var/www/download.deegree.org/documentation/
-./getDocsForReleaseVersion.sh 3.3.11
-sudo su
-chown -R www-data:www-data 3.3.11
+./getDocsForReleaseVersion.sh 3.3.XY
 ```
-NOTE: You need to exchange 3.3.11 with the correct version.
+NOTE: You need to exchange 3.3.XY with the correct version.
 
 ## Update homepage
  * Login to website: http://www.deegree.org/
