@@ -13,6 +13,16 @@ If both builds worked fine (status: blue), perform the actual release:
  * 3.4: [Link](http://buildserver.deegree.org/job/deegree-3.4-master/) -> "Perform Maven Release"
  * Schema Upload (3.4): [Link](http://buildserver.deegree.org/job/deegree-3.4-upload-schemas/) -> "Build Now"
 
+If a release build fails, clean up Jenkins before continuing:
+
+ * Log in to plaza.deegree.org via SSH. Become hudson: sudo su - hudson
+ * Change to checkout directory: cd /home/hudson/hudson-builds/{Jenkins Job}/workspace
+ * Check status: git status
+ * Remove untracked files: git clean -fd
+ * Revert changes: git reset --hard master (if commits have been made by release plugin, reset to specific commit)
+ * Remove tag if necessary: git tag -d {Release tag}
+ * Remove remote tag if necessary: git push origin/master :refs/tags/{Release tag}
+
 ## Publish the handbook
 Login to plaza.deegree.org (ssh), then:
 
