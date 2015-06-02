@@ -1,10 +1,10 @@
 This page gives you an overview to deegree's infrastructure
 
 # Servers
-At the moment there are three servers for the usage of the deegree project:
- * demo server: Provided by lat/lon GmbH. The services are available through the links provides on the [demo overview site](http://www.deegree.org/Demo).
- * build server: Provided by lat/lon GmbH. On this server nightly builds and releases are built on a Jenkins server.
- * web server: Provided by lat/lon GmbH. The web server hosts several web services: website, artifact repository, downloads, schemas and API-documentation.
+At the moment there are is one server provided by lat/lon GmbH for the usage of the deegree project hosting:
+ * Online Demos: The services are available through the links provides on the [demo overview site](http://www.deegree.org/Demo).
+ * build server: On this server nightly builds and releases are built on a [Jenkins CI server] (http://buildserver.deegree.org).
+ * web server: The web server hosts several web services: [website] (http://www.deegree.org), [artifact repository] (http://repo.deegree.org), downloads, schemas and API-documentation.
 
 # Services
  * demo services: The deegree project hosts demo services of the latest stable release and the latest pre-release. These can be found through the [demo overview site](http://www.deegree.org/Demo).
