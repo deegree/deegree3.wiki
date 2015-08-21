@@ -4,7 +4,7 @@ You can submit all kinds of issues. In case the service configuration does not w
 
 Before reporting a bug please make every effort to resolve the problem yourself. Then check the [Open Bugs Report] (https://github.com/deegree/deegree3/issues?q=is%3Aissue+is%3Aopen+label%3Abug) if a similar issue has been reported already.
 
-If you need help, ask on the [users mailing list] (https://lists.sourceforge.net/lists/listinfo/deegree-users) and read the article [requesting community support] (http://deegree.org/community/guidelines) first. The issue tracker is a tool to track bug reports and feature requests and is **not** a support forum! In case of questions on how to configure your own system, or how to interpret some error message or behaviour that you do not understand, please ask on the [users mailing list] (https://lists.sourceforge.net/lists/listinfo/deegree-users). A good place to get support is also at [stackoverflow.com] (http://stackoverflow.com/questions/tagged/deegree). Use the tag "deegree" to link it to our project.
+If you need help, ask on the [users mailing list] (https://lists.sourceforge.net/lists/listinfo/deegree-users) and read the article [requesting community support] (http://deegree.org/community/guidelines) first. The issue tracker is a tool to track bug reports and feature requests and is **not** a support forum! In case of questions on how to configure your own system, or how to interpret some error message or behaviour that you do not understand, please ask on the [users mailing list] (https://lists.sourceforge.net/lists/listinfo/deegree-users). A good place to get support is also at [gis.stackexchange.com] (https://gis.stackexchange.com/questions/tagged/deegree). Use the tag "deegree" to link it to our project.
 
 # Principles
 
