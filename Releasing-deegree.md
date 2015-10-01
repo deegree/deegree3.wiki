@@ -12,6 +12,7 @@ If both builds worked fine (status: blue), perform the actual release:
  * 3.3: [Link](http://buildserver.deegree.org/job/deegree-3.3-master/) -> "Perform Maven Release"
  * 3.4: [Link](http://buildserver.deegree.org/job/deegree-3.4-master/) -> "Perform Maven Release"
 with the default settings.
+
 Then continue with:
  * Schema Upload (3.4): [Link](http://buildserver.deegree.org/job/deegree-3.4-upload-schemas/) -> "Build Now"
 
