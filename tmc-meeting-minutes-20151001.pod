@@ -1,4 +1,4 @@
-<p>
+<pre>
 [10:09] <tfr42> Hello,
 [10:09] <Dirk_> Hello
 [10:09] <tfr42> are we ready to start?
@@ -215,4 +215,4 @@
 [12:30] <tfr42> thanks a lot for your time and your contributions
 [12:30] <copierrj> cu, bye
 [12:30] <tfr42> bye
-</p>
+</pre>
