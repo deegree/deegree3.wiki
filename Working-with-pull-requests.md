@@ -30,4 +30,4 @@ Any pull request must meet the following base requirements, before it is conside
 * It must be possible to merge it automatically.
 * It must compile without errors and must not break any existing unit or integration tests. [Here's a description] (Building-deegree3) for checking this yourself.
 * New features that add configuration files / options need to include corresponding documentation updates for the webservices handbook.
-* A pull request for stable must come with a corresponding pull for master, or otherwise guarantee that the bugfix/improvement is not lost in the next version.
+* A pull request for the current version branch (current stable version) must come with a corresponding pull for master branch (current unstable version), or otherwise guarantee that the bugfix/improvement is not lost in the next version.
