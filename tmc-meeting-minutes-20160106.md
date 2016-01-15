@@ -1,3 +1,4 @@
+<pre>
 [10:00] <tfr42> Hello!
 [10:00] <tfr42> Shall we open the voice channel?
 [10:01] <mrsnyder> good morning and a happy new year everyone
@@ -35,3 +36,4 @@
 [11:04] <tfr42> bye
 [11:04] <copierrj> bye
 [11:05] <StephanR> bye
+</pre>
