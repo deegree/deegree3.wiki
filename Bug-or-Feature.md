@@ -2,7 +2,7 @@ This section is meant to clarify when we consider an issue reported as a defect,
 # Bugs
 Bugs, defects or issues, are things that need to be fixed urgently (ideally, in the next release) and do impair the functionality of the software.
 ## For users: 
-Please have a look on our [Bug Report writing Guidelines] (Bug-Report-writing-Guidelines).
+Please have a look on our [Bug Report writing Guidelines](Bug-Report-writing-Guidelines).
 
 ## For developers: 
 Please commit a bug fix for the current stable **and** the unstable version as two separate pull requests.
@@ -15,7 +15,7 @@ Please commit an enhancement for the current stable **and** the unstable version
 # Features
 Feature requests are things that need to be added at some point in the future and will add **new** functionality to the software.
 ## For users: 
-Please have a look on our [Feature Request writing Guidelines] (Feature-Request-writing-Guidelines).
+Please have a look on our [Feature Request writing Guidelines](Feature-Request-writing-Guidelines).
 ## For developers: 
 Please commit a new feature for the unstable version only! The TMC will **not except** new features for the current stable version! Please read the following paragraph about semantic versioning which explains why.
 
