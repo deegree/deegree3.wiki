@@ -21,4 +21,4 @@ For public transport please have a look on <http://www.bvg.de>
 * pending request for reimbursement at FOSSGIS e.v <http://www.fossgis.de/wiki/DeegreeCodeSprintBerlin2014>
 
 ## Registration
-Please participate in our doodle http://doodle.com/yz23w3b97vw37ayx
+is closed!
