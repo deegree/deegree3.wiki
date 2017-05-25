@@ -36,7 +36,7 @@ If you want to run deegree-webservices inside Eclipse: Right click on the "deegr
 
 # IntelliJ IDEA
 ## Clone the deegree3 repository
-First, clone the deegree3 repository to a local directory and check out the version that you want to work on. See [Building deegree3] (Building-deegree3) for details.
+First, clone the deegree3 repository to a local directory and check out the version that you want to work on. See [Building deegree3](Building-deegree3) for details.
 
 ## Import the deegree3 project sources
 In InteliJ IDEA, navigate to "File" -> "Import Project", choose the folder containing the deegree sources and click on "okay". In the next window choose "Import Project from external model" and "maven". The next window does not need any configuration and the import should start after clicking on "finish".
