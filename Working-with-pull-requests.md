@@ -1,12 +1,12 @@
 ## Use of pull requests within the deegree project
 
-To make best use of GitHub's [fork and pull development model] (https://help.github.com/articles/using-pull-requests#fork--pull), we use the following procedure:
+To make best use of GitHub's [fork and pull development model](https://help.github.com/articles/using-pull-requests#fork--pull), we use the following procedure:
 
 * No major changes are pushed into the main repositories of the deegree group directly
 * Everybody is invited to fork the deegree repositories on GitHub
-* If you want a code enhancement to be included, please [prepare a pull request] (https://help.github.com/articles/using-pull-requests)
+* If you want a code enhancement to be included, please [prepare a pull request](https://help.github.com/articles/using-pull-requests)
 * deegree's technical management committee (TMC) will review pending pull requests and merge the ones that are ready to go into the main repository. This is part of the [biweekly TMC meetings](http://wiki.deegree.org/deegreeWiki/TmcMeeting).
-* Everybody is invited to join the [TMC meetings] (http://wiki.deegree.org/deegreeWiki/TmcMeeting) to talk about the pull requests, especially the actual implementers!
+* Everybody is invited to join the [TMC meetings](http://wiki.deegree.org/deegreeWiki/TmcMeeting) to talk about the pull requests, especially the actual implementers!
 
 ## Creating your own pull request
 
@@ -28,6 +28,6 @@ If the deegree master is changed during your implementation phase, it might be a
 Any pull request must meet the following base requirements, before it is considered for inclusion:
 
 * It must be possible to merge it automatically.
-* It must compile without errors and must not break any existing unit or integration tests. [Here's a description] (Building-deegree3) for checking this yourself.
+* It must compile without errors and must not break any existing unit or integration tests. [Here's a description](Building-deegree3) for checking this yourself.
 * New features that add configuration files / options need to include corresponding documentation updates for the webservices handbook.
 * A pull request for the current version branch (current stable version) must come with a corresponding pull for master branch (current unstable version), or otherwise guarantee that the bugfix/improvement is not lost in the next version.
