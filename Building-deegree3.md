@@ -3,8 +3,8 @@ This page describes how to build deegree3 from the command line.
 # System requirements
 
 * Compatible JDK ([OpenJDK 7](http://openjdk.java.net/install/), [Oracle Java 7 or Oracle Java 6](http://www.oracle.com/technetwork/java/javase/downloads/index.html))
-* [Apache Maven 3.0.5 or higher] (http://maven.apache.org)
-* [Git 1.7 or higher] (https://git-scm.com/)
+* [Apache Maven 3.0.5 or higher](http://maven.apache.org)
+* [Git 1.7 or higher](https://git-scm.com/)
 
 # Cloning the deegree3 repository
 
