@@ -1,7 +1,7 @@
 This page gives you an overview to deegree's infrastructure
 
 # Servers
-At the moment there are is one server provided by [FOSSGIS e.v, Germany](http://www.fossgis.de), domain owned by [OSGeo](http://www.osgeo.org) for the usage of the deegree project hosting:
+At the moment there are is one server provided by [FOSSGIS e.v, Germany](http://www.fossgis.de), domain owned by [Open Source Geospatial Foundation](http://www.osgeo.org) for the usage of the deegree project hosting:
  * Online Demos: The services are available through the links provides on the [demo overview site]http://www.deegree.org/Demo).
  * build server: On this server nightly builds and releases are built on a [Jenkins CI server](http://buildserver.deegree.org).
  * web server: The web server hosts several web services: [website](http://www.deegree.org), [artifact repository](http://repo.deegree.org), downloads, schemas and API-documentation.
