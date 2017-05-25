@@ -24,6 +24,14 @@ If you need help, ask on the [users mailing list] (https://lists.sourceforge.net
   * Version: provide the version of deegree
 * Milestone: leave this field empty. The milestone will be set by the TMC members.
 
+# Reporting a security vulnerability
+If you encounter a security vulnerability in deegree please take care to report the issue in a responsible fashion:
+
+ * Keep exploit details out of the issue report (send to TMC privately – just like you would do for sensitive sample data)
+Mark the issue as a vulnerability!
+ * Be prepared to work with Technical Management Committee (TMC) members on a solution!
+ * Keep in mind TMC members are volunteers and an extensive fix may require fundraising and other kinds of contributions!
+
 # Ticket lifecycle
 
 * After submitting a bug report the ticket will have state **waiting for triage**. In this state the TMC or the reporter will search for volunteers to fix this bug.
