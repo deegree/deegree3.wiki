@@ -12,7 +12,7 @@ Tested version: Eclipse EE 4.3.1
 
 ## Clone the deegree3 repository
 
-First, clone the deegree3 repository to a local directory and check out the version that you want to work on. See [Building deegree3] (Building-deegree3) for details.
+First, clone the deegree3 repository to a local directory and check out the version that you want to work on. See [Building deegree3](Building-deegree3) for details.
 
 **NOTE:** Don't use m2eclipse functionality like "Checkout Maven Projects from SCM" or "Materialize Maven Projects from SCM" for cloning. It would automatically activate the m2eclipse builder.
 
