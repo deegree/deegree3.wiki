@@ -14,4 +14,4 @@ At the moment there are is one server provided by [FOSSGIS e.v, Germany](http://
  * apidoc: through the [apidoc server](http://apidoc.deegree.org) you can access api documentation of a lot of recent deegree versions.
  * schemas: through the [schema server](http://schemas.deegree.org) the deegree project provides a large number of schemas used by the deegree services.
  * issue tracker: The [issue tracker](https://github.com/deegree/deegree3/issues) is hosted at github. It provides access to bugs and feature requests. You can view bugs and feature requests and create new ones.
- * wiki: The [deegree wiki](http://wiki.deegree.org) is provided by lat/lon GmbH. You can find various documentation about older deegree version in this wiki. As in most wikis some pages are outdated, others still very helpful.
+ * wiki: The old [deegree wiki](http://wiki.deegree.org) is still running. You can find various documentation about older deegree version in this wiki. As in most wikis some pages are outdated, others still very helpful.
