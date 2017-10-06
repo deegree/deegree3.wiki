@@ -9,9 +9,11 @@ The TMC members are keeping access information to the server in a shared passwor
 
 # Services
  * demo services: The deegree project hosts demo services of the latest stable release and the latest pre-release. These can be found through the [demo overview site](http://www.deegree.org/Demo).
+ * deegree OGC reference implementation: Hosted at http://cite.deegree.org/deegree-webservices-3.4-RC3/.
  * build service: The Jenkins build server is responsible for creating nightly builds and release builds and uploading them to the repository. On the [overview page](http://buildserver.deegree.org) you can see the current status of the builds.
  * repository: The [nexus repository server](http://repo.deegree.org) grants easy access to the maven artifacts build by the build server.
- * download: the deegree documentation is provided by this service. 
+ * documentation: the [deegree documentation](http://www.deegree.org/documentation) is provided by this service. 
+ * download: the [download archives](http://www.deegree.org/download) are available there.
  * apidoc: through the [apidoc server](http://apidoc.deegree.org) you can access api documentation of a lot of recent deegree versions.
  * schemas: through the [schema server](http://schemas.deegree.org) the deegree project provides a large number of schemas used by the deegree services.
  * issue tracker: The [issue tracker](https://github.com/deegree/deegree3/issues) is hosted at github. It provides access to bugs and feature requests. You can view bugs and feature requests and create new ones.
