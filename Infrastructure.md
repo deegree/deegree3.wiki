@@ -5,7 +5,8 @@ At the moment there are is one server provided by [FOSSGIS e.v, Germany](http://
  * Online Demos: The services are available through the links provides on the [demo overview site](http://www.deegree.org/Demo).
  * build server: On this server nightly builds and releases are built on a [Jenkins CI server](http://buildserver.deegree.org).
  * web server: The web server hosts several web services: [website](http://www.deegree.org), [artifact repository](http://repo.deegree.org), downloads, schemas and API-documentation.
-The TMC members are keeping access information to the server in a shared password safe. 
+
+The TMC members are keeping access information to the server in a shared password safe. Further information about the server is available in the [FOSSGIS wiki](https://www.fossgis.de/wiki/IT-Technik).
 
 # Services
  * **demo services**: The deegree project hosts demo services of the latest stable release and the latest pre-release. These can be found through the [demo overview site](http://www.deegree.org/Demo).
