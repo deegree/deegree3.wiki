@@ -63,4 +63,5 @@ See an example here:
 ```
 
 ## Dealing with exceptions in deegree
-TBD
+As a starting point read the following post which gives an overview of dos and don'ts:
+https://nobugsproject.com/2017/05/28/11-mistakes-java-developers-make-when-using-exceptions/
