@@ -1,4 +1,4 @@
-# TMC Meeting Minutes 2017-12-01 11-12 CET#  
+# TMC Meeting Minutes 2017-12-01 11-12 CET
 ```
 [11:03] <copierrj> hi
 [11:03] <StephanR> hi
