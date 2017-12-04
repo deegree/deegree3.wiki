@@ -44,7 +44,7 @@
 [12:09] <tfr42> OK?
 [12:09] <copierrj> +1
 [12:09] <StephanR> +1
-[12:09] <tfr42> OK, we will preapre the release 3.4-RC5
+[12:09] <tfr42> OK, we will preapre the release 3.4-RC6
 [12:12] <tfr42> next TMC meeting
 [12:12] <tfr42> 2018-01-12 11-12 CET
 [12:13] <copierrj> +1
