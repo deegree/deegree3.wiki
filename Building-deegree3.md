@@ -2,7 +2,7 @@ This page describes how to build deegree3 from the command line.
 
 # System requirements
 
-* Compatible JDK ([OpenJDK 7](http://openjdk.java.net/install/), [Oracle Java 7 or Oracle Java 6](http://www.oracle.com/technetwork/java/javase/downloads/index.html))
+* Compatible JDK ([OpenJDK 8](http://openjdk.java.net/install/), [Oracle Java 8](http://www.oracle.com/technetwork/java/javase/downloads/index.html))
 * [Apache Maven 3.0.5 or higher](http://maven.apache.org)
 * [Git 1.7 or higher](https://git-scm.com/)
 
@@ -21,7 +21,7 @@ You'll probably want to [fork](https://help.github.com/articles/fork-a-repo) the
 Now, change to the ``deegree3`` directory and check out the version that you want to build, e.g.
 
 ```bash
-git checkout deegree-3.3.8
+git checkout 3.3-master
 ```
 
 Hint: Use ``git checkout master`` to get the latest development version. Use ``git tag`` to find out all tags (versions) that can be checked out. The following command shows the list of all tags:
@@ -32,7 +32,7 @@ git tag | grep "^deegree-[0-9].*\|^[0-9]." | sort
 
 Pick a tag and enter:
 ```bash
-git checkout tags/deegree-3.4-pre10
+git checkout tags/deegree-3.4-RC2
 ```
 
 # Invoking Maven
@@ -89,5 +89,5 @@ mvn site
 ```
 To deploy the site use:
 ```bash
-site:attach-descriptor site-deploy
+mvn site-deploy
 ```
