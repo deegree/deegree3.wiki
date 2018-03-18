@@ -1,8 +1,9 @@
 The deegree team will meet at the [OSGeo Code Sprint 2018](https://wiki.osgeo.org/wiki/OSGeo_Code_Sprint_2018) in Bonn Base Camp.
 Planned working items:
 
-- release 3.4
+- prepare release 3.4
 - update build server and jobs
 - prepare new release policy
-- [bug fixes](https://github.com/deegree/deegree3/issues)
-- ..
+- merge open [pull requests](https://github.com/deegree/deegree3/pulls?q=is%3Aopen+is%3Apr+milestone%3A3.4)
+- [TMC tasks](https://github.com/deegree/deegree3/issues?q=is%3Aopen+is%3Aissue+label%3A%22TMC+discussion%22)
+- [bug fixes](https://github.com/deegree/deegree3/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
