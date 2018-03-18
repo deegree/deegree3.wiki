@@ -1,4 +1,4 @@
-The deegree team will meet at the [OSGeo Code Sprint 2018](https://wiki.osgeo.org/wiki/OSGeo_Code_Sprint_2018) in Bonn Base Camp.
+The deegree team will meet on Monday 2018-03-19, 9:30-18:00 CET at the [OSGeo Code Sprint 2018](https://wiki.osgeo.org/wiki/OSGeo_Code_Sprint_2018) in Bonn Base Camp.
 Planned working items:
 
 - prepare release 3.4
