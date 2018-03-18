@@ -1,7 +1,7 @@
 Not all information has been transferred from the old wiki yet. Please see:
 
 * [Coding Guidelines (partially outdated)](http://wiki.deegree.org/deegreeWiki/deegree3/CodingPractices)
-* [Contributor guidelines (partially outdated)](http://wiki.deegree.org/deegreeWiki/deegreeCommitterGuidelines)
+* [Contributor guidelines](../../blob/master/CONTRIB.md)
 * [Test Practices](Test-Practices)
 
 ## Source code formatting in Eclipse
