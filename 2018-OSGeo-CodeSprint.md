@@ -7,3 +7,4 @@ Planned working items:
 - merge open [pull requests](https://github.com/deegree/deegree3/pulls?q=is%3Aopen+is%3Apr+milestone%3A3.4)
 - [TMC tasks](https://github.com/deegree/deegree3/issues?q=is%3Aopen+is%3Aissue+label%3A%22TMC+discussion%22)
 - [bug fixes](https://github.com/deegree/deegree3/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
+- Add new project for docker - https://github.com/deegree/deegree3-docker
