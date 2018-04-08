@@ -15,7 +15,7 @@ Enter an issue and fill the following fields:
  * Funding
   *   Tell the community if you have money to fund this feature request or not. If you plan to implement the feature yourself this is a kind of funding as well. 
 * Label: Please add the label "feature" to the ticket
-* Milestone: leave this field empty. The milestone will be set by the TMC members. 
+* Milestone: leave this field empty. The milestone will be set by the TMC members as soon as a pull request is provided. 
 
 # Process and lifecycle of a feature request
 
