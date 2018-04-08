@@ -22,7 +22,7 @@ If you need help, ask on the [users mailing list](https://lists.sourceforge.net/
   * Actual and expected behaviour
   * Additional information on version, platforms, database, Java EE servlet container, JVM vendor, ...
   * Version: provide the version of deegree
-* Milestone: leave this field empty. The milestone will be set by the TMC members.
+* Milestone: leave this field empty. The milestone will be set by the TMC members in case a pull request is provided.
 
 # Reporting a security vulnerability
 If you encounter a security vulnerability in deegree please take care to report the issue in a responsible fashion:
