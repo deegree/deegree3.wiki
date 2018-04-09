@@ -78,7 +78,7 @@
 (12:21) &lt;copierrj&gt;+1  
 (12:21) &lt;dstenger&gt;+1  
 (12:21) &lt;StephanR&gt;+1  
-(12:23) &lt;tfr42&gt;2018-03-20 at the same time?  
+(12:23) &lt;tfr42&gt;2018-04-20 at the same time?  
 (12:23) &lt;tfr42&gt;11-12 CEST  
 (12:23) &lt;copierrj&gt;+1  
 (12:24) &lt;StephanR&gt;+1  
