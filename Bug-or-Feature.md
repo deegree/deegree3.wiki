@@ -23,9 +23,9 @@ Please commit a new feature for the unstable version only! The TMC will **not ex
 Each release of deegree has a version number. The version number has the pattern 3.4.0 or in general MAJOR.MINOR.PATCH.
 This has some implications.
 ## For users
- * MAJOR versions provides new features but can also drop features. Major versions can result in changes to the deegree workspace configuration.
- * MINOR versions will contain enhancements or small improvements and are considered to be backwards-compatible to the previous version of the same release line.
- * PATCH versions contain only backwards-compatible bug fixes. Upgrading to a new release version is considered  easy and safe.
+ * MAJOR versions provides new features but can also drop features. Major versions can result in changes to the deegree workspace configuration. An upgrade of configuration files may be needed!
+ * MINOR versions will contain enhancements or small improvements and are considered to be backwards-compatible to the previous version of the same release line. Configuration files may include backward compatible changes such as optional attributes or elements.
+ * PATCH versions contain only backwards-compatible bug fixes. Upgrading to a new release version is considered  easy and safe. No changes to the deegree configuration files needed.
 
 ## For developers
  * MAJOR versions allow to make incompatible API changes. Changing the signature of a public method, remove or move a public class or interface to a different package. Creating new packages and types are considered as API changes too. As well as changes to the configuration files!
