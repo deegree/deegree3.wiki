@@ -92,3 +92,7 @@ To deploy the site use:
 ```bash
 mvn site-deploy
 ```
+
+# How to setup your IDE
+
+Proceed with [setting up deegree local working copy in your IDE](Setting-up-deegree3-in-your-IDE).
