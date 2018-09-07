@@ -4,7 +4,7 @@ This page is meant to be the central starting point for developer documentation 
 If you'd like to work on deegree, please read our [developer guidelines](Developer-Guidelines). We do value unit and integration tests. Proposals how to test deegree can be found under [test practices](Test-Practices).
 
 # API documentation 
-The current [Maven site](http://buildserver.deegree.org/job/deegree-3.4-site) and [API documentation](http://buildserver.deegree.org/job/deegree-3.4-site) can be found at our server https://apidoc.deegree.org/. 
+The current [Maven site](http://buildserver.deegree.org/job/deegree-3.4-site/site/) and [API documentation](http://buildserver.deegree.org/job/deegree-3.4-site/site/apidocs/index.html) can be found at our server https://apidoc.deegree.org/. 
 
 # deegree artifacts
 All deegree artifacts are available over our http://repo.deegree.org/ server.
