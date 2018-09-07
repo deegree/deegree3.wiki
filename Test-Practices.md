@@ -10,6 +10,8 @@ Status: Draft (needs to be discussed)
 * Unit Tests should not produce any console output nor produce log messages on TRACE, or DEBUG level
 * Unit Tests are following the naming convention *Test.java or *TestCase.java
 * Unit Tests are executed by the Maven surefire plugin during the maven lifecycle phase test
+* Unit Tests are provided for all behavior changes of deegree!
+* Unit Tests verifying bug fixed provide test methods where the method name includes the issue ID such as "verifyThatIssue4232<SUMMARY>IsFixed"
 
 Found the following issues when building 3.3.7 without network connection
 
@@ -30,4 +32,3 @@ I suggest to solve these failures by removing the external dependencies or mocki
 * Integration Tests are executed by the Maven failsafe plugin during the maven lifecycle phase integration-test
 * Integration Tests are following the naming convention *IT.java, *IntegrationTest.java, or *PerformanceTest.java
 * Integration Tests can be much slower than unit tests
-
