@@ -1,12 +1,5 @@
 # TMC Meeting Minutes 2018-08-24  
 
-(10:59) - Sie sind nun in #deegree  
-(10:59) - niven.freenode.net setzt den Mode: +ns   
-(10:59) - services. setzt den Mode: -o StephanR   
-(10:59) - niven.freenode.net: *** Notice -- TS for #deegree changed from 1535101175 to 1260430073  
-(10:59) - services. setzt den Mode: +ct-s   
-(10:59) - ChanServ joined  
-(10:59) - services. setzt den Mode: +o ChanServ   
 (10:59) - ChanServ hat das Topic gesetzt: Welcome to deegree, an OSGeo project. Visit the main project page at http://deegree.org and our wiki at http://wiki.deegree.org with lots of extra info. Check out a running system at http://demo.deegree.org and follow us on twitter @deegree_org.  
 (11:00) - tfr42 joined  
 (11:00) &lt;tfr42&gt;Hello!  
