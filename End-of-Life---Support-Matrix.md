@@ -1,0 +1,21 @@
+Versions of Java, Tomcat and Databases supported by which versions of deegree (still under discussion):
+
+| deegree (EOL Date) | Java SE | Java EE | Tomcat  | PostgreSQL/PostGIS | Oracle (Spatial) | MS SQL Server |
+| ------------------ |:-------:|:-------:|:-------:|:------------------:|:----------------:|:-------------:|
+| 3.5                | 11+(*)    |         | 9.0+  | 10.0-11.0+/2.5+            |                  |               |
+| 3.4.3 (planned 2019/01)| 1.8     |         | 8.5+       | 9.3-9.6/2.2-2.4 | 11.2,12.2        |               |
+| 3.3.21 (EOL 2018/04)| 1.6+   |         | 7.0+       |                    |                  |               |
+| 3.2.5 (EOL 2013)   | 1.6+    |         | 6.0+ (EOL) |                    |                  |               |
+| 3.1.2 (EOL 2013)   | 1.6+    |         | 5.0+ (EOL) |                    |                  |               |
+| 3.0.4 (EOL 2012)   | 1.6+    |         | 5.0+ (EOL) |                    |                  |               |
+| 2.5 (EOL 2012)     | 1.5+    |         | 3.0+ (EOL) |                    |                  |               |
+
+(*) As of Java 11 OpenJDK shall be fully supported
+
+## EOL for listed software
+- Oracle JDK: <http://www.oracle.com/technetwork/java/javase/eol-135779.html>
+- Apache Tomcat: <http://tomcat.apache.org/whichversion.html>
+- PostgreSQL: <https://www.postgresql.org/support/versioning/>
+- PostGIS: <https://trac.osgeo.org/postgis/wiki/UsersWikiPostgreSQLPostGIS>
+- Oracle DB: <http://www.oracle.com/us/support/library/lifetime-support-technology-069183.pdf>
+- MS SQL Server: <https://support.microsoft.com/en-us/lifecycle/search/1044>
