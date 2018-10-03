@@ -1,4 +1,4 @@
-Versions of Java, Tomcat and Databases supported by which versions of deegree web services:
+Versions of Java, Tomcat and Databases supported by which versions of deegree web services. In parentheses the end of life (EOL) date is given.
 
 | deegree (EOL Date) | Java SE | Java EE | Tomcat  | PostgreSQL/PostGIS | Oracle (Spatial) | MS SQL Server |
 | ------------------ |:-------:|:-------:|:-------:|:------------------:|:----------------:|:-------------:|
