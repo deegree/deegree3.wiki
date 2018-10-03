@@ -46,6 +46,7 @@ Related issues:
 # Can we move to OpenJDK 11 seamlessly?
 
 The goals are: make it run, make it compile, make it fit into Java's new module system.
+
 _TL;DR: No, it's not as easy as it looks like._
 
 ## What needs to be done (in details):
