@@ -85,4 +85,4 @@ Further reading:
 Further reading:
 - <https://github.com/deegree/deegree3/wiki/End-of-Life-and-Support-Matrix>
 
-**Conclusion: Users are requested to upgrade the runtime environment to Java SE 11 using OpenJDK 11 as soon as deegree web services version 3.5 is general available (GA)!**
+**Conclusion: Users are requested to upgrade their runtime environments to Java SE 11 using OpenJDK 11 as soon as deegree webservices version 3.5 is general available (GA)!**
