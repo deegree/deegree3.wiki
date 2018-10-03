@@ -38,6 +38,9 @@ Further reading:
 Related TMC decisions:
 - <https://github.com/deegree/deegree3/wiki/tmc-meeting-minutes-20180928>
 
+Related issues:
+- <https://github.com/deegree/deegree3/issues/929>
+
 **Conclusion: We will focus on OpenJDK!**
 
 # Can we move to OpenJDK 11 seamlessly?
