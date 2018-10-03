@@ -80,7 +80,7 @@ Further reading:
 
 # Will deegree webservices be backwards compatible with JDK 8?
 
-**NO!** As of deegree version 3.5 the support for Java SE 8 will be dropped! 
+**NO!** As of deegree version 3.5 the support for Java SE 8 will be dropped! And Oracle JDK 8 is undergoing the “End of Public Updates” process, which means there are no longer free updates for commercial use after January 2019. 
 
 Further reading:
 - <https://github.com/deegree/deegree3/wiki/End-of-Life-and-Support-Matrix>
