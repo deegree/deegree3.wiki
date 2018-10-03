@@ -2,7 +2,7 @@
 
 The Java release train is following a new track and schedule from Java SE 9 on. There will be a new release every 6 months!
 
-> With the faster release cadence, a new strategy was required for delivering updates. Oracle now produce two JDK binaries: the traditional Oracle JDK and one built purely from OpenJDK source. By JDK 11 these will be functionally equivalent but > not so from the perspective of updates. Each OpenJDK binary will only have updates (security patches and bug fixes) for six months, until the release of the next JDK. The Oracle JDK will have a long-term support (LTS) release every three years. **JDK 8 is currently an LTS; the next will be JDK 11.**
+> With the faster release cadence, a new strategy was required for delivering updates. Oracle now produce two JDK binaries: the traditional Oracle JDK and one built purely from OpenJDK source. By JDK 11 these will be functionally equivalent but  not so from the perspective of updates. Each OpenJDK binary will only have updates (security patches and bug fixes) for six months, until the release of the next JDK. The Oracle JDK will have a long-term support (LTS) release every three years. **JDK 8 is currently an LTS; the next will be JDK 11.**
 
 Quote from <https://www.azul.com/what-comes-after-jdk-8/>
 
