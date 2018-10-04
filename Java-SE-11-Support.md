@@ -10,6 +10,8 @@ Further reading:
 - <https://blogs.oracle.com/java-platform-group/faster-and-easier-use-and-redistribution-of-java-se>
 - <http://www.oracle.com/technetwork/java/javase/eol-135779.html>
 - <https://medium.com/criciumadev/its-time-migrating-to-java-11-5eb3868354f9>
+- <https://developers.redhat.com/blog/2018/09/24/the-future-of-java-and-openjdk-updates-without-oracle-support/>
+- <https://adoptopenjdk.net/>
 
 Related issues:
 - <https://github.com/deegree/deegree3/issues/857>
