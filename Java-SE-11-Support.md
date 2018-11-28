@@ -35,7 +35,7 @@ Further reading:
 - <https://itnext.io/java-is-still-free-c02aef8c9e04>
 - <https://dev.karakun.com/java/2018/06/25/java-releases.html>
 - <https://www.oracle.com/java/java-se-subscription.html>
-
+- <https://medium.com/@javachampions/java-is-still-free-c02aef8c9e04>
 
 Related TMC decisions:
 - <https://github.com/deegree/deegree3/wiki/tmc-meeting-minutes-20180928>
