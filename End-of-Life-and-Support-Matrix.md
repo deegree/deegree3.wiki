@@ -10,7 +10,7 @@ Versions of Java, Tomcat and Databases supported by which versions of deegree we
 | 3.0.4 (EOL 2012)   | 1.6+    | Servlet 2.4+ | 5.0+ (EOL) |                 |             |               |
 | 2.5 (EOL 2012)     | 1.5+    | Servlet 2.3+ | 3.0+ (EOL) |                 |             |               |
 
-(*) Full support for OpenJDK 11 planned. TCK certified OpenJDK recommended! See <https://adoptopenjdk.net> for more information.
+(*) Full support for OpenJDK 11 planned. TCK certified OpenJDK recommended! See our wiki page [Support for Java SE 11](../Java-SE-11-Support) for more information.
 
 ## EOL for listed software
 - Oracle JDK: <http://www.oracle.com/technetwork/java/javase/eol-135779.html>
