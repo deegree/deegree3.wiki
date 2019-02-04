@@ -34,5 +34,12 @@ Any pull request must meet the following base requirements, before it is conside
 
 ## Pull requests marked for deletion
 
-On the rare occaison the TMC decides on not merging a PR into the deegree code base. The TMC tries to support every committer to pass the checklist as described above. In case the PR remains open for approx. 12 months and no substantial improvement has taken place to overcome the requested approvements the TMC will mark a pull request with the label "marked for deletion". After an additional time frame of approx. 1 month the TMC will close the PR.
+On the rare occaison the TMC decides on not merging a PR into the deegree code base a pull request may be closed without being merged. The TMC tries to support every committer to pass the checklist as described above. In case the PR remains open for approx. 12 months and no substantial improvement has taken place to overcome the requested approvements the TMC will mark a pull request with the label ["marked for deletion"](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Aopen+label%3A%22marked+for+deletion%22). After an additional time frame of approx. 1 month the TMC will close the PR.
+
 Please keep in mind: No work will get lost. The code changes are still available and you can easily reopen every closed pull request.
+
+### Lifecycle of on Pull request
+* Open: Waiting for approval by the TMC
+* "Stuck": TMC has asked for improvements but got no feedback from the developer.
+* "Marked for Deletion": The PR was "Stuck" for approx. 12 months without any activity
+* Closed: After label "marked for deletion" was set and an additional month of inactivity the PR will be closed.
