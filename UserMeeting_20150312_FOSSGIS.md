@@ -1,5 +1,5 @@
 # deegree user meeting FOSSGIS 2015
- Thursday 2015-03-12, University Muenster
+ Thursday 2015-03-12, University Muenster, (https://www.fossgis-konferenz.de/2015/)
 
 ## Agenda
 
