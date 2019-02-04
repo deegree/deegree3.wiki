@@ -6,7 +6,7 @@ To make best use of GitHub's [fork and pull development model](https://help.gith
 * Everybody is invited to fork the deegree repositories on GitHub
 * If you want a code enhancement to be included, please [prepare a pull request](https://help.github.com/articles/using-pull-requests)
 * deegree's technical management committee (TMC) will review pending pull requests and merge the ones that are ready to go into the main repository. This is part of the [biweekly TMC meetings](http://wiki.deegree.org/deegreeWiki/TmcMeeting).
-* Everybody is invited to join the [TMC meetings](http://wiki.deegree.org/deegreeWiki/TmcMeeting) to talk about the pull requests, especially the actual implementers!
+* Everybody is invited to join the [TMC meetings](TmcMeeting) to talk about the pull requests, especially the actual implementers!
 
 ## Creating your own pull request
 
@@ -31,3 +31,8 @@ Any pull request must meet the following base requirements, before it is conside
 * It must compile without errors and must not break any existing unit or integration tests. [Here's a description](Building-deegree3) for checking this yourself.
 * New features that add configuration files / options need to include corresponding documentation updates for the webservices handbook.
 * A pull request for the current version branch (current stable version) must come with a corresponding pull for master branch (current unstable version), or otherwise guarantee that the bugfix/improvement is not lost in the next version.
+
+## Pull requests marked for deletion
+
+On the rare occaison the TMC decides on not merging a PR into the deegree code base. The TMC tries to support every committer to pass the checklist as described above. In case the PR remains open for approx. 12 months and no substantial improvement has taken place to overcome the requested approvements the TMC will mark a pull request with the label "marked for deletion". After an additional time frame of approx. 1 month the TMC will close the PR.
+Please keep in mind: No work will get lost. The code changes are still available and you can easily reopen every closed pull request.
