@@ -3,7 +3,19 @@
 
 # Date
 * Thursday, 2019-03-14, 17:30-19:30 CET
+* [Announcement (German)](https://pretalx.com/fossgis2019/talk/7Z3TNX/)
 
 # Agenda
-* tba
-* [Announcement (German)](https://pretalx.com/fossgis2019/talk/7Z3TNX/)
+## Introduction into INSPIRE Network Services with deegree
+* tba (volunteers welcome)
+
+### What's new in deegree ?
+
+* 8 [new features in 3.4.3](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amergeded+milestone%3A3.4+label%3Afeature) 
+* 59 [improvements in 3.4.3](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+milestone%3A3.4+label%3Aenhancement) 
+* 82 [bug fixes in 3.4.3](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+milestone%3A3.4+label%3Abug)
+
+* Funding and contributions welcome?
+ * [contributions welcome](https://github.com/deegree/deegree3/issues?q=is%3Aissue+is%3Aopen+label%3A%22contributions+welcome%22)
+
+### Q&A
