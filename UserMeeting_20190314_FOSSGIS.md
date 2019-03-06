@@ -13,7 +13,7 @@
 
 * 13 [new features in 3.4.4](https://github.com/deegree/deegree3/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amergeded+merged%3A%3E2014-01-01+label%3Afeature+) 
 * 113 [improvements in 3.4.4](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+milestone%3A3.4+label%3Aenhancement) 
-* 82 [bug fixes in 3.4.4](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+milestone%3A3.4+label%3Abug)
+* 171 [bug fixes in 3.4.4](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+milestone%3A3.4+label%3Abug)
 
 * Funding and contributions welcome?
  * [contributions welcome](https://github.com/deegree/deegree3/issues?q=is%3Aissue+is%3Aopen+label%3A%22contributions+welcome%22)
