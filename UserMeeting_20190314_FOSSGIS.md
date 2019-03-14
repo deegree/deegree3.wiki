@@ -7,7 +7,8 @@
 
 # Agenda
 ## Introduction into INSPIRE Network Services with deegree
-* tba (volunteers welcome)
+* BKG - INSPIRE Services configuration available here https://github.com/de-bkg/
+* LGB - Download (WFS) and View Services (WMS) with deegree for annex 1 data themes, HALE for data transformation
 
 ### What's new in deegree ?
 
@@ -23,4 +24,8 @@
 - https://github.com/DirkThalheim/deegree-elf
 - https://github.com/eENVplus/deegree-workspace-eenvplus
 
-### Q&A
+### Questions and request for enhancements
+
+- WMS performance
+- multilanguage support for service capabilities
+- data and service metadata coupling
