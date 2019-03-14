@@ -18,4 +18,9 @@
 * Funding and contributions welcome?
     * [contributions welcome](https://github.com/deegree/deegree3/issues?q=is%3Aissue+is%3Aopen+label%3A%22contributions+welcome%22)
 
+## Public available deegree workspace configurations for INSPIRE
+- https://github.com/de-bkg/deegree-workspace-dlm250-inspire
+- https://github.com/DirkThalheim/deegree-elf
+- https://github.com/eENVplus/deegree-workspace-eenvplus
+
 ### Q&A
