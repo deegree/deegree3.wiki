@@ -39,7 +39,7 @@ If you want to run deegree-webservices inside Eclipse: Right click on the "deegr
 First, clone the deegree3 repository to a local directory and check out the version that you want to work on. See [Building deegree3](Building-deegree3) for details.
 
 ## Import the deegree3 project sources
-In InteliJ IDEA, navigate to "File" -> "Import Project", choose the folder containing the deegree sources and click on "okay". In the next window choose "Import Project from external model" and "maven". The next window does not need any configuration and the import should start after clicking on "finish".
+In IntelliJ IDEA, navigate to "File" -> "Import Project", choose the folder containing the deegree sources and click on "okay". In the next window choose "Import Project from external model" and "maven". The next window does not need any configuration and the import should start after clicking on "finish".
 
 ## Use the deegree3 formatter
-At the moment the deegree project provides no formatter settings for IntelliJ IDEA. So the easiest way is possibly to import the eclipse formatter settings using the [eclipse formatter plugin](http://plugins.jetbrains.com/plugin/?idea&id=6546). Download the plugin, install it, download the [deegree formatter configuration file for eclipse](http://wiki.deegree.org/deegreeWiki/Eclipse?action=AttachFile&do=get&target=deegree-style.xml) and import the settings.
+At the moment the deegree project provides no formatter settings for IntelliJ IDEA. So the easiest way is possibly to import the Eclipse formatter settings using the [eclipse formatter plugin](http://plugins.jetbrains.com/plugin/?idea&id=6546). Download the plugin, install it, download the [deegree formatter configuration file for eclipse](http://wiki.deegree.org/deegreeWiki/attachments/Eclipse/deegree-style.xml) and import the settings.
