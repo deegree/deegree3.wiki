@@ -33,6 +33,8 @@ Mark the issue as a vulnerability!
  * Be prepared to work with Technical Management Committee (TMC) members on a solution!
  * Keep in mind TMC members are volunteers and an extensive fix may require fundraising and other kinds of contributions!
 
+see also our [security policy](https://github.com/deegree/deegree3/blob/master/SECURITY.md).
+
 # Ticket lifecycle
 
 * After submitting a bug report the ticket will have state **open**. In this state the TMC or the reporter will search for volunteers to fix this bug (label **contribution welcome** or **funding welcome**).
