@@ -1,11 +1,8 @@
-**_UNDER DISCUSSION_**
-Besides Java Source Code ([compliant with Java 1.8](https://www.oracle.com/technetwork/java/javase/8-compatibility-guide-2156366.html#A999097)) the deegree project accepts source code in the following formats:
-- JavaScript  must compile with either 
-   - Mozilla Rhino and Maven Plugin using [Rhino JavaScript Compiler ](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/Rhino/JavaScript_Compiler))
-   - native with Nashorn Script Engine
-- Groovy 
-- Kotlin
-- Scala
+The deegree project is committed to the JVM (Java Virtual Machine) and shall focus on Java source code but might accept contributions using other languages which must compile to Java byte code executable on the JVM.
+Currently the deegree project accepts contributions compliant to the [Java Language and Virtual Machine Specifications](https://docs.oracle.com/javase/specs/).
 
-We do not recommend to use the following interfaces and extension mechanism of the JVM:
-- Java Native Interface (JNI) for calling native applications or libraries written in C, C++ or assembler code!
+Contributors may use Groovy, Kotlin, Scala, or JavaScript but are encouraged to get in contact with the TMC to discuss the integration of theses codes into the deegree project.
+
+In the past the deegree project had accepted contributions which use the Java Native Interface (JNI) extension mechanism. Nowadays we don't recommend to use this interface anymore since the JNI allows the execution of  native applications or libraries written in C, C++ or assembler code.
+The issues with JNI is that these extensions are not as easy to deploy.
+**Therefore, optional modules may make use of JNI but for core functions JNI shall not be used!**
