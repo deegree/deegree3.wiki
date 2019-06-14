@@ -1,5 +1,6 @@
-The deegree project is committed to the JVM (Java Virtual Machine) and shall focus on Java source code but might accept contributions using other languages which must compile to Java byte code executable on the JVM.
-Currently the deegree project accepts contributions compliant to the [Java Language and Virtual Machine Specifications](https://docs.oracle.com/javase/specs/).
+The deegree project is committed to the JVM (Java Virtual Machine). Contributors shall focus on Java source code when adding new functionality to the deegree project. 
+
+The TMC might accept contributions using other languages which must compile to Java byte code executable on the JVM. Currently the deegree project accepts contributions compliant to the [Java Language and Virtual Machine Specifications](https://docs.oracle.com/javase/specs/).
 
 Contributors may use Groovy, Kotlin, Scala, or JavaScript but are encouraged to get in contact with the TMC to discuss the integration of theses codes into the deegree project.
 
