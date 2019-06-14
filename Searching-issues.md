@@ -7,5 +7,9 @@ Search for all merged pull requests for 3.4 without label:
 is:pr is:merged no:label milestone:3.4 
 ```
 
+Search by date:
+```
+is:pr is:merged merged:>2019-05-09 
+```
 
 See https://help.github.com/articles/searching-issues/ for more information how to search.
