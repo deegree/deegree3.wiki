@@ -6,4 +6,5 @@ Contributors may use Groovy, Kotlin, Scala, or JavaScript but are encouraged to 
 
 In the past the deegree project had accepted contributions which use the Java Native Interface (JNI) extension mechanism. Nowadays we don't recommend to use this interface anymore since the JNI allows the execution of  native applications or libraries written in C, C++ or assembler code.
 The issues with JNI is that these extensions are not as easy to deploy.
+
 **Therefore, optional and complementary modules may make use of JNI but for core functions JNI must not be used!**
