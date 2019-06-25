@@ -73,8 +73,6 @@ mvn help:all-profiles | grep 'Profile Id' | sort -u
 In order to check if your code changes compile correctly and do not break any existing functionality, perform a clean build and run the integrations tests:
 
 ```bash
-export MAVEN_OPTS="-XX:MaxPermSize=128m" (Linux/Mac)
-SET MAVEN_OPTS="-XX:MaxPermSize=128m" (Windows)
 mvn clean install -Pintegration-tests
 ```
 
@@ -82,8 +80,8 @@ mvn clean install -Pintegration-tests
 
 To build the API documentation run:
 ```bash
-export MAVEN_OPTS="-Xmx2g -XX:MaxPermSize=1g" (Linux/Mac)
-SET MAVEN_OPTS="-Xmx2g -XX:MaxPermSize=1g" (Windows)
+export MAVEN_OPTS="-Xmx2g" (Linux/Mac)
+SET MAVEN_OPTS="-Xmx2g" (Windows)
 mvn javadoc:javadoc
 # or to build the complete Maven site:
 mvn site 
