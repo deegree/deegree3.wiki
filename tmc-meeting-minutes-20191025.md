@@ -1,4 +1,3 @@
-``` 
 (11:05:34)  <tfr42   > :  HI
 (11:06:00)  <dstenger> :  Hi
 (11:07:14)  <copierrj> :  hi
@@ -55,5 +54,3 @@
 (12:05:36)  <tfr42   > :  +1
 (12:05:46)  <tfr42   > :  Ok, 3.4.10 release will be prepared
 (12:06:07)  <copierrj> :  bye
-
-```
