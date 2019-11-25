@@ -4,11 +4,12 @@ This page gives you an overview to deegree's infrastructure
 At the moment there are is one server provided by [FOSSGIS e.v, Germany](http://www.fossgis.de), domain owned by [Open Source Geospatial Foundation](http://www.osgeo.org) for the usage of the deegree project hosting:
  * Online Demos: The services are available through the links provides on the [demo overview site](http://www.deegree.org/Demo).
  * build server: On this server nightly builds and releases are built on a [Jenkins CI server](http://buildserver.deegree.org).
- * web server: The web server hosts several web services: [website](http://www.deegree.org), [artifact repository](http://repo.deegree.org), downloads, schemas and API-documentation.
+ * web server: The web server hosts several ressources: [artifact repository](http://repo.deegree.org), downloads, documentation, schemas and API-documentation.
 
 The TMC members are keeping access information to the server in a shared password safe. Further information about the server is available in the [FOSSGIS wiki](https://www.fossgis.de/wiki/IT-Technik).
 
 # Services
+ * **web site**: The deegree [website](http://www.deegree.org) ist hosted on GitHub Pages. DNS entries are maintained by OSGeo SAC group.
  * **demo services**: The deegree project hosts demo services of the latest stable release and the latest pre-release. These can be found through the [demo overview site](http://www.deegree.org/Demo).
  * **OGC reference implementation**: Hosted at [http://cite.deegree.org](http://cite.deegree.org/deegree-webservices-3.4-RC3/). The Endpoint URL's can be found in the [OGC Reference Implementation Wiki](https://github.com/opengeospatial/cite/wiki/Reference-Implementations).
  * **build service**: The Jenkins build server is responsible for creating nightly builds and release builds and uploading them to the repository. On the [overview page](http://buildserver.deegree.org) you can see the current status of the builds.
