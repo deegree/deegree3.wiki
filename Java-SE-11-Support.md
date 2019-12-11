@@ -61,11 +61,11 @@ _TL;DR: No, it's not as easy as it looks like._
 ### Make it run
 
 Deploy the most recent version of deegree WAR file into a Servlet Container supporting Java SE 11. This will be Apache Tomcat 9 for an example (see <http://tomcat.apache.org/whichversion.html>).
-Use the provided docker container for OpenJDK with Tomcat as a reference. We can use this [Dockerfile](https://github.com/tfr42/deegree-docker/blob/feature/tomcat9Java9/deegree-webapp-tomcat/Dockerfile) as a start.
+Use the provided docker container for OpenJDK 11 with Tomcat 9 as a reference. We can use this [Dockerfile](https://github.com/tfr42/deegree-docker/blob/feature/tomcat9Java9/deegree-webapp-tomcat/Dockerfile) as a start.
 
 ### Make it compile
 
-Run Apache Maven 3.5+ with OpenJDK 11 and get it fixed. That includes:
+Run Apache Maven 3.6+ with OpenJDK 11 and get it fixed. That includes:
 - update Maven plugins
 - update project dependencies
 - and update the build infrastructure too!
@@ -76,7 +76,7 @@ Related issue with Docker commands to compile and run:
 ### Make it fit
 
 That's a huge amount of work since the deegree modules are fairly shattered and the build has some quite awkward spots.
-Contributions and funding is needed. Participating at the OSGeo Java 2018 Code Sprint is highly recommended, to learn how the other OSGeo projects using Java are dealing with that challange.
+Contributions and funding is needed. Participating at the OSGeo Java 2018 Code Sprint is highly recommended, to learn how the other OSGeo projects using Java are dealing with that challenge.
 
 Further reading:
 - <http://openjdk.java.net/projects/jigsaw/spec/sotms/>
