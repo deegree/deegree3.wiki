@@ -5,7 +5,7 @@ This page describes how to build deegree3 from the command line.
 * Compatible JDK 8 ([OpenJDK 8](http://openjdk.java.net/install/) or [Oracle Java 8](http://www.oracle.com/technetwork/java/javase/downloads/index.html))
 * [Apache Maven 3.6.0 or higher](http://maven.apache.org)
 * [Git 2.1 or higher](https://git-scm.com/)
-* _(optional)_ [Sphinx 1.5 or higher](http://www.sphinx-doc.org/) for building the handbook
+* _(optional)_ [Sphinx 1.5 or higher](http://www.sphinx-doc.org/) for building the handbook (for deegree 3.4.9 and earlier)
 
 # Cloning the deegree3 repository
 
@@ -22,7 +22,7 @@ You'll probably want to [fork](https://help.github.com/articles/fork-a-repo) the
 Now, change to the ``deegree3`` directory and check out the version that you want to build, e.g.
 
 ```bash
-git checkout 3.3-master
+git checkout 3.4-master
 ```
 
 Hint: Use ``git checkout master`` to get the latest development version. Use ``git tag`` to find out all tags (versions) that can be checked out. The following command shows the list of all tags:
@@ -33,7 +33,7 @@ git tag | grep "^deegree-[0-9].*\|^[0-9]." | sort
 
 Pick a tag and enter:
 ```bash
-git checkout tags/deegree-3.4-RC2
+git checkout tags/deegree-3.4.11
 ```
 
 # Invoking Maven
