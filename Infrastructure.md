@@ -12,7 +12,7 @@ The TMC members are keeping access information to the server in a shared passwor
 ## GitHub
  * **web site**: The deegree [website](https://www.deegree.org) ist hosted on GitHub Pages. DNS entries are maintained by OSGeo SAC group.
  * **issue tracker**: The [issue tracker](https://github.com/deegree/deegree3/issues) is hosted at GitHub. It provides access to bugs and feature requests. You can view bugs and feature requests and create new ones.
- * ** source code repository**: The [git repository](https://github.com/deegree/deegree3/) is hosted at GitHub.
+ * **source code repository**: The [git repository](https://github.com/deegree/deegree3/) is hosted at GitHub.
 ## Server operated by deegree project:
  * **demo services**: The deegree project hosts demo services of the latest stable release and the latest pre-release. These can be found through the [demo overview site](http://www.deegree.org/demo).
  * **OGC reference implementation**: Hosted at [http://cite.deegree.org](http://cite.deegree.org/). The Endpoint URL's can be found in the [OGC Reference Implementation Wiki](https://github.com/opengeospatial/cite/wiki/Reference-Implementations).
