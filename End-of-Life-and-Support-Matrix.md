@@ -13,9 +13,9 @@ Versions of Java, Tomcat and Databases supported by which versions of deegree we
 (*) Full support for OpenJDK 11 planned. TCK certified OpenJDK recommended! See our wiki page [Support for Java SE 11](Java-SE-11-Support) for more information.
 
 ## EOL for listed software
-- Oracle JDK: <http://www.oracle.com/technetwork/java/javase/eol-135779.html>
 - Apache Tomcat: <http://tomcat.apache.org/whichversion.html>
 - PostgreSQL: <https://www.postgresql.org/support/versioning/>
 - PostGIS: <https://trac.osgeo.org/postgis/wiki/UsersWikiPostgreSQLPostGIS>
 - Oracle DB: <http://www.oracle.com/us/support/library/lifetime-support-technology-069183.pdf>
+- Oracle JDK: <http://www.oracle.com/technetwork/java/javase/eol-135779.html>
 - MS SQL Server: <https://support.microsoft.com/en-us/lifecycle/search/1044>
