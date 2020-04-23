@@ -1,6 +1,6 @@
 This page is the central entry point for documentation about the deegree workspace concept and implementation.
 
-## Shortcomings of old workspace concept
+## Shortcomings of old workspace concept (deegree 2.x)
 
 The old workspace concept had a couple of shortcomings, which I'll describe here to give an understanding why a new implementation has been started.
 
@@ -28,7 +28,7 @@ Some resource managers do things in a static context. While this is often suffic
 
 The workspace is tightly bound to the XML formats which are used to configure resources. While this is not necessarily a bad thing, other scenarios still seem useful, where configurations are created by some other means (such as reading the config from a database). This is just not possible to do with the current workspace concepts.
 
-## Basic workspace concepts
+## Basic workspace concepts (deegree 3.x)
 
 ### Resources
 
