@@ -12,4 +12,10 @@ Search by date:
 is:pr is:merged merged:>2019-05-09 
 ```
 
-See https://help.github.com/articles/searching-issues/ for more information how to search.
+Search all failing pull request which are still open:
+```
+is:pr is:open status:failure 
+```
+
+
+See https://help.github.com/articles/searching-issues/ and https://docs.github.com/en/github/searching-for-information-on-github/searching-issues-and-pull-requests#search-by-commit-status for more information how to search.
