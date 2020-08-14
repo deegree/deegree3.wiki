@@ -18,4 +18,4 @@ is:pr is:open status:failure
 ```
 
 
-See https://help.github.com/articles/searching-issues/ and https://docs.github.com/en/github/searching-for-information-on-github/searching-issues-and-pull-requests#search-by-commit-status for more information how to search.
+See https://help.github.com/articles/searching-issues/ for more information how to search.
