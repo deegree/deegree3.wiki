@@ -1,9 +1,9 @@
 # Welcome to the deegree developer wiki!
 * [README](../blob/master/README.md)
-* [Building deegree3](wiki/Building-deegree3)
-* [Setting up deegree3 in your IDE](wiki/Setting-up-deegree3-in-your-IDE)
-* [Developer documentation](wiki/Developer-documentation)
 * [Developer guidelines](wiki/Developer-guidelines)
+* [Developer documentation](wiki/Developer-documentation)
+* [Setting up deegree3 in your IDE](wiki/Setting-up-deegree3-in-your-IDE)
+* [Building deegree3](wiki/Building-deegree3)
 * Working with [pull requests](wiki/Working-with-pull-requests)
 * How to [report a bug or feature](Bug-or-Feature)
 * [Artifact repository](http://repo.deegree.org/)
