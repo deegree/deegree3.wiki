@@ -8,3 +8,6 @@
 * How to [report a bug or feature](Bug-or-Feature)
 * [Artifact repository](http://repo.deegree.org/)
 * [Jenkins CI](http://buildserver.deegree.org) and [Maven site of current nightly build](http://buildserver.deegree.org/job/deegree-3.4-site/site/)
+* [Project infrastructure](Infrastructure)
+* [End of Life and Support Matrix](End-of-Life-and-Support-Matrix)
+
