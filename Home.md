@@ -6,6 +6,7 @@
 * [Building deegree3](wiki/Building-deegree3)
 * Working with [pull requests](wiki/Working-with-pull-requests)
 * How to [report a bug or feature](Bug-or-Feature)
+* [Community support guidelines](Community-Support-Guidelines)
 * [Artifact repository](http://repo.deegree.org/)
 * [Jenkins CI](http://buildserver.deegree.org) and [Maven site of current nightly build](http://buildserver.deegree.org/job/deegree-3.4-site/site/)
 * [Project infrastructure](Infrastructure)
