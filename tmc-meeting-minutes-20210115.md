@@ -1,4 +1,4 @@
-# TMC meeting minutes 2021-01-15
+# TMC Meeting Minutes 2021-01-15
 
 ```
 |11:07:24 tfr42 | Hi │
