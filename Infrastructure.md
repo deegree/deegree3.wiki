@@ -1,12 +1,14 @@
 This page gives you an overview to deegree's infrastructure
 
 # Servers
-At the moment there is one server provided by [FOSSGIS e.v, Germany](https://www.fossgis.de), domain owned by [Open Source Geospatial Foundation](https://www.osgeo.org) for the usage of the deegree project hosting:
- * Online Demos: The services are available through the links provides on the [demo overview site](https://www.deegree.org/demo).
+At the moment there is one server provided and sponsored by [FOSSGIS e.v, Germany](https://www.fossgis.de), domain owned by [Open Source Geospatial Foundation](https://www.osgeo.org) for the usage of the deegree project hosting:
+ * online demos: The services are available through the links provides on the [demo overview site](https://www.deegree.org/demo).
+ * OGC reference implementation: An instance of [deegree webservices](http://cite.deegree.org/deegree-webservices-3.4.12/) with the configuration used to pass OGC compliance tests. See [OGC website](https://www.ogc.org/resource/products?display_opt=2) for further information about the [OGC reference implementation](https://github.com/opengeospatial/cite/wiki/Reference-Implementations).
  * build server: On this server nightly builds and releases are built on a [Jenkins CI server](https://buildserver.deegree.org).
- * web server: The web server hosts several ressources: [artifact repository](https://repo.deegree.org), downloads, documentation, schemas and API documentation.
+ * web server: The web server hosts several resources: documentation, schemas and API documentation.
+ * artifact repository: [Sonatype Nexus artifact repository](https://repo.deegree.org) providing all deegree releases and dependencies to build deegree.
 
-The TMC members are keeping access information to the server in a shared password safe. Further information about the server is available in the [FOSSGIS wiki](https://www.fossgis.de/wiki/IT-Technik).
+The TMC members are keeping access information to the server in a shared password safe. Further information about the server is available in the [FOSSGIS wiki](https://www.fossgis.de/wiki/IT-Technik) and the [request for funding (German only)](https://www.fossgis.de/wiki/Förderanträge/deegree_org_hosting).
 
 # Services
 ## GitHub
