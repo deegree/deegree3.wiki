@@ -49,8 +49,8 @@ Use [GitHub Sponsors](https://github.com/sponsors/OSGeo) to [donate via GitHub](
 
 ### Donation via PayPal:
 
-> 1. PayPal donate button: <br/> [![](paypal_donate.png)](https://www.paypal.com/donate/?cmd=_s-xclick&hosted_button_id=6Q44UMRKFDY7G&source=url)
-> 2. Check the currency when donating (USD rates are provided above). <br/> ![](paypal_donate_osgeo.png)
+> 1. PayPal donate button: <br/> [![](paypal_donate.png)](https://www.paypal.com/donate/?cmd=_s-xclick&hosted_button_id=NWV8QNKA36YGL&source=url)
+> 2. Check the currency when donating (USD is default). <br/> ![](paypal_donate_deegree.png)
 
 The OSGeo Treasurer will contact both you and the deegree PSC to acknowledge your sponsorship.
 
