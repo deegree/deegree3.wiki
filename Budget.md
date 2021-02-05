@@ -3,8 +3,8 @@
 - [2019](deegree-budget-2019)
 
 ## Sponsored activities:
-- (UserMeeting_20190314_FOSSGIS)
-- (UserMeeting_20150312_FOSSGIS)
-- (CodeSprint_20180319_OSGeo)
-- (CodeSprint_20140807_Berlin)
+- [User Meeting 2019](UserMeeting_20190314_FOSSGIS)
+- [Code Sprint 2018](CodeSprint_20180319_OSGeo)
+- [User Meeting 2015](UserMeeting_20150312_FOSSGIS)
+- [Code Sprint 2014](CodeSprint_20140807_Berlin)
 
