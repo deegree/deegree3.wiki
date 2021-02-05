@@ -11,4 +11,5 @@
 * [Jenkins CI](https://buildserver.deegree.org) and [Maven site of current nightly build](https://buildserver.deegree.org/job/deegree-3.4-site/site/)
 * [Project infrastructure](Infrastructure)
 * [End of Life and Support Matrix](End-of-Life-and-Support-Matrix)
+* [Sponsorship](Sponsorship)
 
