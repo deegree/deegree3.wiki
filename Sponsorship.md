@@ -45,7 +45,7 @@ Sponsorship and associated recognition is an opportunity for the team to thank t
 
 ### Sponsorship with GitHub:
 
-Use [GitHub Sponsors](https://github.com/sponsors/OSGeo) to [donate via GitHub](https://docs.github.com/en/github/supporting-the-open-source-community-with-github-sponsors/about-github-sponsors).
+Use [GitHub Sponsors](https://github.com/sponsors/OSGeo) to donate via GitHub. Great for ongoing donations, provides some sponsorship matching, a GitHub sticker, and avoids PayPal overhead. More about [GitHub Sponsors](https://docs.github.com/en/github/supporting-the-open-source-community-with-github-sponsors/about-github-sponsors).
 
 ### Donation via PayPal:
 
