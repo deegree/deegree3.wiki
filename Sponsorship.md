@@ -57,4 +57,7 @@ The OSGeo Treasurer will contact both you and the deegree PSC to acknowledge you
 1. Please have a logo ready for your organization if you wish to be recognized publicly
 2. As with any OSGeo activity your sponsorship (at your request) will be cross listed on the OSGeo [sponsorship page](http://osgeo.org/sponsors/).
 
+### Funding of development
+
+In case you want to financially contribute to deegree get in contact with one of the [deegree Service Providers]( https://www.osgeo.org/service-providers/?p=deegree).
 © 2021 Open Source Geospatial Foundation
