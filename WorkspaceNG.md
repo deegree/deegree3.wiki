@@ -18,7 +18,8 @@
 - be more explicit in the configuration, example would be concepts introduced by Cloud Foundry
 - be more stateless by getting environment specific information from the environment and not from the deegree workspace (state is stored in local filesystem)
 - be more micro by splitting deegree heavy weight deployment bundle into a more microservices like self-contained system using technologies like docker, kubernetes
-- support for other formats like YAML, JSON or sources such as a REST-API or databases shall be supported.
+- support for other formats like YAML, JSON or sources such as a REST-API or databases shall be supported
+- build a deegree Cloud Native infrastructure (deegreeCN)
 
 ## Known limitations of current workspace concept
 
