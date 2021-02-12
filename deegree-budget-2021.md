@@ -1,0 +1,2 @@
+- Improve build server infrastructure
+- Code Sprint to release deegree v.4/3.5
