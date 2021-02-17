@@ -1,4 +1,5 @@
 # Principles
+* Check if an similar feature request is already open, see the [list of open feature requests](https://github.com/deegree/deegree3/labels/feature).
 * One feature request per ticket
 * Write short and precise requirements such as "deegree shall support the brand new spec YX".
 * Provide as much information as possible as every detail is essential to a good feature request.
@@ -20,6 +21,6 @@ Enter an issue and fill the following fields:
 # Process and lifecycle of a feature request
 
  * After submitting your feature request the ticket will have state **waiting for triage**. In this state the TMC will read the request and decide if this fits into deegree webservices or not. Please expect questions by the TMC or other community members. In case the TMC has questions the label **needs discussion** will be added.
- * As soon as the TMC has accepted this feature it will change to state **in progress** and may have the label **funding welcome**.
+ * As soon as the TMC has accepted this feature it will change to state **in progress** and may have the label [**funding welcome**](https://github.com/deegree/deegree3/labels/funding%20welcome).
  *  After the funding is clarified and a developer is available the TMC will assign the ticket to someone. If funding is unclear the state will change to **contributions welcome**.
  * After the work is done the assigned developer reviews the issue and sets a fix version and set the label **ready**. When the work is finished and the pull request is accepted and merged by the TMC the issue and the pull request will be **CLOSED**. 
