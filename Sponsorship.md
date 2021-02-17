@@ -59,7 +59,7 @@ The OSGeo Treasurer will contact both you and the deegree PSC to acknowledge you
 
 ### Financing and funding of software development
 
-In case you want to financially contribute to deegree for specific feature requests get in contact with one of the [deegree Service Providers]( https://www.osgeo.org/service-providers/?p=deegree).
+In case you want to financially contribute to deegree for specific [feature requests](https://github.com/deegree/deegree3/labels/feature) get in contact with one of the [deegree Service Providers](https://www.osgeo.org/service-providers/?p=deegree).
 
 
 © 2021 Open Source Geospatial Foundation
