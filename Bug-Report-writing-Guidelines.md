@@ -3,7 +3,7 @@ Effective bug reports are the most likely to be fixed. These guidelines explain 
 
 **But keep in mind: The github issue tracker is NOT a support forum! You must not report questions or support inquires! We will close all issues of this kind without further explainations!**
 
-Before reporting a bug please make every effort to resolve the problem **yourself**! Upgrade to the most recent version of deegree (Download from [www.deegree.org/Download](https://www.deegree.org/download)). If the issue remains, then check the [Open Bugs Report](https://github.com/deegree/deegree3/issues?q=is%3Aissue+is%3Aopen+label%3Abug) if a similar issue has been reported already. _Tip_: You can vote on an issue!
+Before reporting a bug please make every effort to resolve the problem **yourself**! Upgrade to the most recent version of deegree (Download from [www.deegree.org/download](https://www.deegree.org/download)). If the issue remains, then check the [Open Bugs Report](https://github.com/deegree/deegree3/issues?q=is%3Aissue+is%3Aopen+label%3Abug) if a similar issue has been reported. _Tip_: You can vote on an issue using GitHub reactions!
 
 If the issue persists and has not been reported by other users we encourage you to submit a bug report here https://github.com/deegree/deegree3/issues/new. Please add all information available. See our checklist for more information.
 
