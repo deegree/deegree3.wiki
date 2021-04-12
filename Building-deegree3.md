@@ -3,7 +3,7 @@ This page describes how to build deegree3 from the command line.
 # System requirements
 
 * Compatible JDK 8 ([OpenJDK 8](http://openjdk.java.net/install/) or [Oracle Java 8](http://www.oracle.com/technetwork/java/javase/downloads/index.html))
-* [Apache Maven 3.6.0 or higher](http://maven.apache.org)
+* [Apache Maven 3.6.x](http://maven.apache.org)
 * [Git 2.1 or higher](https://git-scm.com/)
 * _(optional)_ [Sphinx 1.5 or higher](http://www.sphinx-doc.org/) for building the handbook (for deegree 3.4.9 and earlier)
 
