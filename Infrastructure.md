@@ -21,7 +21,7 @@ The TMC members are keeping access information to the server in a shared passwor
  * **demo services**: The deegree project hosts demo services of the latest stable release. These can be found through the [demo overview site](https://www.deegree.org/demo).
  * **OGC reference implementation**: Hosted at [https://cite.deegree.org](https://cite.deegree.org/) alias [https://ogcri.deegree.org](https://ogcri.deegree.org/). The Endpoint URL's can be found in the [OGC Reference Implementation Wiki](https://github.com/opengeospatial/cite/wiki/Reference-Implementations).
  * **build service**: The Jenkins build server is responsible for creating nightly builds and release builds and uploading them to the repository. On the [overview page](https://buildserver.deegree.org) you can see the current status of the builds.
- * **repository**: The [Nexus repository server](https://repo.deegree.org) grants easy access to all deegree release and snapshot artifacts build by the build server.
+ * **repository**: The [Nexus repository server](https://repo.deegree.org) (aliases are nexus and nexus3) grants easy access to all deegree release and snapshot artifacts build by the build server.
  * **documentation**: the [deegree documentation](https://www.deegree.org/documentation) is provided by this service. 
  * **apidoc**: through the [apidoc server](https://apidoc.deegree.org) you can access API documentation of a lot of recent deegree versions.
  * **schemas**: through the [schema server](https://schemas.deegree.org) the deegree project provides a large number of schemas used by the deegree services.
