@@ -21,7 +21,8 @@
 - support for other formats like YAML, JSON or sources such as a REST-API or databases shall be supported (to store the configuration in a central scalable repository)
 - build a deegree Cloud Native infrastructure (deegreeCN)
 
-## Known limitations of current workspace concept
+## Known limitations of current workspace concept (deegree 3)
+(see [workspace](./workspace) for more information about the current concept).
 
 From the requirements that result from the new OGC API Specs (RESTfull) such as OGC API - features, a fundamental renewal / extension of the deegree workspace concept is necessary.
 The deegree workspace currently has the following shortcomings:
