@@ -31,10 +31,10 @@ Any pull request must meet the following base requirements, before it is conside
 - [ ] It must be possible to merge it automatically. You can check this yourself by opening the PR in GitHub.
 - [ ] It must compile without errors and must not break any existing unit or integration tests. [Here's a description](Building-deegree3) for checking this yourself. Check the [CI Jobs](http://buildserver.deegree.org/view/misc/job/deegree-3.4/job/pull-request/view/change-requests/) running on our Jenkins CI for errors. 
 - [ ] New features that add configuration files / options need to include corresponding documentation updates for the webservices handbook.
-- [ ] There is an [issue](https://github.com/deegree/deegree3/issues) describing the bug/enhancement/feature.
+- [ ] There is an [issue](https://github.com/deegree/deegree3/issues) describing the [bug/enhancement/feature](Bug-or-Feature.md).
 - [ ] A pull request for the current version branch (current stable version) must come with a corresponding pull for master branch (current unstable version), or otherwise guarantee that the bugfix/improvement is not lost in the next version.
 - [ ] The pull request contains changes related to a single objective. If multiple concerns cannot be avoided, each one is in its own commit and has a separate issue describing it.
-- [ ] New unit tests have been added covering the changes.
+- [ ] New unit tests have been added covering the changes you made.
 
 ## Pull requests marked for deletion
 

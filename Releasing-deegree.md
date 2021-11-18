@@ -1,25 +1,50 @@
-## Run Jenkins jobs
+## Checklist
+
+Tasks do be done when publishing a release version of deegree: 
+
+- [ ] create new milestone on github: https://github.com/deegree/deegree3/milestones/ 
+- [ ] tag and label all merged PR for this milestone: use query like [is:pr is:merged:>2021-11-11](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged%3A%3E2021-11-11+), see [Update GitHub pull requests](#Update-GitHub-pull-requests)
+- [ ] [run build job](#Run-Jenkins-jobs) with **SNAPSHOT** build: https://buildserver.deegree.org/job/deegree-3.4-master/ 
+- [ ] _**Continue when no error occurred!**_
+- [ ] [run build job](#Run-Jenkins-jobs) with maven release: https://buildserver.deegree.org/job/deegree-3.4-master/
+- [ ] verify that relevant artifacts have been uploaded to nexus: https://repo.deegree.org/repository/public/org/deegree/deegree-webservices/
+- [ ] update Dockerfile to new version: https://github.com/deegree/deegree3-docker/blob/master/Dockerfile
+- [ ] create docker tag: https://github.com/deegree/deegree3-docker/tags
+- [ ] build and push docker image: https://hub.docker.com/r/deegree/deegree3-docker/
+- [ ] locally test docker image as described in https://github.com/deegree/deegree3-docker/blob/master/README.md
+- [ ] _**Continue when no fatal or unknown error occurred!**_
+- [ ] publish documentation as described [here](#Publish-the-handbook) 
+- [ ] create release from tag and upload artifacts WAR and PDF: https://github.com/deegree/deegree3/releases 
+- [ ] publish tag and use "auto-generate release notes" 
+- [ ] close milestone and add link to tag
+- [ ] update and publish website as described [here](#Update-homepage)
+- [ ] update end-of-life matrix: https://github.com/deegree/deegree3/wiki/End-of-Life-and-Support-Matrix
+- [ ] send email out to mailing lists as described [here](#Send-release-announcement)
+- [ ] Send a tweet for #deegree_org at twitter: https://twitter.com/deegree_org
+
+### Update GitHub pull requests
+
+Tag every pull request with "bug", "enhancement" or "feature". Remove all other tags and assign it to a target version. For PR which have been rejected by TMC add flag "invalid", "duplicate" or "wontfix".
+Then close the current milestone for the stable line and create a new one in https://github.com/deegree/deegree3/milestones. And move all PR to the new milestone which are still open.
+For the unstable version update the link to the download from repo.deegree.org.
+
+### Run Jenkins jobs
 
 NOTE: You need to be logged in to Jenkins, otherwise the relevant actions are not available.
 
-In order to avoid the need for manual rollbacks, always run the 3.3/3.4 jobs as normal (non-release) jobs first and only to go on if these builds succeed:
+In order to avoid the need for manual rollbacks, always run the `deegree-*-master` jobs as normal (non-release) jobs first and only to go on if these builds succeed:
 
- * 3.3: [Link](http://buildserver.deegree.org/job/deegree-3.3-master/) -> "Build Now"
- * 3.4: [Link](http://buildserver.deegree.org/job/deegree-3.4-master/) -> "Build Now"
+ * 3.4: [Link](https://buildserver.deegree.org/job/deegree-3.4-master/) -> "Build Now"
 
-If both builds worked fine (status: blue), perform the actual release:
+If build worked fine, perform the actual release:
 
- * 3.3: [Link](http://buildserver.deegree.org/job/deegree-3.3-master/) -> "Perform Maven Release"
- * 3.4: [Link](http://buildserver.deegree.org/job/deegree-3.4-master/) -> "Perform Maven Release"
+ * 3.4: [Link](https://buildserver.deegree.org/job/deegree-3.4-master/) -> "Perform Maven Release"
 
 both with the default settings.
 
-Then continue with:
- * Schema Upload (3.4): [Link](http://buildserver.deegree.org/job/deegree-3.4-upload-schemas/) -> "Build Now"
-
 _Attention_: If a release build fails, clean up Jenkins before continuing:
 
- * Log in to plaza.deegree.org via SSH. Become hudson: sudo su - hudson
+ * Log in to central.deegree.org via SSH. Become hudson: sudo su - hudson
  * Change to checkout directory: cd /home/hudson/hudson-builds/{Jenkins Job}/workspace
  * Check status: git status
  * Remove untracked files: git clean -fd
@@ -27,41 +52,30 @@ _Attention_: If a release build fails, clean up Jenkins before continuing:
  * Remove tag if necessary: git tag -d {Release tag}
  * Remove remote tag if necessary: git push origin/master :refs/tags/{Release tag}
 
-## Publish the handbook
-Login to plaza.deegree.org (ssh), then:
+### Publish the handbook
 
+Run build job: https://buildserver.deegree.org/view/misc/job/internal/job/publish-documentation
+For parameter RELEASE_VERSION: `3.4.X` 
+
+_WORKAROUND:_
+Login to central.deegree.org (ssh), then:
 ```
 cd /var/www/download.deegree.org/documentation/
-./getDocsForReleaseVersion.sh 3.3.XY
+rm current
+ln -s ./3.4.18 ./current
 ```
-NOTE: You need to exchange 3.3.XY with the correct version.
 
-## Update homepage
- * Login to website: http://www.deegree.org/
- * Update Download page: http://www.deegree.org/Download
- * Update Documentation page: http://www.deegree.org/Documentation
- * Post a new blog entry: http://www.deegree.org/blog
- * Send a tweet for #deegree_org at twitter: https://twitter.com/deegree_org
+NOTE: You need to exchange 3.4.X with the correct version.
 
-## Update tmc-meeting page
-https://github.com/deegree/deegree3/wiki
-Take https://github.com/deegree/deegree3/wiki/tmc-meeting-minutes-20150206 as an example.
-The history is available here:
-http://wiki.deegree.org/deegreeWiki/TmcMeeting
-
-Hints:
- * Use former meeting pages as template
- * Don't forget to attach the IRC log.
-
-## Update GitHub pull requests
-
-Tag every pull request with "bug", "enhancement" or "feature". Remove all other tags and assign it to a target version. For PR which have been rejected by TMC add flag "invalid", "duplicate" or "wontfix".
-Then close the current milestone for the stable line and create a new one in https://github.com/deegree/deegree3/milestones. And move all PR to the new milestone which are still open.
-For the unstable version update the link to the download from repo.deegree.org.
-
+### Update homepage
+ * Clone the website https://github.com/deegree/deegree.github.io.git
+ * Update the main page: `pages/pages-root-folder/index.md` -> https://www.deegree.org/ - 
+ * Update Download page: `pages/download.md` -> https://www.deegree.org/Download -> 
+ * Update Documentation page: `pages/documentation.md` -> https://www.deegree.org/Documentation - 
+ 
 ## Send release announcement
 
-Subject (adapt versions!): deegree webservices 3.3.11 and 3.4-pre13 available
+Subject (adapt versions!): deegree webservices 3.4.X available
 
 Text (adapt versions and links!):
 ```
@@ -69,20 +83,11 @@ Dear deegree users,
 
 we're happy to be able to announce new official deegree-webservices releases:
 
-* New point release: 3.3.X *
+* New point release: 3.4.X *
 
 - Download: http://www.deegree.org/Download
 - Documentation: http://www.deegree.org/Documentation
 - Changelog: https://github.com/deegree/deegree3/issues?milestone=X&state=closed
-
-* New development release: 3.4-X *
-
-- Download: http://repo.deegree.org/content/repositories/public/org/deegree/deegree-webservices/3.4-X
-- Changelog: See TMC meeting minutes
-
-* Meeting minutes from TMC meeting/pull session *
-
-http://wiki.deegree.org/deegreeWiki/TmcMeeting/TmcMeetingX
 
 Enjoy!
 
