@@ -70,9 +70,9 @@ NOTE: You need to exchange 3.4.X with the correct version.
 
 ## Update homepage
  * Clone the website https://github.com/deegree/deegree.github.io.git
- * Update the main page: `pages/pages-root-folder/index.md` -> https://www.deegree.org/ - 
- * Update Download page: `pages/download.md` -> https://www.deegree.org/Download -> 
- * Update Documentation page: `pages/documentation.md` -> https://www.deegree.org/Documentation - 
+ * Update the main page: `pages/pages-root-folder/index.md` -> https://www.deegree.org/  
+ * Update Download page: `pages/download.md` -> https://www.deegree.org/Download  
+ * Update Documentation page: `pages/documentation.md` -> https://www.deegree.org/Documentation  
  
 ## Send release announcement
 
