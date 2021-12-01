@@ -45,13 +45,13 @@ both with the default settings.
 
 _Attention_: If a release build fails, clean up Jenkins before continuing:
 
- * Log in to central.deegree.org via SSH. Become hudson: sudo su - hudson
- * Change to checkout directory: cd /home/hudson/hudson-builds/{Jenkins Job}/workspace
- * Check status: git status
- * Remove untracked files: git clean -fd
- * Revert changes: git reset --hard master (if commits have been made by release plugin, reset to specific commit)
- * Remove tag if necessary: git tag -d {Release tag}
- * Remove remote tag if necessary: git push origin/master :refs/tags/{Release tag}
+ * Log in to central.deegree.org via SSH. Become hudson: `sudo su - hudson`
+ * Change to checkout directory: `cd /home/hudson/hudson-builds/{Jenkins Job}/workspace`
+ * Check status: `git status`
+ * Remove untracked files: `git clean -fd`
+ * Revert changes: `git reset --hard master` (if commits have been made by release plugin, reset to specific commit)
+ * Remove tag if necessary: `git tag -d {Release tag}`
+ * Remove remote tag if necessary: `git push origin/master :refs/tags/{Release tag}`
 
 ## Publish the handbook
 
@@ -63,7 +63,7 @@ Login to central.deegree.org (ssh), then:
 ```
 cd /var/www/download.deegree.org/documentation/
 rm current
-ln -s ./3.4.18 ./current
+ln -s ./3.4.X ./current
 ```
 
 NOTE: You need to exchange 3.4.X with the correct version.
@@ -76,9 +76,11 @@ NOTE: You need to exchange 3.4.X with the correct version.
  
 ## Send release announcement
 
-Subject (adapt versions!): deegree webservices 3.4.X available
-
-Text (adapt versions and links!):
+NOTE: adapt versions and links!
+```
+Subject: deegree webservices 3.4.X available
+```
+Body: 
 ```
 Dear deegree users,
 
@@ -91,5 +93,4 @@ we're happy to be able to announce new official deegree-webservices releases:
 - Changelog: https://github.com/deegree/deegree3/issues?milestone=X&state=closed
 
 Enjoy!
-
 ```
