@@ -3,7 +3,7 @@
 Tasks do be done when publishing a release version of deegree: 
 
 - [ ] create new milestone on github: https://github.com/deegree/deegree3/milestones/ 
-- [ ] tag and label all merged PR for this milestone: use query like [is:pr is:merged merged:>2021-11-11](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2021-11-11), see [Update GitHub pull requests](#Update-GitHub-pull-requests)
+- [ ] tag and label all merged PR for this milestone: use a query like this: [is:pr is:merged merged:>2021-11-11](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2021-11-11), follow also [Update GitHub pull requests](#Update-GitHub-pull-requests)
 - [ ] [run build job](#Run-Jenkins-jobs) with **SNAPSHOT** build: https://buildserver.deegree.org/job/deegree-3.4-master/ 
 - [ ] _**Continue when no error occurred!**_
 - [ ] [run build job](#Run-Jenkins-jobs) with maven release: https://buildserver.deegree.org/job/deegree-3.4-master/
