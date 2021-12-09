@@ -25,7 +25,7 @@ Tasks do be done when publishing a release version of deegree:
 
 ## Update GitHub pull requests
 
-Tag every pull request with "bug", "enhancement" or "feature". Remove other tags such as "in progress" or "contribution welcome" and assign it to the target version. For PR which have been rejected by TMC add flag "invalid", "duplicate" or "wontfix".
+Tag every pull request with "bug", "enhancement" or "feature". Remove other tags such as "in progress" or "contributions welcome" and assign it to the target version. For PR which have been rejected by TMC add flag "invalid", "duplicate" or "wontfix".
 Then close the current milestone. 
 
 ## Run Jenkins jobs
