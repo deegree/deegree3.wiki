@@ -2,15 +2,15 @@
 
 ## Motivation and Aims
 
-- Exchanging or adding resources such as a raster file shall not require a complete workspace reload and the resource shall be   available immediately (within milliseconds)
-- simplify / strengthen of deployment so that 1 webapp (1 container) can serve many services (>500 endpoints)
+- exchanging or adding resources such as a raster file shall not require a complete workspace reload and the resource shall be available immediately (within milliseconds)
+- simplify / strengthen of deployments so that 1 webapp (1 container) can serve many services (>500 endpoints)
 - automated scaling of services per dataset (microservices)
-- Raster data can be provided via drop-in in an existing service, no configuration of Store and TileMatrixSet etc. is required for GeoTIFF files
+- raster data can be published via drop-in in an existing service configuration, no configuration of Store or TileMatrixSet etc. is required
 
 ## Things to be kept
 
-- Structure of the configuration files
-- Possibility to use a data source (e.g. FeatureStore) in different services such asWMS, WFS
+- structure of the configuration files
+- possibility to use a data source (e.g. FeatureStore) in different services such as WMS, WFS
 - REST interface for configuration
 
 ## Long-term view: Support for cloud-native configuration style
@@ -27,10 +27,10 @@
 From the requirements that result from the new OGC API Specs (RESTfull) such as OGC API - features, a fundamental renewal / extension of the deegree workspace concept is necessary.
 The deegree workspace currently has the following shortcomings:
 
-- A workspace reload can take a very long time if there are many configuration files in the workspace (>100 files, the duration of a reload takes several seconds)
-- During the reload of resources, other resources (such as services) are not available (offline)
+- a workspace reload can take a very long time if there are many configuration files in the workspace (>100 files, the duration of a reload takes several seconds)
+- during reload of resources all resources such as services are not available (offline)
 - the workspace concept is too deeply interwoven with the deegree core (refactoring required)
-- 1 workspace is coupled with 1 webapp and therefore several webapps (50+ MB) must be deployed if several workspace configurations are to be operated in parallel on one Tomcat instance.
+- 1 workspace is coupled with 1 webapp and therefore several webapps (50+ MB) must be deployed if several workspace configurations are operated in parallel on a single Tomcat instance.
 - configuration files can not be shared across multiple workspaces
 
 Related issues:
