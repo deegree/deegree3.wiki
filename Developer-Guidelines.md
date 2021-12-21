@@ -69,7 +69,7 @@ https://nobugsproject.com/2017/05/28/11-mistakes-java-developers-make-when-using
 
 ## Logging
 
-In deegree 3, we're usually using log4j for logging (through slf4j). It is generally a nice thing to have a 'template' log4j.properties, where the important classes are listed together with a description what is logged on which level, like this:
+In deegree 3, we're usually using slf4j as API and log4j as the underlying logging framework. It is generally a nice thing to have a 'template' log4j2.properties, where the important classes are listed together with a description what is logged on which level, like this:
 ```
 # logs very important information
 #log4j.logger.org.deegree.services.wms.MostImportantClass=TRACE
@@ -78,25 +78,7 @@ In deegree 3, we're usually using log4j for logging (through slf4j). It is gener
 #log4j.logger.org.deegree.services.wms.MostImportantClass=DEBUG
 ```
 
-This information is now generated automatically using annotations. You can annotate a class using the LoggingNotes annotation, like this:
-```
-@LoggingNotes(debug = "logs the most important information", trace = "logs very important information")
-public class MostImportantClass {
-...
-```
-You can optionally set the text for warn, info, error, debug and trace, corresponding to the log level of the same name. The above annotation will generate exactly the log4j.properties snippet as shown (speling mistakes which I integrated are excluded).
-
-### Package logging
-
-For packages, we have the PackageLoggingNotes. These can be used to generate a section header, and to generate package level descriptions as shown above. So additionally, you have the (optional) title parameter for the annotation. To make a package level annotation, create a new package-info.java file in your package, with content like this:
-
-```
-@PackageLoggingNotes(title = "the WMS section", debug = "logs debugging stuff", warn = "logs possible problems")
-package org.deegree.services.wms;
-```
-### Making actual use of it
-
-To generate a useful log4j.properties template, you'll have to check out d3_core and d3_services. Edit the build.properties as appropriate, and run the ant target make-log4j.properties in d3_services. This will give you a proper log4j.properties in d3_services/build/.
+A useful log4j2.properties file is located in `deegree-services/deegree-webservices/src/main/resources/log4j2.properties`. For more information about logging see also the [deegree webservices handbook, chapter "Logging"](https://download.deegree.org/documentation/current/html/#anchor-logging-configuration).
 
 ## XMLStreamWriter
 
