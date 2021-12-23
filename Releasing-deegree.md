@@ -3,19 +3,20 @@
 Tasks do be done when publishing a release version of deegree: 
 
 - [ ] create new milestone on github: https://github.com/deegree/deegree3/milestones/ 
-- [ ] tag and label all merged PR for this milestone: use a query like this: [is:pr is:merged merged:>2021-11-11](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2021-11-11), follow also [Update GitHub pull requests](#Update-GitHub-pull-requests)
+- [ ] tag and label all merged PR for this milestone: use a query like this: [is:pr is:merged merged:>2021-12-15](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2021-12-15), follow also [Update GitHub pull requests](#Update-GitHub-pull-requests)
 - [ ] [run build job](#Run-Jenkins-jobs) with **SNAPSHOT** build: https://buildserver.deegree.org/job/deegree-3.4-master/ 
 - [ ] _**Continue when no error occurred!**_
 - [ ] [run build job](#Run-Jenkins-jobs) with maven release: https://buildserver.deegree.org/job/deegree-3.4-master/
 - [ ] verify that relevant artifacts have been uploaded to nexus: https://repo.deegree.org/repository/public/org/deegree/deegree-webservices/
 - [ ] update Dockerfile to new version: https://github.com/deegree/deegree3-docker/blob/master/Dockerfile
-- [ ] create docker tag: https://github.com/deegree/deegree3-docker/tags
-- [ ] build and push docker image: https://hub.docker.com/r/deegree/deegree3-docker/
+- [ ] build docker image from Dockerfile
 - [ ] locally test docker image as described in https://github.com/deegree/deegree3-docker/blob/master/README.md
 - [ ] _**Continue when no fatal or unknown error occurred!**_
+- [ ] create docker tag: https://github.com/deegree/deegree3-docker/tags
+- [ ] push docker image to: https://hub.docker.com/r/deegree/deegree3-docker/
 - [ ] create release from tag: https://github.com/deegree/deegree3-docker/releases
 - [ ] publish documentation as described [here](#Publish-the-handbook) 
-- [ ] create release from tag and upload artifacts WAR and PDF: https://github.com/deegree/deegree3/releases 
+- [ ] create release from tag and upload artifacts [WAR](https://repo.deegree.org/content/repositories/public/org/deegree/deegree-webservices/3.4.22/deegree-webservices-3.4.22.war) and [PDF](https://repo.deegree.org/repository/public/org/deegree/deegree-webservices-handbook/3.4.22/deegree-webservices-handbook-3.4.22-pdf.zip): https://github.com/deegree/deegree3/releases 
 - [ ] publish tag and use "auto-generate release notes" 
 - [ ] close milestone and add link to tag
 - [ ] update and publish website as described [here](#Update-homepage)
