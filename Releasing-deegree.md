@@ -16,7 +16,7 @@ Tasks do be done when publishing a release version of deegree:
 - [ ] push docker image to: https://hub.docker.com/r/deegree/deegree3-docker/
 - [ ] create release from tag: https://github.com/deegree/deegree3-docker/releases
 - [ ] publish documentation as described [here](#Publish-the-handbook) 
-- [ ] create release from tag and upload artifacts [WAR](https://repo.deegree.org/content/repositories/public/org/deegree/deegree-webservices/3.4.22/deegree-webservices-3.4.22.war) and [PDF](https://repo.deegree.org/repository/public/org/deegree/deegree-webservices-handbook/3.4.22/deegree-webservices-handbook-3.4.22-pdf.zip): https://github.com/deegree/deegree3/releases 
+- [ ] create release from tag and upload artifacts [WAR](https://repo.deegree.org/content/repositories/public/org/deegree/deegree-webservices/3.4.23/deegree-webservices-3.4.23.war) and [PDF](https://repo.deegree.org/repository/public/org/deegree/deegree-webservices-handbook/3.4.23/deegree-webservices-handbook-3.4.23-pdf.zip): https://github.com/deegree/deegree3/releases 
 - [ ] publish tag and use "auto-generate release notes" 
 - [ ] close milestone and add link to tag
 - [ ] update and publish website as described [here](#Update-homepage)
