@@ -1,5 +1,6 @@
 ## OSGeo Budgets:
 
+- [2022](deegree-budget-2022)
 - [2021](deegree-budget-2021)
 - [2019](deegree-budget-2019)
 
