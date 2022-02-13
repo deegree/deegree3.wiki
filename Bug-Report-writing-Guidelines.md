@@ -38,7 +38,7 @@ see also our [security policy](https://github.com/deegree/deegree3/blob/master/S
 # Ticket lifecycle
 
 * After submitting a bug report the ticket will have state **open**. In this state the TMC or the reporter will search for volunteers to fix this bug (label **contribution welcome** or **funding welcome**).
-* After funding is clarified and a developer is available the assignee will change to the assigned developer.
+* After funding is clarified, and a developer is available the assignee will change to the assigned developer.
 * As soon as a developer has accepted to solve the bug the ticket will change to state **in progress**.
-* The assigned developer implements the bug fix and provides a pull request. When the work is finished and the pull request is accepted by the TMC the issue and the related pull request will change to state **CLOSED**.
-* On rare occasion that no founding or contribution is provided, the TMC will close an issue without further explainations after a longer period of inactivity (approx. 1 year) with the label "wontfix".
+* The assigned developer implements the bug fix and provides a pull request. When the work is finished, and the pull request is accepted by the TMC the issue and the related pull request will change to state **CLOSED**.
+* On rare occasion that no founding or contribution is provided, the TMC will close an issue without further explanations after a longer period of inactivity (approx. 1 year) with the label "wontfix".

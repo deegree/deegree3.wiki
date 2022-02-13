@@ -3,7 +3,7 @@
 Tasks do be done when publishing a release version of deegree: 
 
 - [ ] create new milestone on github: https://github.com/deegree/deegree3/milestones/ 
-- [ ] tag and label all merged PR for this milestone: use a query like this: [is:pr is:merged merged:>2021-12-15](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2021-12-15), follow also [Update GitHub pull requests](#Update-GitHub-pull-requests)
+- [ ] tag and label all merged PR for this milestone: use a query like [is:pr is:merged merged:>2023-01-06](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-01-06), follow also [Update GitHub pull requests](#Update-GitHub-pull-requests)
 - [ ] [run build job](#Run-Jenkins-jobs) with **SNAPSHOT** build: https://buildserver.deegree.org/job/deegree-3.4-master/ 
 - [ ] _**Continue when no error occurred!**_
 - [ ] [run build job](#Run-Jenkins-jobs) with maven release: https://buildserver.deegree.org/job/deegree-3.4-master/
@@ -16,9 +16,9 @@ Tasks do be done when publishing a release version of deegree:
 - [ ] push docker image to: https://hub.docker.com/r/deegree/deegree3-docker/
 - [ ] create release from tag: https://github.com/deegree/deegree3-docker/releases
 - [ ] publish documentation as described [here](#Publish-the-handbook) 
-- [ ] create release from tag and upload artifacts [WAR](https://repo.deegree.org/content/repositories/public/org/deegree/deegree-webservices/3.4.23/deegree-webservices-3.4.23.war) and [PDF](https://repo.deegree.org/repository/public/org/deegree/deegree-webservices-handbook/3.4.23/deegree-webservices-handbook-3.4.23-pdf.zip): https://github.com/deegree/deegree3/releases 
+- [ ] create release from tag and upload artifacts [WAR](https://repo.deegree.org/content/repositories/public/org/deegree/deegree-webservices/3.4.24/deegree-webservices-3.4.24.war) and [PDF](https://repo.deegree.org/repository/public/org/deegree/deegree-webservices-handbook/3.4.24/deegree-webservices-handbook-3.4.24-pdf.zip): https://github.com/deegree/deegree3/releases 
 - [ ] publish tag and use "auto-generate release notes" 
-- [ ] close milestone and add link to tag
+- [ ] close milestone and add link to release tag
 - [ ] update and publish website as described [here](#Update-homepage)
 - [ ] update end-of-life matrix: https://github.com/deegree/deegree3/wiki/End-of-Life-and-Support-Matrix
 - [ ] send email out to mailing lists as described [here](#Send-release-announcement)
@@ -26,8 +26,8 @@ Tasks do be done when publishing a release version of deegree:
 
 ## Update GitHub pull requests
 
-Tag every pull request with "bug", "enhancement" or "feature". Remove other tags such as "in progress" or "contributions welcome" and assign it to the target version. For PR which have been rejected by TMC add flag "invalid", "duplicate" or "wontfix".
-Then close the current milestone. 
+Tag every merged pull request with "bug", "enhancement" or "feature". Remove other tags such as "in progress" or "contributions welcome" and assign it to the target milestone. For PR which have been rejected by TMC add flag "invalid", "duplicate" or "wontfix".
+Comment on rejected pull request as described in [pull request response templates](Pull-request-response-templates.md).
 
 ## Run Jenkins jobs
 
