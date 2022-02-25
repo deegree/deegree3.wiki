@@ -61,5 +61,8 @@ The OSGeo Treasurer will contact both you and the deegree PSC to acknowledge you
 
 In case you want to financially contribute to deegree for specific [feature requests](Feature-Request-writing-Guidelines) get in contact with one of the [deegree Service Providers](https://www.osgeo.org/service-providers/?p=deegree).
 
+## What is Sponsorship not for?
+
+The sponsorhip money is not intended to be directed towards specific developments of features or bugs submitted by sponsors. The usual mechanism is to get in contact with a [OSGeo service provider](https://www.osgeo.org/service-providers/?p=deegree) or individual active committer. The sponsorship funds will be used for maintenance tasks, as determined by the Project and Technical Steering Committees. The existence of this maintenance funds will help to ensure that the project infrastructure is maintained and kept up-to-date as well that activities such as preparing and releasing deegree versions can be assigned.
 
 © 2021 Open Source Geospatial Foundation
