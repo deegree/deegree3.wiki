@@ -13,7 +13,7 @@ To make best use of GitHub's [fork and pull development model](https://help.gith
 In order to create a pull request for a new feature or a bugfix it is advisable to follow these steps:
 
 * Create your own fork on GitHub
-* Add the original deegree repository as remote to your local clone, eg. `git add remote deegree git://github.com/deegree/deegree3.git` for the deegree3 repository
+* Add the original deegree repository as remote to your local clone, eg. `git remote add deegree git://github.com/deegree/deegree3.git` for the deegree3 repository
 * create a feature branch based on the current deegree master:
   * `git checkout deegree/master`
   * `git checkout -b <my-new-branch-name>`
