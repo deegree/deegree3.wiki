@@ -2,8 +2,8 @@ This page describes how to build deegree3 from the command line.
 
 # System requirements
 
-* Compatible JDK 8 ([OpenJDK 8](http://openjdk.java.net/install/) or [Oracle Java 8](http://www.oracle.com/technetwork/java/javase/downloads/index.html))
-* [Apache Maven 3.8.4 or higher](http://maven.apache.org)
+* Compatible JDK 11 ([OpenJDK 11](https://adoptium.net/temurin/releases) 
+* [Apache Maven 3.8.5 or higher](http://maven.apache.org)
 * [Git 2.19.6 or higher](https://git-scm.com/)
 * _(optional)_ [Sphinx 1.6.7 or higher](http://www.sphinx-doc.org/) for building the handbook (only required for deegree 3.4.9 and earlier)
 
@@ -22,10 +22,10 @@ You'll probably want to [fork](https://help.github.com/articles/fork-a-repo) the
 Now, change to the ``deegree3`` directory and check out the version that you want to build, e.g.
 
 ```bash
-git checkout 3.4-master
+git checkout main
 ```
 
-Hint: Use ``git checkout master`` to get the latest development version. Use ``git tag`` to find out all tags (versions) that can be checked out. The following command shows the list of all tags:
+Hint: Use ``git checkout 3.4-main`` to get the latest 3.4.x version using Java 8. Or use ``git tag`` to find out all tags (versions) that can be checked out. The following command shows the list of all tags:
 
 ```bash
 git tag | grep "^deegree-[0-9].*\|^[0-9]." | sort
@@ -33,7 +33,7 @@ git tag | grep "^deegree-[0-9].*\|^[0-9]." | sort
 
 Pick a tag and enter:
 ```bash
-git checkout tags/deegree-3.4.20
+git checkout tags/deegree-3.4.31
 ```
 
 # Invoking Maven
