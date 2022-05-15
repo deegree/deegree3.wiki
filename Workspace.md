@@ -200,3 +200,7 @@ List<ResourceMetadata<? extends Resource>> sorted = graph.toSortedList();
 ```
 
 This gives you an ordered list, where resources without dependencies are in the front. Every metadata entry is always preceded by its dependencies.
+
+## Further development (deegree 3.5/4.0)
+
+About the further development of the workspace, see [WorkspaceNG](WorkspaceNG).
