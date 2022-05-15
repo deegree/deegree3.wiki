@@ -2,7 +2,7 @@ This page describes how to build deegree3 from the command line.
 
 # System requirements
 
-* Compatible JDK 11 ([OpenJDK 11](https://adoptium.net/temurin/releases) 
+* Compatible JDK 11 ([OpenJDK 11](https://adoptium.net/temurin/releases))
 * [Apache Maven 3.8.5 or higher](http://maven.apache.org)
 * [Git 2.19.6 or higher](https://git-scm.com/)
 * _(optional)_ [Sphinx 1.6.7 or higher](http://www.sphinx-doc.org/) for building the handbook (only required for deegree 3.4.9 and earlier)
