@@ -1,6 +1,6 @@
 # TMC Meeting Minutes / Codesprint at Linux Hotel Essen 2022-05-12 - 2022-05-14
 
-## Thursday
+## Part 1
 
 (09:55) &lt;tfr42&gt;hi  
 (09:55) &lt;copierrj&gt;hi tfr42  
@@ -226,7 +226,7 @@
 (21:21) &lt;tfr42&gt;https://github.com/deegree/deegree3/issues/1334  
 (21:28) &lt;JulianZilz&gt;A change was suggested in the ticket.  
 
-## Other
+## Part 2
 
 (09:55) &lt;tfr42&gt;hi  
 (09:55) &lt;copierrj&gt;hi tfr42  
@@ -452,7 +452,7 @@
 (21:21) &lt;tfr42&gt;https://github.com/deegree/deegree3/issues/1334  
 (21:28) &lt;JulianZilz&gt;A change was suggested in the ticket.  
 
-## Friday
+## Part 3
 
 (10:52) &lt;StephanR&gt;Hi  
 (10:52) &lt;tfr42&gt;hi  
@@ -488,7 +488,7 @@
 (14:55) &lt;LynG&gt;+1  
 (14:55) &lt;StephanR&gt;+1
 
-## Saturday
+## Part 4
 
 (10:52) &lt;StephanR&gt;Hi  
 (10:52) &lt;tfr42&gt;hi  
