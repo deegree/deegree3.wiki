@@ -1,5 +1,5 @@
 #  From 3.4.x to 3.5.0
 
-* [Issue #1017](https://github.com/deegree/deegree3/issues/1017)/[PR #1337](https://github.com/deegree/deegree3/pull/1337): Requires changes to all JDBC database connection files: 
+* [Issue #1017](https://github.com/deegree/deegree3/issues/1017)/[PR #1337](https://github.com/deegree/deegree3/pull/1337): Requires changes to **all** JDBC database connection files using Apache DBCP: 
     * change class name from `org.apache.commons.dbcp.BasicDataSource` to `org.apache.commons.dbcp2.BasicDataSource`
     * change connection property `maxActive` to `totalActive`
