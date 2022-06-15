@@ -1,5 +1,7 @@
 #  From 3.4.x to 3.5.0
 
-* [Issue #1017](https://github.com/deegree/deegree3/issues/1017)/[PR #1337](https://github.com/deegree/deegree3/pull/1337): Requires changes to **all** JDBC database connection files using Apache DBCP: 
-    * change class name from `org.apache.commons.dbcp.BasicDataSource` to `org.apache.commons.dbcp2.BasicDataSource`
-    * change connection property `maxActive` to `totalActive`
+* [Issue #1017](https://github.com/deegree/deegree3/issues/1017)/[PR #1337](https://github.com/deegree/deegree3/pull/1337): Requires changes to **all** JDBC database connection files using Apache DBCP:
+    * the class name changed from `org.apache.commons.dbcp.BasicDataSource` to `org.apache.commons.dbcp2.BasicDataSource`
+    * the `maxActive` configuration option has been renamed to `maxTotal`
+    * the `maxWait` configuration option has been renamed to `maxWaitMillis`
+    * the `removeAbandoned` configuration option has been replaced by `removeAbandonedOnBorrow` and `removeAbandonedOnMaintenance`
