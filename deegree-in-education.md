@@ -1,14 +1,14 @@
 On this page we will collect information about the usage of deegree in education.
 
-Goal:
+## Goal:
 The main purpose is to provide information for students and lecturers/professors/tutors where to find material about deegree used in academics.
 
 
-Todos:
+## Todos:
 - collect and publish material about deegree used in education
 - make a deegree tutorial for YouTube
 
 
-Related projects and initiatives:
+### Related projects and initiatives:
 - Geo4All - https://www.osgeo.org/initiatives/geo-for-all/
 - OSGeoLive - https://live.osgeo.org/
