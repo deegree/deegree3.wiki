@@ -5,7 +5,7 @@ The main purpose is to provide information for students and lecturers/professors
 
 
 ## Todos:
-- collect and publish material about deegree used in education
+- collect and publish material about deegree used in education (open for comments issue https://github.com/deegree/deegree3/issues/1378)
 - make a deegree tutorial for YouTube
 
 
