@@ -12,3 +12,4 @@ The main purpose is to provide information for students and lecturers/professors
 ### Related projects and initiatives:
 - Geo4All - https://www.osgeo.org/initiatives/geo-for-all/
 - OSGeoLive - https://live.osgeo.org/
+- Google Summer of Code: https://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students
