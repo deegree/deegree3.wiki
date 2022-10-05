@@ -1,4 +1,3 @@
-# TMC Meeting Minutes 2022-09-21
 # TMC Meeting Minutes 2022-10-05
 
 (18:01) &lt;stenger&gt;Hi  
