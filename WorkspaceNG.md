@@ -17,7 +17,6 @@ The deegree workspace currently has the following shortcomings:
 Related issues:
 - https://github.com/deegree/deegree3/issues/853
 - https://github.com/deegree/deegree3/issues/982
-- https://github.com/deegree/deegree3/issues/463
 
 ## Motivation and Aims
 
