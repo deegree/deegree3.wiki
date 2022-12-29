@@ -18,4 +18,4 @@ Versions of Java, Tomcat and Databases supported by which versions of deegree we
 - PostGIS: <https://trac.osgeo.org/postgis/wiki/UsersWikiPostgreSQLPostGIS>
 - Oracle DB: <https://www.oracle.com/support/lifetime-support/>
 - Oracle JDK: <http://www.oracle.com/technetwork/java/javase/eol-135779.html>
-- MS SQL Server: <https://support.microsoft.com/en-us/lifecycle/search/1044>
+- MS SQL Server: <https://learn.microsoft.com/en-us/sql/connect/jdbc/microsoft-jdbc-driver-for-sql-server-support-matrix?view=sql-server-ver16>
