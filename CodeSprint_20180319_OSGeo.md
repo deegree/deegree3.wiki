@@ -1,3 +1,5 @@
+#  Code Sprint FOSS4G 2018 - 19th March 2018 at Base Camp, Bonn, Germany
+
 The deegree team will meet on Monday 2018-03-19, 9:30-18:00 CET at the [OSGeo Code Sprint 2018](https://wiki.osgeo.org/wiki/OSGeo_Code_Sprint_2018) in Bonn Base Camp.
 Planned working items:
 
