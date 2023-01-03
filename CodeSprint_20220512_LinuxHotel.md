@@ -16,5 +16,5 @@ Main goal of this code sprint is to get the deegree release version 3.5 ready to
 - Bus stop: [Geschwister-Scholl-Str, Bus 164 from Essen Stele (S9)](http://efa.vrr.de/).
 
 ## Sponsors
-* OSGeo Foundation <http://www.fossgis.de/wiki/DeegreeCodeSprintBerlin2014>
+* OSGeo Foundation, [Budget 2022](deegree-budget-2022)
 
