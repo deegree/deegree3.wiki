@@ -5,3 +5,6 @@
     * the `maxActive` configuration option has been renamed to `maxTotal`
     * the `maxWait` configuration option has been renamed to `maxWaitMillis`
     * the `removeAbandoned` configuration option has been replaced by `removeAbandonedOnBorrow` and `removeAbandonedOnMaintenance`
+
+* Change in behavior
+  * Deegree no longer sends a version header by default. https://github.com/deegree/deegree3/pull/1442
