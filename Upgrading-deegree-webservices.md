@@ -5,6 +5,7 @@
     * the `maxActive` configuration option has been renamed to `maxTotal`
     * the `maxWait` configuration option has been renamed to `maxWaitMillis`
     * the `removeAbandoned` configuration option has been replaced by `removeAbandonedOnBorrow` and `removeAbandonedOnMaintenance`
-
+* [Issue #1157](https://github.com/deegree/deegree3/issues/1157)/[PR #1441](https://github.com/deegree/deegree3/pull/1441): Syntax of cache configuration changed
+    * TBD
 * Change in behavior
   * Deegree no longer sends a version header by default. https://github.com/deegree/deegree3/pull/1442
