@@ -1,6 +1,5 @@
 The following resources with marketing material about OSGeo deegree exists:
 
 - [1 page info flyer ](https://github.com/tfr42/osgeo/tree/deegree/marketing/collateral/one-page-info/deegree) 
-- logo as [PNG](
-![](https://github.com/tfr42/osgeo/blob/deegree/marketing/collateral/one-page-info/deegree/deegree_logo.png)
+- logo as [PNG](https://github.com/tfr42/osgeo/blob/deegree/marketing/collateral/one-page-info/deegree/deegree_logo.png)
 ) and SVG
