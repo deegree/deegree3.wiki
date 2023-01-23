@@ -7,7 +7,8 @@
     * the `maxWait` configuration option has been renamed to `maxWaitMillis`
     * the `removeAbandoned` configuration option has been replaced by `removeAbandonedOnBorrow` and `removeAbandonedOnMaintenance`
 * [Issue #1157](https://github.com/deegree/deegree3/issues/1157)/[PR #1441](https://github.com/deegree/deegree3/pull/1441): Syntax of ehcache configuration changed
-    * TBD
+    * [ehcache Migration Guide](https://www.ehcache.org/documentation/3.3/migration-guide.html) 
+    * [XML configuration](https://www.ehcache.org/documentation/3.10/xml.html)
 
 ## Changes in behavior:
-  * [Issue #1102](https://github.com/deegree/deegree3/issues/1102)/[PR #1442](https://github.com/deegree/deegree3/pull/1442): deegree no longer sends a version header by default.
+  * [Issue #1102](https://github.com/deegree/deegree3/issues/1102)/[PR #1442](https://github.com/deegree/deegree3/pull/1442): deegree no longer sends a version header by default in HTTP response.
