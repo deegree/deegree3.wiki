@@ -1,11 +1,13 @@
 #  From 3.4.x to 3.5.0
 
+## Changes in configuration files:
 * [Issue #1017](https://github.com/deegree/deegree3/issues/1017)/[PR #1337](https://github.com/deegree/deegree3/pull/1337): Requires changes to **all** JDBC database connection files using [Apache DBCP](https://commons.apache.org/proper/commons-dbcp/configuration.html):
     * the `driverClassName` changed from `org.apache.commons.dbcp.BasicDataSource` to `org.apache.commons.dbcp2.BasicDataSource`
     * the `maxActive` configuration option has been renamed to `maxTotal`
     * the `maxWait` configuration option has been renamed to `maxWaitMillis`
     * the `removeAbandoned` configuration option has been replaced by `removeAbandonedOnBorrow` and `removeAbandonedOnMaintenance`
-* [Issue #1157](https://github.com/deegree/deegree3/issues/1157)/[PR #1441](https://github.com/deegree/deegree3/pull/1441): Syntax of cache configuration changed
+* [Issue #1157](https://github.com/deegree/deegree3/issues/1157)/[PR #1441](https://github.com/deegree/deegree3/pull/1441): Syntax of ehcache configuration changed
     * TBD
-* Change in behavior
-  * Deegree no longer sends a version header by default. https://github.com/deegree/deegree3/pull/1442
+
+## Changes in behavior:
+  * [Issue #1102](https://github.com/deegree/deegree3/issues/1102)/[PR #1442](https://github.com/deegree/deegree3/pull/1442): deegree no longer sends a version header by default.
