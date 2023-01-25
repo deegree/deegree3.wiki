@@ -1,4 +1,4 @@
-# TMC Meeting Minutes 2023-01-11
+# TMC Meeting Minutes 2023-01-12
 
 (16:59) &lt;stenger&gt;Hi  
 (17:00) &lt;StephanR&gt;Hi  
