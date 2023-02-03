@@ -1,4 +1,4 @@
-## OSGeo Budgets:
+## OSGeo Budgets
 
 - [2023](deegree-budget-2023)
 - [2022](deegree-budget-2022)
@@ -7,7 +7,7 @@
 
 [OSGeo Budget and Money Guidance](https://github.com/OSGeo/osgeo/blob/master/board/documents/osgeo_financial_guidance.pdf)
 
-## Sponsored activities:
+## Sponsored activities
 
 - [Code Sprint 2022](CodeSprint_20220512_LinuxHotel) sponsored by OSGeo
 - [User Meeting 2019](UserMeeting_20190314_FOSSGIS) at FOSSGIS 2019
