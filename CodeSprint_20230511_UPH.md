@@ -6,7 +6,7 @@
 Main goal of this code sprint is to get the deegree release version 3.5 ready to deliver ready for Java 11 and Tomcat 9. There are still some PR to be merged and issues to resolve before releasing and publishing the release on our website.
 
 ## Location
- * [Unperfekthaus](https://www.uph.de/), Friedrich-Ebert-Str. 18-26, 45127 Essen, Germany.
+ * [Unperfekthaus](https://www.uph.de/), Friedrich-Ebert-Str. 18-26, 45127 Essen, Germany. [OSM](https://www.openstreetmap.org/search?query=unperfekthaus#map=19/51.45885/7.00688)
 
 ## Accommodation
 * Please organize the accommodation yourself.
