@@ -6,7 +6,7 @@
 * [Announcement (German)](https://pretalx.com/fossgis2019/talk/7Z3TNX/)
 
 # Agenda
-## Introduction into INSPIRE Network Services with deegree - user 
+## Introduction into INSPIRE Network Services by users 
 * BKG - INSPIRE Services configuration available here https://github.com/de-bkg/
 * LGB - Download (WFS) and View Services (WMS) with deegree for annex 1 data themes, HALE for data transformation
 
