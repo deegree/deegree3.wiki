@@ -6,4 +6,6 @@ The money is intended to cover the following costs:
 - Code sprint to finalize and release deegree OGC API v1.3 (issue https://github.com/deegree/deegree-ogcapi/issues/71)
 - Code sprint to improve the build system with better integration of the official OGC CITE tests (see issues https://github.com/deegree/deegree3/issues/773)
 
-For more information about the OSGeo funding 2023 see https://wiki.osgeo.org/wiki/OSGeo_Budget_2023.
+For more information about the founding requests:
+- OSGeo budget 2023:  see https://wiki.osgeo.org/wiki/OSGeo_Budget_2023.
+- Additional funding requests by FOSSGIS e.V.: see 
