@@ -18,3 +18,5 @@ Main goal of this code sprint is to get the deegree release version 3.5 ready to
 ## Sponsors
 * OSGeo Foundation, [Budget 2022](deegree-budget-2022)
 
+## Outcome and report
+* See posting to mailing list: https://sourceforge.net/p/deegree/mailman/message/37654049/
