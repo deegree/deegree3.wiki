@@ -29,4 +29,10 @@ Search in comments:
 is:pr is:open in:comments not ready   
 ```
 
+Search within the organisation:
+```
+org:deegree is:pr is:merged merged:>=2023-05-01
+```
+example: https://github.com/search?q=org%3Adeegree+is%3Apr+is%3Amerged+merged%3A%3E%3D2023-05-01&type=pullrequests
+
 See https://help.github.com/articles/searching-issues/ for more information how to search.
