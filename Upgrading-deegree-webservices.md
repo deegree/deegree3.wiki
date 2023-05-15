@@ -1,4 +1,18 @@
+#  From 3.5.x to 3.6.0
+
+## Changes in prerequisites and runtime environment:
+* Requires Java 17
+
+## Changes in configuration files:
+* TBA
+
+## Changes in behavior:
+* TBA
+
 #  From 3.4.x to 3.5.0
+
+## Changes in prerequisites and runtime environment:
+* Requires Java 11
 
 ## Changes in configuration files:
 * [Issue #1017](https://github.com/deegree/deegree3/issues/1017)/[PR #1337](https://github.com/deegree/deegree3/pull/1337): Requires changes to **all** JDBC database connection files using [Apache DBCP](https://commons.apache.org/proper/commons-dbcp/configuration.html):
