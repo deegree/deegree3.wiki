@@ -35,3 +35,8 @@ Thank you for your contribution. Unfortunately, after carefully reviewing your c
 <pre>
 Thank you for your contribution. Unfortunately, the TMC members came to the conclusion not to merge it into the deegree code base since the PR get stuck (see [PR marked for deletion](https://github.com/deegree/deegree3/wiki/Working-with-pull-requests#pull-requests-marked-for-deletion)). Of course this is not the final word. If you think, that we did wrong then please re-initiate the decision making process by opening an updated pull request and taking the feedback from the TMC into consideration. Perhaps we can then merge that new pull request. Anyhow, we do appreciate your commitment to open source and to deegree in particular.
 </pre>
+***
+# The author hasn't accepted the contribution guidelines
+<pre>
+ Thanks for contributing to the OSGeo project deegree. Since this is your first code contribution we kindly ask you to read the [deegree contribution guidelines](https://github.com/deegree/deegree3/blob/master/CONTRIB.md#legal) and confirm to by sending an email to the [deegree users mailing list](https://www.deegree.org/community/). Thanks!
+</pre>
