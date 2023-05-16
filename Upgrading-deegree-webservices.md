@@ -1,20 +1,28 @@
-#  From 3.5.x to 3.6.0
+# From 3.5.x to 3.6.0 
 
-## Changes in prerequisites and runtime environment:
+## Changes in prerequisites and runtime environment
+
 * Requires Java 17
+* Requires Java Servlet container 6.0 (e.g Apache Tomcat 10.1+)
+* Requires PostgreSQL 16.0+
+* Requires PostGIS 3.4+
 
-## Changes in configuration files:
+## Changes in configuration files
+
 * TBA
 
-## Changes in behavior:
+## Changes in behavior
+
 * TBA
 
-#  From 3.4.x to 3.5.0
+# From 3.4.x to 3.5.0
 
-## Changes in prerequisites and runtime environment:
+## Changes in prerequisites and runtime environment
+
 * Requires Java 11
 
-## Changes in configuration files:
+## Changes in configuration files
+ 
 * [Issue #1017](https://github.com/deegree/deegree3/issues/1017)/[PR #1337](https://github.com/deegree/deegree3/pull/1337): Requires changes to **all** JDBC database connection files using [Apache DBCP](https://commons.apache.org/proper/commons-dbcp/configuration.html):
     * the `driverClassName` changed from `org.apache.commons.dbcp.BasicDataSource` to `org.apache.commons.dbcp2.BasicDataSource`
     * the `maxActive` configuration option has been renamed to `maxTotal`
@@ -24,6 +32,7 @@
     * [ehcache Migration Guide](https://www.ehcache.org/documentation/3.10/migration-guide.html) 
     * [XML configuration](https://www.ehcache.org/documentation/3.10/xml.html)
 
-## Changes in behavior:
-  * [Issue #1102](https://github.com/deegree/deegree3/issues/1102)/[PR #1442](https://github.com/deegree/deegree3/pull/1442): deegree no longer sends a version header by default in HTTP response.
-  * [Issue #1494](https://github.com/deegree/deegree3/issues/1494)/[PR #1489](https://github.com/deegree/deegree3/pull/1498/): for protecting deegree's REST API against un-authorized access use the HTTP header or parameter instead of the BASIC authentication
+## Changes in behavior
+
+* [Issue #1102](https://github.com/deegree/deegree3/issues/1102)/[PR #1442](https://github.com/deegree/deegree3/pull/1442): deegree no longer sends a version header by default in HTTP response.
+* [Issue #1494](https://github.com/deegree/deegree3/issues/1494)/[PR #1489](https://github.com/deegree/deegree3/pull/1498/): for protecting deegree's REST API against un-authorized access use the HTTP header or parameter instead of the BASIC authentication
