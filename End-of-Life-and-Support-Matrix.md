@@ -15,6 +15,7 @@ Versions of Java, Tomcat and Databases supported by which versions of deegree we
 
 ## EOL for listed software
 - Apache Tomcat: <http://tomcat.apache.org/whichversion.html>
+- Java Releases: <https://www.java.com/releases/>
 - PostgreSQL: <https://www.postgresql.org/support/versioning/>
 - PostGIS: <https://trac.osgeo.org/postgis/wiki/UsersWikiPostgreSQLPostGIS>
 - Oracle DB: <https://www.oracle.com/support/lifetime-support/>
