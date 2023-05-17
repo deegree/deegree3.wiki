@@ -17,3 +17,8 @@ Main goal of this code sprint is to get the deegree release version 3.5 ready to
 
 ## Sponsors
 * OSGeo Foundation, [Budget 2023](deegree-budget-2023)
+
+## Meeting Minutes
+* [[tmc-meeting-minutes-20230511]]
+* [[tmc-meeting-minutes-20230512]]
+* [[tmc-meeting-minutes-20230513]]
