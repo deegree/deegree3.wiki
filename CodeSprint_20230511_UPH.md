@@ -22,3 +22,6 @@ Main goal of this code sprint is to get the deegree release version 3.5 ready to
 * [[tmc-meeting-minutes-20230511]]
 * [[tmc-meeting-minutes-20230512]]
 * [[tmc-meeting-minutes-20230513]]
+
+## Outcome and report
+* See posting to mailing list: https://sourceforge.net/p/deegree/mailman/message/37845925/
