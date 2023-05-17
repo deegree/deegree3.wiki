@@ -23,7 +23,7 @@
 
 ## Changes in configuration files
 
-* [https://github.com/deegree/deegree3/issues/1495]/[https://github.com/deegree/deegree3/pull/1496]: The XML schema location has been changed. To enable code completion for the last available feature set within your IDE while editing the deegree configuration files you have to change the schema location to https://schemas.deegree.org/core/3.5/.
+* [Issue #1495](https://github.com/deegree/deegree3/issues/1495)/[PR #1496](https://github.com/deegree/deegree3/pull/1496): The XML schema location has been changed. To enable code completion for the last available feature set within your IDE while editing the deegree configuration files you have to change the schema location to https://schemas.deegree.org/core/3.5/.
 * [Issue #1017](https://github.com/deegree/deegree3/issues/1017)/[PR #1337](https://github.com/deegree/deegree3/pull/1337): Requires changes to **all** JDBC database connection files using [Apache DBCP](https://commons.apache.org/proper/commons-dbcp/configuration.html):
     * the `driverClassName` changed from `org.apache.commons.dbcp.BasicDataSource` to `org.apache.commons.dbcp2.BasicDataSource`
     * the `maxActive` configuration option has been renamed to `maxTotal`
