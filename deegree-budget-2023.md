@@ -8,4 +8,4 @@ The money is intended to cover the following costs:
 
 For more information about the founding requests:
 - OSGeo budget 2023:  see https://wiki.osgeo.org/wiki/OSGeo_Budget_2023.
-- Additional funding requests by FOSSGIS e.V.: see 
+- Additional funding requests by FOSSGIS e.V.: see https://www.fossgis.de/wiki/F%C3%B6rderantr%C3%A4ge/deegree_Code_Sprint_2023
