@@ -1,5 +1,5 @@
 ## End of Life
-Below you can find the life cycle for each version of deegree webservice, including the first release dates (GA), end of regular releases (last bug fix version), and the end of life (EOL) dates of each version. 
+Below you can find the life cycle for each version of deegree webservice, including the first release date (GA), the end of regular releases (last bug fix version), and the end of life (EOL) dates for each version. 
 
 | deegree Version | Java Version | Release Date | End of regular Releases | End of Life |
 |-------|-----|-----|-----|-----|
