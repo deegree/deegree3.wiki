@@ -2,11 +2,11 @@
 
 Tasks do be done when publishing a release version of deegree: 
 
-- [ ] create new milestone on github: https://github.com/deegree/deegree3/milestones/ 
-- [ ] tag and label all merged PR for this milestone: use a query like [is:pr is:merged merged:>=2022-03-02](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E%3D2022-03-02+), follow also [Update GitHub pull requests](#Update-GitHub-pull-requests)
-- [ ] [run build job](#Run-Jenkins-jobs) with **SNAPSHOT** build: https://buildserver.deegree.org/job/deegree-3.4-master/ 
+- [ ] create new milestone on github https://github.com/deegree/deegree3/milestones/ 
+- [ ] tag and label all merged PR for this milestone, use a query like [is:pr is:merged merged:>=2022-03-02](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E%3D2022-03-02+). Follow also [Update GitHub pull requests](#Update-GitHub-pull-requests)
+- [ ] [run build job](#Run-Jenkins-jobs) **without perform release enabled** 
 - [ ] _**Continue when no error occurred!**_
-- [ ] [run build job](#Run-Jenkins-jobs) with maven release: https://buildserver.deegree.org/job/deegree-3.4-master/
+- [ ] [run build job](#Run-Jenkins-jobs) **with maven release perform enabled**
 - [ ] verify that relevant artifacts have been uploaded to nexus: https://repo.deegree.org/repository/public/org/deegree/deegree-webservices/
 - [ ] update Dockerfile to new version: https://github.com/deegree/deegree3-docker/blob/master/Dockerfile
 - [ ] build docker image from Dockerfile
@@ -16,7 +16,7 @@ Tasks do be done when publishing a release version of deegree:
 - [ ] push docker image to: https://hub.docker.com/r/deegree/deegree3-docker/
 - [ ] create release from tag: https://github.com/deegree/deegree3-docker/releases
 - [ ] publish documentation as described [here](#Publish-the-handbook) 
-- [ ] create release from tag and upload artifacts [WAR](https://repo.deegree.org/content/repositories/public/org/deegree/deegree-webservices/3.4.26/deegree-webservices-3.4.26.war) and [PDF](https://repo.deegree.org/repository/public/org/deegree/deegree-webservices-handbook/3.4.26/deegree-webservices-handbook-3.4.26-pdf.zip): https://github.com/deegree/deegree3/releases 
+- [ ] create release from tag and upload [WAR](https://repo.deegree.org/#browse/search/maven=attributes.maven2.artifactId%3Ddeegree-webservices%20AND%20version%3D3.4.*%20AND%20assets.attributes.maven2.extension%3Dwar) and [PDF](https://repo.deegree.org/#browse/search/maven=attributes.maven2.artifactId%3Ddeegree-webservices-handbook%20AND%20version%3D3.4.*%20AND%20assets.attributes.maven2.extension%3Dzip) artifacts to https://github.com/deegree/deegree3/releases 
 - [ ] publish tag and use "auto-generate release notes" 
 - [ ] close milestone and add link to release tag
 - [ ] update and publish website as described [here](#Update-homepage)
@@ -33,13 +33,15 @@ Comment on rejected pull request as described in [pull request response template
 
 NOTE: You need to be logged in to Jenkins, otherwise the relevant actions are not available.
 
-In order to avoid the need for manual rollbacks, always run the `deegree-*-master` jobs as normal (non-release) jobs first and only to go on if these builds succeed:
+In order to avoid the need for manual rollbacks, always run the jobs as normal (non-release) jobs first and only to go on if these builds succeed:
 
- * 3.4: [Link](https://buildserver.deegree.org/job/deegree-3.4-master/) -> "Build Now"
+ * 3.4: [Link](https://buildserver.deegree.org/view/All/job/deegree-3.4/job/deegree-3.4-release-pipeline/) -> "Build with parameters"
+ * 3.5: [Link](https://buildserver.deegree.org/view/All//job/deegree-3.5-release-pipeline/) -> "Build with parameters" **without** release perform
 
 If build worked fine, perform the actual release:
 
- * 3.4: [Link](https://buildserver.deegree.org/job/deegree-3.4-master/) -> "Perform Maven Release"
+ * 3.4: [Link](https://buildserver.deegree.org/view/All/job/deegree-3.4/job/deegree-3.4-release-pipeline/) -> "Build with parameters" **and** release perform enabled
+ * 3.5 [Link](https://buildserver.deegree.org/view/All//job/deegree-3.5-release-pipeline/) -> "Build with parameters" **and** release perform enabled
 
 both with the default settings.
 
