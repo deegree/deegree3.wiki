@@ -26,7 +26,7 @@ Tasks do be done when publishing a release version of deegree:
 
 ## Update GitHub pull requests
 
-Tag every merged pull request with "bug", "enhancement" or "feature". Remove other tags such as "in progress" or "contributions welcome" and assign it to the target milestone. For PR which have been rejected by TMC add flag "invalid", "duplicate" or "wontfix".
+Tag every merged pull request with ["bug"](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+label%3Abug), ["enhancement"](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+label%3Aenhancement) or ["feature"](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+label%3Afeature). Remove other tags such as ["in progress"](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+label%3A%22in+progress%22) or ["under review"](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+label%3A%22under+review%22+) and assign it to the target milestone. For PR which have been rejected by TMC add flag ["invalid"](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+label%3A%22invalid%22+), "duplicate" or "wontfix" remove any milestone set.
 Comment on rejected pull request as described in [pull request response templates](Pull-request-response-templates.md).
 
 ## Run Jenkins jobs
@@ -35,15 +35,13 @@ NOTE: You need to be logged in to Jenkins, otherwise the relevant actions are no
 
 In order to avoid the need for manual rollbacks, always run the jobs as normal (non-release) jobs first and only to go on if these builds succeed:
 
- * 3.4: [Link](https://buildserver.deegree.org/view/All/job/deegree-3.4/job/deegree-3.4-release-pipeline/) -> "Build with parameters"
+ * 3.4: [Link](https://buildserver.deegree.org/view/All/job/deegree-3.4/job/deegree-3.4-release-pipeline/) -> "Build with parameters" **without** release perform
  * 3.5: [Link](https://buildserver.deegree.org/view/All//job/deegree-3.5-release-pipeline/) -> "Build with parameters" **without** release perform
 
 If build worked fine, perform the actual release:
 
  * 3.4: [Link](https://buildserver.deegree.org/view/All/job/deegree-3.4/job/deegree-3.4-release-pipeline/) -> "Build with parameters" **and** release perform enabled
  * 3.5 [Link](https://buildserver.deegree.org/view/All//job/deegree-3.5-release-pipeline/) -> "Build with parameters" **and** release perform enabled
-
-both with the default settings.
 
 _Attention_: If a release build fails, clean up Jenkins before continuing:
 
