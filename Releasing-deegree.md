@@ -43,6 +43,8 @@ If build worked fine, perform the actual release:
  * 3.4: [Link](https://buildserver.deegree.org/view/All/job/deegree-3.4/job/deegree-3.4-release-pipeline/) -> "Build with parameters" **and** release perform enabled
  * 3.5 [Link](https://buildserver.deegree.org/view/All//job/deegree-3.5-release-pipeline/) -> "Build with parameters" **and** release perform enabled
 
+### Cleaning up in case the release perform fails
+
 _Attention_: If a release build fails, clean up Jenkins before continuing:
 
  * Log in to central.deegree.org via SSH. Become hudson: `sudo su - hudson`
