@@ -27,7 +27,7 @@ Tasks do be done when publishing a release version of deegree:
 ## Update GitHub pull requests
 
 Tag every merged pull request with ["bug"](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+label%3Abug), ["enhancement"](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+label%3Aenhancement) or ["feature"](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+label%3Afeature). Remove other tags such as ["in progress"](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+label%3A%22in+progress%22) or ["under review"](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+label%3A%22under+review%22+) and assign it to the target milestone. For PR which have been rejected by TMC add flag ["invalid"](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+label%3A%22invalid%22+), "duplicate" or "wontfix" remove any milestone set.
-Comment on rejected pull request as described in [pull request response templates](Pull-request-response-templates.md).
+Comment on rejected pull request as described in [pull request response templates](Pull-request-response-templates).
 
 ## Run Jenkins jobs
 
