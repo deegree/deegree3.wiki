@@ -51,8 +51,7 @@ This will build deegree-webservices and all dependent deegree3 modules. You can 
 The are several Maven profiles available to modify the build process, e.g. use
 
 ```bash
-mvn install -Poracle,mssql
-```
+mvn install -Poracle,handbook```
 
 to enable support for Oracle Spatial and Microsoft SQL Server.
 
@@ -60,7 +59,6 @@ Here's a full list of available Maven profiles:
 
 * handbook: builds the deegree webservices handbook
 * integration-tests: runs integration tests (these take a couple of minutes)
-* mssql: builds the MSSQL Server SQL dialect
 * oracle: builds the Oracle SQL dialect
 
 To show all available profiles use
