@@ -9,11 +9,11 @@
 
 ## Changes in configuration files
 
-* TBA
+* TBD
 
 ## Changes in behavior
 
-* TBA
+* TBD
 
 # From 3.4.x to 3.5.0
 
