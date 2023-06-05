@@ -5,11 +5,14 @@
 * [Test Practices](Test-Practices)
 * [What to do when fixing a bug or implementing a feature?](Bug-or-Feature)
 
-## Source code formatting in Eclipse
+## Source code formatting
 
-Contributors should use the official conventions for formatting source code. You can download the offical deegree formatter settings for Eclipse here: https://raw.github.com/wiki/deegree/deegree3/formatter.xml
+Contributors should use the Maven plugin `spring-javaformat-maven-plugin` for formatting all source codes. Read further in [Setting-up-deegree3-in-your-IDE] how to enable it in your IDE.
 
-Note that you can automatically apply the formatter settings to your Eclipe workspace, by using the deegree maven plugin. See https://github.com/deegree/deegree-maven-plugin/wiki/EclipseMojo or https://github.com/deegree/deegree-maven-plugin/wiki/EclipseProjectLinkerMojo.
+Note that you can automatically apply the formatter by running the maven plugin:
+```
+mvn spring-javaformat:apply
+```
 
 ## Java file headers
 
