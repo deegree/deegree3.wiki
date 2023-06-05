@@ -1,7 +1,7 @@
 
 * [Contributor guidelines](https://github.com/deegree/deegree3/blob/master/CONTRIB.md)
 * [Test Practices](Test-Practices)
-* [What to do when fixing a bug or implementing a feature?](Bug-or-Feature)
+* [What to do when fixing a bug or implementing a feature?](Bug-or-Feature#for-developers-2)
 
 ## Source code formatting
 
