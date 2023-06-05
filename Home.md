@@ -8,7 +8,7 @@
 * How to [report a bug or feature](Bug-or-Feature)
 * [Community support guidelines](Community-Support-Guidelines)
 * [Artifact repository](https://repo.deegree.org/)
-* [Jenkins CI](https://buildserver.deegree.org) and [Maven site of current nightly build](https://buildserver.deegree.org/job/deegree-3.4-site/site/)
+* [Jenkins CI](https://buildserver.deegree.org) 
 * [Project infrastructure](Infrastructure)
 * [End of Life and Support Matrix](End-of-Life-and-Support-Matrix)
 * [Sponsorship](Sponsorship)
