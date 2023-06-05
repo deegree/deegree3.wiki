@@ -24,8 +24,6 @@ On the command line, change to your clone directory and run the following comman
 mvn eclipse:clean eclipse:configure-workspace eclipse:eclipse -Dwtpversion=2.0
 ```
 
-**NOTE:** You need to adapt the eclipse.workspace parameter to point to your Eclipse workspace directory.
-
 The command will create Eclipse config files (.classpath, .project, .settings) for all deegree modules and also apply several settings (e.g formatters) to your Eclipse workspace.
 
 ## Import the deegree3 repository directory
