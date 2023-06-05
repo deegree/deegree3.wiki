@@ -7,7 +7,7 @@
 
 ## Source code formatting
 
-Contributors should use the Maven plugin `spring-javaformat-maven-plugin` for formatting all source codes. Read further in [Setting-up-deegree3-in-your-IDE] how to enable it in your IDE.
+Contributors should use the Maven plugin `spring-javaformat-maven-plugin` for formatting all source codes. Read further in [Setting-up deegree3 in your IDE](Setting-up-deegree3-in-your-IDE) how to enable it in your IDE.
 
 Note that you can automatically apply the formatter by running the maven plugin:
 ```
