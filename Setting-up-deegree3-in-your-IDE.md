@@ -21,7 +21,7 @@ First, clone the deegree3 repository to a local directory and check out the vers
 On the command line, change to your clone directory and run the following command (you need to have Apache Maven 3 installed):
 
 ```bash
-mvn eclipse:clean eclipse:configure-workspace eclipse:eclipse deegree:eclipse -Declipse.workspace=/home/kelvin/workspace -Dwtpversion=2.0
+mvn eclipse:clean eclipse:configure-workspace eclipse:eclipse -Dwtpversion=2.0
 ```
 
 **NOTE:** You need to adapt the eclipse.workspace parameter to point to your Eclipse workspace directory.
@@ -34,6 +34,9 @@ In Eclipse, select "File" -> "Import..." -> "Existing Projects into Workspace" -
 
 If you want to run deegree-webservices inside Eclipse: Right click on the "deegree-webservices" project and select "Run As" -> "Run on Server".
 
+## Use the formatter
+You can enable the formatter in Eclipse IDE. The easiest way is to follow the documentation [here](https://github.com/spring-io/spring-javaformat#eclipse).
+
 # IntelliJ IDEA
 ## Clone the deegree3 repository
 First, clone the deegree3 repository to a local directory and check out the version that you want to work on. See [Building deegree3](Building-deegree3) for details.
@@ -41,5 +44,5 @@ First, clone the deegree3 repository to a local directory and check out the vers
 ## Import the deegree3 project sources
 In IntelliJ IDEA, navigate to "File" -> "New" -> "Project From Existing Sources...", choose the folder containing the deegree sources and click on "Open". In the next window choose "Import project from external model" and "Maven". Continue with "Next" and in the next window select "Import Maven projects automatically". The next windows do not need any configuration. Start the import after clicking on "Finish".
 
-## Use the deegree3 formatter
-At the moment the deegree project provides no formatter settings for IntelliJ IDEA. So the easiest way is possibly to import the Eclipse formatter settings using the [eclipse formatter plugin](http://plugins.jetbrains.com/plugin/?idea&id=6546). Download the plugin, install it, download the [deegree formatter configuration file for eclipse](http://wiki.deegree.org/deegreeWiki/attachments/Eclipse/deegree-style.xml) and import the settings.
+## Use the formatter
+As of deegree 3.5 the code is formatted by the [spring-javaformat](https://github.com/spring-io/spring-javaformat). You can enable it in IntelliJ IDEA. So the easiest way is to follow the documentation [here](https://github.com/spring-io/spring-javaformat#intellij-idea).
