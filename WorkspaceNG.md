@@ -1,9 +1,9 @@
 # deegree workspace next generation (NG)
 
-deegree's workspace concept introduced with line 3.x is based on a XML configuration files stored in a local file system. To add support for new environments a further developement of the basics of deegree`s workspace concept is needed. This page covers the first ideas about this.
+deegree's workspace concept introduced with line 3.x is based on a XML configuration files stored in a local file system. To add support for new environments a further development of the basics of deegree`s workspace concept is needed. This page covers the first ideas about this.
 
 ## Known limitations of current workspace concept (deegree 3)
-(see [workspace](./workspace) for more information about the current concept).
+(see [workspace](./Workspace) for more information about the current concept).
 
 From the requirements that result from the new OGC API Specs (RESTfull) such as OGC API - features, a fundamental renewal / extension of the deegree workspace concept is necessary.
 The deegree workspace currently has the following shortcomings:
@@ -35,6 +35,6 @@ Related issues:
 
 - be more explicit in the configuration, example would be concepts introduced by Cloud Foundry
 - be more stateless by getting environment specific information from the environment and not from the deegree workspace (currently state is stored in local filesystem)
-- be more micro by splitting deegree heavy weight deployment bundle into a more microservices like self-contained systems supporting technologies like docker, kubernetes
+- be more micro by splitting deegree heavyweight deployment bundle into a more microservices like self-contained systems supporting technologies like docker, kubernetes
 - support for other formats like YAML, JSON or sources such as a REST-API or databases, to store the configuration in a central scalable repository
 - build a deegree Cloud Native infrastructure (deegreeCN)
