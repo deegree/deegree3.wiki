@@ -17,6 +17,7 @@ Main goal of this code sprint is to get the deegree release version 3.5 ready to
 
 ## Sponsors
 * OSGeo Foundation, [Budget 2023](deegree-budget-2023)
+* FOSSGIS e.V., [Request for funding](https://www.fossgis.de/wiki/F%C3%B6rderantr%C3%A4ge/deegree_Code_Sprint_2023)
 
 ## Meeting Minutes
 * [[tmc-meeting-minutes-20230511]]
