@@ -3,14 +3,16 @@ Below you can find the life cycle for each version of deegree webservice, includ
 
 | deegree Version | Java Version | Release Date | End of regular Releases | End of Life |
 |-------|-----|-----|-----|-----|
-| _3.6.x_ | 17  | _2023-MM-DD_ |      TBA        |      TBA     |
+| _3.6.x_ | 17  | _202Y-MM-DD_ |      TBA        |      TBA     |
 | _3.5.x_ | 11  | _2023-MM-DD_ |      TBA        |      TBA     |
-| **3.4.x** | 1.8 | **2018-04-20** | **2023-05-15** | _2023-MM-DD_ |
+| **3.4.x** | 1.8 | **2018-04-20** | **2023-05-15** | _2023-MM-DD_(*) |
 | 3.3.x | 1.6 | 2013-05-17 | 2018-02-16 | 2018-04-30 |
 | 3.2.x | 1.6 | 2013-03-21 | 2013-05-14 | 2013-12-31 |
 | 3.1.x | 1.6 | 2011-10-25 | 2012-02-29 | 2012-12-31 |
 | 3.0.x | 1.6 | 2010-11-16 | 2011-05-06 | 2012-12-31 |
 | 2.5   | 1.5 | 2011-06-01 | 2011-06-01 | 2012-12-31 |
+
+(*) 3 months after general availibility of 3.5.0 release
 
 ## Support Matrix
 Versions of Java, Tomcat and Databases supported by which versions of deegree web services. In parentheses the end of life (EOL) date is given.
