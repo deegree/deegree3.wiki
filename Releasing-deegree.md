@@ -16,10 +16,10 @@ Tasks do be done when publishing a release version of deegree:
 - [ ] push docker image to: https://hub.docker.com/r/deegree/deegree3-docker/
 - [ ] create release from tag: https://github.com/deegree/deegree3-docker/releases
 - [ ] publish documentation as described [here](#Publish-the-handbook) 
-- [ ] create release from tag and upload [WAR](https://repo.deegree.org/#browse/search/maven=attributes.maven2.artifactId%3Ddeegree-webservices%20AND%20version%3D3.4.*%20AND%20assets.attributes.maven2.extension%3Dwar) and [PDF](https://repo.deegree.org/#browse/search/maven=attributes.maven2.artifactId%3Ddeegree-webservices-handbook%20AND%20version%3D3.4.*%20AND%20assets.attributes.maven2.extension%3Dzip) artifacts to https://github.com/deegree/deegree3/releases 
+- [ ] create release from tag and upload [WAR](https://repo.deegree.org/#browse/search/maven=attributes.maven2.artifactId%3Ddeegree-webservices%20AND%20version%3D3.5.*%20AND%20assets.attributes.maven2.extension%3Dwar) and [PDF](https://repo.deegree.org/#browse/search/maven=attributes.maven2.artifactId%3Ddeegree-webservices-handbook%20AND%20version%3D3.5.*%20AND%20assets.attributes.maven2.extension%3Dzip) artifacts to https://github.com/deegree/deegree3/releases 
 - [ ] publish tag and use "auto-generate release notes" 
 - [ ] close milestone and add link to release tag
-- [ ] update and publish website as described [here](#Update-homepage)
+- [ ] update and publish website as described [here](#update-homepage)
 - [ ] update end-of-life matrix: https://github.com/deegree/deegree3/wiki/End-of-Life-and-Support-Matrix
 - [ ] send email out to mailing lists as described [here](#Send-release-announcement)
 - [ ] Send a tweet for #deegree_org at twitter: https://twitter.com/deegree_org
