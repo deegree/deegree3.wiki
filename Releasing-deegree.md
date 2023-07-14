@@ -58,17 +58,17 @@ _Attention_: If a release build fails, clean up Jenkins before continuing:
 ## Publish the handbook
 
 Run build job: https://buildserver.deegree.org/view/misc/job/internal/job/publish-documentation
-with parameter RELEASE_VERSION=`3.4.X` 
+with parameter RELEASE_VERSION=`3.5.X` 
 
 _WORKAROUND:_
 Login to central.deegree.org (ssh), then:
 ```
 cd /var/www/download.deegree.org/documentation/
 rm current
-ln -s ./3.4.X ./current
+ln -s ./3.5.X ./current
 ```
 
-NOTE: You need to exchange 3.4.X with the correct version.
+NOTE: You need to exchange 3.5.X with the correct version.
 
 ## Update homepage
  * Clone the website https://github.com/deegree/deegree.github.io.git
@@ -80,7 +80,7 @@ NOTE: You need to exchange 3.4.X with the correct version.
 
 NOTE: adapt versions and links!
 ```
-Subject: deegree webservices 3.4.X available
+Subject: deegree webservices 3.X.Y available
 ```
 Body: 
 ```
@@ -88,7 +88,7 @@ Dear deegree users,
 
 we're happy to be able to announce new official deegree-webservices releases:
 
-* New point release: 3.4.X *
+* New point release: 3.X.Y *
 
 - Download: http://www.deegree.org/Download
 - Documentation: http://www.deegree.org/Documentation
