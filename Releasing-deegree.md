@@ -4,7 +4,7 @@ Tasks do be done when publishing a release version of deegree:
 
 - [ ] create new milestone on github https://github.com/deegree/deegree3/milestones/ 
 - [ ] tag and label all merged PR for this milestone, use a query like [is:pr is:merged merged:>=2022-03-02](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E%3D2022-03-02+). Follow also [Update GitHub pull requests](#update-github-pull-requests)
-- [ ] [run build job](#Run-Jenkins-jobs) **without perform release enabled** 
+- [ ] [run build job](#run-jenkins-jobs) **without perform release enabled** 
 - [ ] _**Continue when no error occurred!**_
 - [ ] [run build job](#run-jenkins-jobs) **with maven release perform enabled**
 - [ ] verify that relevant artifacts have been uploaded to nexus: https://repo.deegree.org/repository/public/org/deegree/deegree-webservices/
@@ -15,13 +15,13 @@ Tasks do be done when publishing a release version of deegree:
 - [ ] create docker tag: https://github.com/deegree/deegree3-docker/tags
 - [ ] push docker image to: https://hub.docker.com/r/deegree/deegree3-docker/
 - [ ] create release from tag: https://github.com/deegree/deegree3-docker/releases
-- [ ] publish documentation as described [here](#Publish-the-handbook) 
+- [ ] publish documentation as described [here](#publish-the-handbook) 
 - [ ] create release from tag and upload [WAR](https://repo.deegree.org/#browse/search/maven=attributes.maven2.artifactId%3Ddeegree-webservices%20AND%20version%3D3.5.*%20AND%20assets.attributes.maven2.extension%3Dwar) and [PDF](https://repo.deegree.org/#browse/search/maven=attributes.maven2.artifactId%3Ddeegree-webservices-handbook%20AND%20version%3D3.5.*%20AND%20assets.attributes.maven2.extension%3Dzip) artifacts to https://github.com/deegree/deegree3/releases 
 - [ ] publish tag and use "auto-generate release notes" 
 - [ ] close milestone and add link to release tag
 - [ ] update and publish website as described [here](#update-homepage)
 - [ ] update end-of-life matrix: https://github.com/deegree/deegree3/wiki/End-of-Life-and-Support-Matrix
-- [ ] send email out to mailing lists as described [here](#Send-release-announcement)
+- [ ] send email out to mailing lists as described [here](#send-release-announcement)
 - [ ] Send a tweet for #deegree_org at twitter: https://twitter.com/deegree_org
 
 ## Update GitHub pull requests
