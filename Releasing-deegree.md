@@ -6,7 +6,7 @@ Tasks do be done when publishing a release version of deegree:
 - [ ] tag and label all merged PR for this milestone, use a query like [is:pr is:merged merged:>=2022-03-02](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E%3D2022-03-02+). Follow also [Update GitHub pull requests](#update-github-pull-requests)
 - [ ] [run build job](#Run-Jenkins-jobs) **without perform release enabled** 
 - [ ] _**Continue when no error occurred!**_
-- [ ] [run build job](#Run-Jenkins-jobs) **with maven release perform enabled**
+- [ ] [run build job](#run-jenkins-jobs) **with maven release perform enabled**
 - [ ] verify that relevant artifacts have been uploaded to nexus: https://repo.deegree.org/repository/public/org/deegree/deegree-webservices/
 - [ ] update Dockerfile to new version: https://github.com/deegree/deegree3-docker/blob/master/Dockerfile
 - [ ] build docker image from Dockerfile
