@@ -8,13 +8,10 @@ Tasks do be done when publishing a release version of deegree:
 - [ ] _**Continue when no error occurred!**_
 - [ ] [run build job](#run-jenkins-jobs) **with maven release perform enabled**
 - [ ] verify that relevant artifacts have been uploaded to nexus: https://repo.deegree.org/repository/public/org/deegree/deegree-webservices/
-- [ ] update Dockerfile to new version: https://github.com/deegree/deegree3-docker/blob/master/Dockerfile
-- [ ] build docker image from Dockerfile
-- [ ] locally test docker image as described in https://github.com/deegree/deegree3-docker/blob/master/README.md
+- [ ] update Dockerfile to new version: https://github.com/deegree/deegree3-docker/blob/main/3.5/Dockerfile
+- [ ] build and push docker image to docker hub
+- [ ] test docker image as described in https://github.com/deegree/deegree3-docker/blob/main/README.md
 - [ ] _**Continue when no fatal or unknown error occurred!**_
-- [ ] create docker tag: https://github.com/deegree/deegree3-docker/tags
-- [ ] push docker image to: https://hub.docker.com/r/deegree/deegree3-docker/
-- [ ] create release from tag: https://github.com/deegree/deegree3-docker/releases
 - [ ] publish documentation as described [here](#publish-the-handbook) 
 - [ ] create release from tag and upload [WAR](https://repo.deegree.org/#browse/search/maven=attributes.maven2.artifactId%3Ddeegree-webservices%20AND%20version%3D3.5.*%20AND%20assets.attributes.maven2.extension%3Dwar) and [PDF](https://repo.deegree.org/#browse/search/maven=attributes.maven2.artifactId%3Ddeegree-webservices-handbook%20AND%20version%3D3.5.*%20AND%20assets.attributes.maven2.extension%3Dzip) artifacts to https://github.com/deegree/deegree3/releases 
 - [ ] publish tag and use "auto-generate release notes" 
