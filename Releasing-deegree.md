@@ -9,7 +9,7 @@ Tasks do be done when publishing a release version of deegree:
 - [ ] [run build job](#run-jenkins-jobs) **with maven release perform enabled**
 - [ ] verify that relevant artifacts have been uploaded to nexus: https://repo.deegree.org/repository/public/org/deegree/deegree-webservices/
 - [ ] update Dockerfile to new version: https://github.com/deegree/deegree3-docker/blob/main/3.5/Dockerfile
-- [ ] build and push docker image to docker hub
+- [ ] verify build and push docker image to docker hub: https://github.com/deegree/deegree3-docker/actions/workflows/docker-image.yaml
 - [ ] test docker image as described in https://github.com/deegree/deegree3-docker/blob/main/README.md
 - [ ] _**Continue when no fatal or unknown error occurred!**_
 - [ ] publish documentation as described [here](#publish-the-handbook) 
