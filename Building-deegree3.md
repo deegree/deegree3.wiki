@@ -3,9 +3,8 @@ This page describes how to build deegree3 from the command line.
 # System requirements
 
 * Compatible JDK 11 ([OpenJDK 11](https://adoptium.net/temurin/releases))
-* [Apache Maven 3.8.5 or higher](http://maven.apache.org)
+* [Apache Maven 3.9.3 or higher](http://maven.apache.org)
 * [Git 2.19.6 or higher](https://git-scm.com/)
-* _(optional)_ [Sphinx 1.6.7 or higher](http://www.sphinx-doc.org/) for building the handbook (only required for deegree 3.4.9 and earlier)
 
 # Cloning the deegree3 repository
 
@@ -33,7 +32,7 @@ git tag | grep "^deegree-[0-9].*\|^[0-9]." | sort
 
 Pick a tag and enter:
 ```bash
-git checkout tags/deegree-3.4.31
+git checkout tags/deegree-3.5.0
 ```
 
 # Invoking Maven
@@ -48,12 +47,13 @@ This will build deegree-webservices and all dependent deegree3 modules. You can 
 
 # List of Maven profiles
 
-The are several Maven profiles available to modify the build process, e.g. use
+There are several Maven profiles available to modify the build process, e.g. use
 
 ```bash
-mvn install -Poracle,handbook```
+mvn install -Poracle,handbook
+```
 
-to enable support for Oracle Spatial and Microsoft SQL Server.
+to enable support for Oracle Spatial and build the user handbook.
 
 Here's a full list of available Maven profiles:
 
