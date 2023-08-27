@@ -12,7 +12,7 @@ Below you can find the life cycle for each version of deegree webservice, includ
 | 3.0.x           | 1.6 | 2010-11-16     | 2011-05-06 | 2012-12-31      |
 | 2.5             | 1.5 | 2011-06-01     | 2011-06-01 | 2012-12-31      |
 
-(*) 3 months after general availibility of 3.5.0 release
+(*) 3 months after general availability of 3.5.0 release
 
 ## Support Matrix
 Versions of Java, Tomcat and Databases supported by which versions of deegree web services. In parentheses the end of life (EOL) date is given.
