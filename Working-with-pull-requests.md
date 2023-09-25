@@ -27,7 +27,7 @@ If the deegree master is changed during your implementation phase, it might be a
 
 Any pull request must meet the following base requirements, before it is considered for inclusion:
 
-- [ ] Confirm you have read the [contribution guidelines](https://github.com/deegree/deegree3/blob/master/CONTRIB.md).
+- [ ] Confirm you have read the [contribution guidelines](https://github.com/deegree/deegree3/blob/main/CONTRIBUTING.md).
 - [ ] There is an [issue](https://github.com/deegree/deegree3/issues) describing the [bug/enhancement/feature](Bug-or-Feature).
 - [ ] The description of the PR contains a link to the related issue and a short explanation what changes are included.
 - [ ] It must be possible to merge the pull request automatically. You can check this yourself by opening the PR in GitHub.

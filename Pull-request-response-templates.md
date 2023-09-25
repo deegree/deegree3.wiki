@@ -38,5 +38,5 @@ Thank you for your contribution. Unfortunately, the TMC members came to the conc
 ***
 # The author hasn't accepted the contribution guidelines
 <pre>
- Thanks for contributing to the OSGeo project deegree. Since this is your first code contribution we kindly ask you to read the [deegree contribution guidelines](https://github.com/deegree/deegree3/blob/master/CONTRIB.md#legal) and confirm to by sending an email to the [deegree users mailing list](https://www.deegree.org/community/). Thanks!
+ Thanks for contributing to the OSGeo project deegree. Since this is your first code contribution we kindly ask you to read the [deegree contribution guidelines](https://github.com/deegree/deegree3/blob/main/CONTRIBUTING.md#legal) and confirm to by sending an email to the [deegree users mailing list](https://www.deegree.org/community/). Thanks!
 </pre>

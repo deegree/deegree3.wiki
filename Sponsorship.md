@@ -1,6 +1,6 @@
 # Sponsorship
 
-The deegree [Project Steering Committee](https://github.com/deegree/deegree3/blob/master/CONTRIB.md#project-steering-committee) has an annual [budget](Budget) used to fund maintenance activities, code sprints, and research and development that is beyond the reach of an individual contributor. The project will also announce specific activities throughout the year, being sure to thank sponsors when describing functionality in release notes and presentations.
+The deegree [Project Steering Committee](https://github.com/deegree/deegree3/blob/main/CONTRIBUTING.md#project-steering-committee) has an annual [budget](Budget) used to fund maintenance activities, code sprints, and research and development that is beyond the reach of an individual contributor. The project will also announce specific activities throughout the year, being sure to thank sponsors when describing functionality in release notes and presentations.
 
 If you wish to make a financial contribution to the deegree project you may do so via the [Open Source Geospatial Foundation](https://osgeo.org) as described below.
 

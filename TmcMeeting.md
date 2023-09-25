@@ -1,4 +1,4 @@
-[TMC](../blob/master/CONTRIB.md#technical-management-committee) meetings usually take place on the deegree IRC channel.
+[TMC](../blob/main/CONTRIBUTING.md#technical-management-committee) meetings usually take place on the deegree IRC channel.
 For joining TMC meetings or a sessions with a TMC member please join the IRC channel #deegree (irc://irc.libera.chat/deegree or webchat https://web.libera.chat/#deegree).
 
 We try to keep a regular schedule. We meet biweekly Wednesday at 17:00-18:00 CET/CEST.
