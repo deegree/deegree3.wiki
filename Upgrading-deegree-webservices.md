@@ -17,6 +17,8 @@
 
 # From 3.4.x to 3.5.0
 
+_**NOTE:**_ Before upgrading to version 3.5 install the latest version of 3.4 (at least 3.4.31)!
+
 ## Changes in prerequisites and runtime environment
 
 * Requires Java 11
