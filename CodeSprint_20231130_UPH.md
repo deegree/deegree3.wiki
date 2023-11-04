@@ -22,7 +22,7 @@ Main goal for this code sprint is to get the deegree release version 3.6 for Jav
 * FOSSGIS e.V., [Request for funding](https://www.fossgis.de/wiki/F%C3%B6rderantr%C3%A4ge/deegree_Code_Sprint_2023)
 
 ## Poll for participants
-* 
+* https://nuudel.digitalcourage.de/qNqJQW6eTFMTzohK
 
 ## Meeting Minutes
 
