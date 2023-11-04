@@ -5,7 +5,7 @@
 **Prepare deegree 3.6 for Java 17!**
 
 ## What is planned?
-Main goal for this code sprint is to get the deegree release version 3.6 for Java 17 and Tomcat 10 ready ([Issue #1464](https://github.com/deegree/deegree3/issues/1464)). This includes the preparation of the build environment and all steps need to build the deegree project with Java 17. As an intermediate step we want to release deegree OGC API version 1.3 which we want to merge into the main project for the final version of 3.6.
+Main goal for this code sprint is to get the deegree release version 3.6 for Java 17 and Tomcat 10 ready ([Issue #1464](https://github.com/deegree/deegree3/issues/1464)). This includes the preparation of the build environment and all steps need to build the deegree project with Java 17. As an intermediate step we want to release deegree OGC API version 1.3 ([issue #71](https://github.com/deegree/deegree-ogcapi/issues/71)) which we want to merge later into the main project for the final version of 3.6.
 
 ## Location
  * [Unperfekthaus](https://www.uph.de/), Friedrich-Ebert-Str. 18-26, 45127 Essen, Germany. [OSM](https://www.openstreetmap.org/search?query=unperfekthaus#map=19/51.45885/7.00688)
