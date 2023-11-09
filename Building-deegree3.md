@@ -50,7 +50,7 @@ This will build deegree-webservices and all dependent deegree3 modules. You can 
 There are several Maven profiles available to modify the build process, e.g. use
 
 ```bash
-mvn install -Poracle,handbook
+mvn install -P oracle,handbook
 ```
 
 to enable support for Oracle Spatial and build the user handbook.
@@ -71,7 +71,7 @@ mvn help:all-profiles | grep 'Profile Id' | sort -u
 In order to check if your code changes compile correctly and do not break any existing functionality, perform a clean build and run the integrations tests:
 
 ```bash
-mvn clean install -Pintegration-tests
+mvn clean install -P integration-tests
 ```
 
 # Building API documentation with JavaDoc
