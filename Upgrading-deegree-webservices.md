@@ -39,3 +39,7 @@ _**NOTE:**_ Before upgrading to version 3.5 install the latest version of 3.4 (a
 
 * [Issue #1102](https://github.com/deegree/deegree3/issues/1102)/[PR #1442](https://github.com/deegree/deegree3/pull/1442): deegree no longer sends a version header by default in HTTP response.
 * [Issue #1494](https://github.com/deegree/deegree3/issues/1494)/[PR #1489](https://github.com/deegree/deegree3/pull/1498/): for protecting deegree's REST API against un-authorized access use the HTTP header or parameter instead of BASIC HTTP Authentication.
+
+## Changes in data and storage
+
+* ensure that the PostgreSQL database used for SQLFeatureStore with BLOB mode have the `SRID` set.
