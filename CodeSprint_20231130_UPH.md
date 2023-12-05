@@ -26,7 +26,8 @@ Main goal for this code sprint is to get the deegree release version 3.6 for Jav
 
 ## Meeting Minutes
 
-* TBD
+* [[tmc-meeting-minutes-20231130]]
+* [[tmc-meeting-minutes-20231201]]
 
 ## Outcome and report
 
