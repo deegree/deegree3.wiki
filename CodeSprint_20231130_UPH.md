@@ -31,7 +31,7 @@ Main goal for this code sprint is to get the deegree release version 3.6 for Jav
 
 ## Outcome and report
 
-* Bugfix versions (3.5.4 and 3.5.5)[https://github.com/deegree/deegree3/releases] created
-* resolved more than issues, see (task list)[https://github.com/orgs/deegree/projects/4/views/2] for more details
+* Bugfix versions [3.5.4 and 3.5.5](https://github.com/deegree/deegree3/releases) created
+* resolved more than issues, see [task list](https://github.com/orgs/deegree/projects/4/views/2) for more details
 * build infrastructure updated to latest versions of Nexus and Jenkins
 * preparation of next version 3.6 supporting Java 17 initialized and first APIs migrated from `javax.` to `jakarta.` namespace
