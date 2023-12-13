@@ -44,7 +44,7 @@ On the rare occasion the TMC decides on not merging a PR into the deegree code b
 
 Please keep in mind: No work will get lost. The code changes are still available and a closed pull request can be reopened.
 
-### Lifecycle of on Pull request
+### Lifecycle of a Pull request
 * [Open](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Aopen): Waiting for approval by the TMC
 * ["Stuck"](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Aopen+label%3Astuck+): TMC has asked for improvements but got no feedback from the developer.
 * ["Marked for Deletion"](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Aopen+label%3A%22marked+for+deletion%22): The PR was "Stuck" for approx. 12 months without any activity
