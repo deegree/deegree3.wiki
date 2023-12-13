@@ -81,6 +81,15 @@ In deegree 3, we're usually using slf4j as API and log4j as the underlying loggi
 
 A useful log4j2.properties file is located in `deegree-services/deegree-webservices/src/main/resources/log4j2.properties`. For more information about logging see also the [deegree webservices handbook, chapter "Logging"](https://download.deegree.org/documentation/current/html/#anchor-logging-configuration).
 
+Following good practices, we would like to encourage deegree developers to use parametrized logging whenever possible.
+```java
+LOG.debug("The new entry is {}. It replaces {}.", entry, oldEntry);
+```
+
+This speeds up logging when the requested level is turned off, for example. It also makes it easier to find messages in the source tree or to filter logging during runtime.
+
+For more details, see https://www.slf4j.org/faq.html#logging_performance
+
 ## XMLStreamWriter
 
 XMLStreamReader and XMLStreamWriter are used heavily in deegree 3 for processing streams of XML. Special care has to be taken in order to use XMLStreamWriter in a way that is compatible with different StaX implementations (e.g. bundled versions with JDK, Woodstox, StaX implementation on Oracle Weblogic). Problems occur when dealing with qualified element/attribute names and binding namespaces.
