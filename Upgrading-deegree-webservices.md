@@ -3,7 +3,7 @@
 ## Changes in prerequisites and runtime environment
 
 * Requires Java 17
-* Requires Java Servlet container 6.0 (e.g Apache Tomcat 10.1+)
+* Requires Java Servlet API 6.0 compliant container (e.g Apache Tomcat 10.1+)
 * Requires PostgreSQL 16.0+
 * Requires PostGIS 3.4+
 
