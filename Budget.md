@@ -1,6 +1,6 @@
 # OSGeo deegree sponsorship opportunities
 
-To support the OSGeo project deegree there are several ways to do so. Please read our detailed [guide how to sponsor the OSGeo foundation and the OSGeo deegree project](Sponsorship.md).
+To support the OSGeo project deegree there are several ways to do so. Please read our detailed [guide how to sponsor the OSGeo foundation and the OSGeo deegree project](Sponsorship).
 
 
 ## OSGeo budget requests
