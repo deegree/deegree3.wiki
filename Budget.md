@@ -1,7 +1,6 @@
-# OSGeo deegree sponsorship opportunities
+# Budget and sponsorship opportunities
 
-To support the OSGeo project deegree there are several ways to do so. Please read our detailed [guide how to sponsor the OSGeo foundation and the OSGeo deegree project](Sponsorship).
-
+To support the OSGeo project deegree there are several ways to do so. Please read our detailed [guide how to sponsor the OSGeo foundation and the OSGeo deegree project](Sponsorship).  The project will also announce specific activities throughout the year, where financial contributions are welcome.
 
 ## OSGeo budget requests
 
@@ -19,4 +18,3 @@ To support the OSGeo project deegree there are several ways to do so. Please rea
 - [Code Sprint 2022](CodeSprint_20220512_LinuxHotel) sponsored by OSGeo
 - [Code Sprint 2018](CodeSprint_20180319_OSGeo) at FOSS4G 2018
 - [Code Sprint 2014](CodeSprint_20140807_Berlin) sponsored by FOSSGIS
-
