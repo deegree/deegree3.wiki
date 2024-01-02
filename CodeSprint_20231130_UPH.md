@@ -35,4 +35,4 @@ Main goal for this code sprint is to get the deegree release version 3.6 for Jav
 * resolved more than 30 issues, see [task list](https://github.com/orgs/deegree/projects/4/views/2) for more details
 * build infrastructure updated to latest versions of Nexus and Jenkins
 * prepared deegree OGCAPI release version 1.3 
-* preparation of next version 3.6 supporting Java 17 initialized and first APIs migrated from `javax.` to `jakarta.` namespace
+* preparation of next release version 3.6 supporting Java 17 initialized and first APIs migrated from `javax.` to `jakarta.` namespace
