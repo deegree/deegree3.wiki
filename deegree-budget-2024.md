@@ -44,3 +44,8 @@ This is intended to cover:
 * Travel and accommodation budget for presenting deegree at conferences: 500 USD
 
 For more information about the OSGeo founding request see https://wiki.osgeo.org/wiki/OSGeo_Budget_2024.
+
+----
+Recognition and credits to Andreas Hocevar who prepared an excellent submission template for the [OSGeo OpenLayers project](https://github.com/openlayers/openlayers/wiki/OpenLayers-2024-Sponsorship-Opportunities).
+© 2024 Open Source Geospatial Foundation
+

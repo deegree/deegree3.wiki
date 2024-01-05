@@ -65,4 +65,6 @@ In case you want to financially contribute to deegree for specific [feature requ
 
 The sponsorhip money is not intended to be directed towards specific developments of features or bugs submitted by sponsors. The usual mechanism for these kinds of activities is to get in contact with a [OSGeo Service Provider](https://www.osgeo.org/service-providers/?p=deegree) or individual active committer. The sponsorship funds will be used for maintenance tasks, as determined by the Project and Technical Steering Committees. The existence of the maintenance funds will help to ensure that the project infrastructure is maintained and kept up-to-date as well that activities such as preparing and releasing deegree versions can be assigned and performed in a timly manner.
 
-© 2022 Open Source Geospatial Foundation
+----
+
+© 2024 Open Source Geospatial Foundation
