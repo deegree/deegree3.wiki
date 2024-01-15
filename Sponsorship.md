@@ -42,6 +42,14 @@ The OSGeo Treasurer will contact both you and the deegree PSC to acknowledge you
 1. Please have a logo ready for your organization if you wish to be recognized publicly
 2. As with any OSGeo activity your sponsorship (at your request) will be cross listed on the OSGeo [sponsorship page](http://osgeo.org/sponsors/).
 
+## Sponsor via FOSSGIS e.V.
+
+To make a financial contribution towards the deegree project via the FOSSGIS e.V. follow the [donation and sponsoring information provided by the FOSSGIS e.V.](https://www.fossgis.de/verein/spenden/).
+
+## What is Sponsorship for?
+
+The sponsorship funds will be used for maintenance tasks, as determined by the Project and Technical Steering Committees. The existence of the maintenance funds will help to ensure that the project infrastructure is maintained and kept up-to-date as well that activities such as preparing and releasing deegree versions can be assigned and performed in a timely manner.
+
 ## What is Sponsorship not for?
 
 The sponsorship money is not intended to be directed towards specific developments of features or bugs submitted by sponsors. The usual mechanism for these kinds of activities is to get in contact with a [OSGeo Service Provider](https://www.osgeo.org/service-providers/?p=deegree) or individual active committer. 
@@ -49,10 +57,6 @@ The sponsorship money is not intended to be directed towards specific developmen
 ### Financing and funding of software development
 
 In case you want to financially contribute to deegree for specific [feature requests](Feature-Request-writing-Guidelines) get in contact with one of the [OSGeo Service Providers](https://www.osgeo.org/service-providers/?p=deegree).
-
-## What is Sponsorship for?
-
-The sponsorship funds will be used for maintenance tasks, as determined by the Project and Technical Steering Committees. The existence of the maintenance funds will help to ensure that the project infrastructure is maintained and kept up-to-date as well that activities such as preparing and releasing deegree versions can be assigned and performed in a timely manner.
 
 ----
 
