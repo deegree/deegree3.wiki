@@ -14,6 +14,21 @@ Below you can find the life cycle for each version of deegree webservice, includ
 
 (*) 3 months after general availability of 3.5.0 release
 
+```mermaid
+timeline
+    deegree Releases
+    2018 : 3.3
+         : 3.4
+    2019 : 3.4
+    2020 : 3.4
+    2021 : 3.4
+    2022 : 3.4
+    2023 : 3.4
+         : 3.5
+    2024 : 3.5
+         : 3.6  
+```
+
 ## Support Matrix
 Versions of Java, Tomcat and Databases supported by which versions of deegree web services. In parentheses the end of life (EOL) date is given.
 
