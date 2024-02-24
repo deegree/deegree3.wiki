@@ -36,16 +36,16 @@ deegree committers present workshops and talks at relevant conferences, like FOS
 
 # OSGeo budget 2024
 
-For 2024, the deegree project requests a total budget of 2,000 USD from OSGeo.
+For 2024, the deegree project requests a total budget of **2,000 USD** from OSGeo.
 
 This is intended to cover:
 
-* Operational budget to assist community events like code sprints, user meetings, workshops: 1,500 USD
-* Travel and accommodation budget for presenting deegree at conferences: 500 USD
+* Operational budget to assist community events like code sprints, user meetings, workshops: **1,500 USD**
+* Travel and accommodation budget for presenting deegree at conferences: **500 USD**
 
 For more information about the OSGeo founding request see https://wiki.osgeo.org/wiki/OSGeo_Budget_2024.
 
 ----
-Recognition and credits to Andreas Hocevar who prepared an excellent submission template for the [OSGeo OpenLayers project](https://github.com/openlayers/openlayers/wiki/OpenLayers-2024-Sponsorship-Opportunities).
+Recognition and credits to Andreas Hocevar who prepared an excellent submission template for the [OSGeo OpenLayers project](https://github.com/openlayers/openlayers/wiki/OpenLayers-2024-Sponsorship-Opportunities). 
 © 2024 Open Source Geospatial Foundation
 
