@@ -11,5 +11,6 @@
 * [Jenkins CI](https://buildserver.deegree.org) 
 * [Project infrastructure](Infrastructure)
 * [End of Life and Support Matrix](End-of-Life-and-Support-Matrix)
+* [Upgrading deegree webservices](Upgrading-deegree-webservices)
 * [Sponsorship](Sponsorship)
 
