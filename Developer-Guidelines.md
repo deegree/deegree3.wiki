@@ -21,7 +21,7 @@ See it here:
 ```java
 /*----------------------------------------------------------------------------
  This file is part of deegree
- Copyright (C) 2001-2015 by:
+ Copyright (C) 2001-2024 by:
  - Department of Geography, University of Bonn -
  and
  - lat/lon GmbH -
