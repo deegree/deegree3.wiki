@@ -57,3 +57,5 @@ The following example shows the lifecycle. Let's assume that we have already rel
 | 3.5.0 | 4.0-pre1 | 3.4 line ends, 3.5 line is now stable, starting new unstable 4.0 line, which contains new features |
 | ... | ... | ... |
 | 4.0.0 | 4.1-pre1 | 3.5 line ends, 4.0 line is now stable, starting new unstable 4.1 line for bug fixes and enhancements |
+
+You can find the actual overview of supported versions in [support and EoL matrix](End-of-Life-and-Support-Matrix).
