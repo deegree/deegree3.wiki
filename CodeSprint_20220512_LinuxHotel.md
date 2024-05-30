@@ -1,4 +1,4 @@
-#  Code Sprint 12-14th May 2022 at LinuxHotel, Essen, Germany
+# Community Code Sprint 12th-14th May 2022 at LinuxHotel, Essen, Germany
 ## Mission
 **Get deegree 3.5 DONE!**
 
