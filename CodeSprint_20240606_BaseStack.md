@@ -1,4 +1,4 @@
-#  Community Code Sprint 5-7th June 2024 at BaseStack, Dortmund
+#  Community Code Sprint 5-7th June 2024 at BaseStack, Dortmund, Germany
 
 ## Mission
 
