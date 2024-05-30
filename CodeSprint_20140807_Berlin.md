@@ -1,4 +1,4 @@
-# Community Code Sprint 7-8 August 2014, delodi, Berlin
+# Community Code Sprint 7th-8th August 2014, delodi, Berlin
 ## Mission
 **Get deegree 3.4 DONE!**
 
