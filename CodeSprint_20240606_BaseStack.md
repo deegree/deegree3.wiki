@@ -24,7 +24,9 @@ Main goal for this code sprint is to finalize the deegree release version 3.6 fo
 - https://nuudel.digitalcourage.de/pCerKLM147Gijlhd
 
 ## Meeting Minutes
-- TBD
+* [[tmc-meeting-minutes-20240605]]
+* [[tmc-meeting-minutes-20240606]]
+* [[tmc-meeting-minutes-20240607]]
 
 ## Outcome and report
 - TBD
