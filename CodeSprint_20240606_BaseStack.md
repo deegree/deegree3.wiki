@@ -29,4 +29,4 @@ Main goal for this code sprint is to finalize the deegree release version 3.6 fo
 * [[tmc-meeting-minutes-20240607]]
 
 ## Outcome and report
-- TBD
+- [Sprint board](https://github.com/orgs/deegree/projects/6)
