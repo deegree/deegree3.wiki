@@ -1,5 +1,7 @@
 # From 3.5.x to 3.6.0 
 
+_**NOTE:**_ Before upgrading to version 3.6 install the latest version of 3.5 (at least 3.5.7)!
+
 ## Changes in prerequisites and runtime environment
 
 * Requires Java 17
@@ -9,7 +11,7 @@
 
 ## Changes in configuration files
 
-* TBD
+* [Issue #1616](https://github.com/deegree/deegree3/issues/1616)/[PR #1708](https://github.com/deegree/deegree3/pull/1708): Requires change of the password format stored in _console.pw_ file used by the deegree admin console.
 
 ## Changes in behavior
 
