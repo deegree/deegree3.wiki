@@ -7,7 +7,7 @@
   * Overview: https://www.ogc.org/resources/product-details/?pid=1736
   * Badge: https://portal.ogc.org/public_ogc/compliance/srv_ogc_compliance_badge2.php?id=42&pid=1736
 
-# Test results of current reference imlementation
+# Test results of reference imlementation
 
 ## deegree webservices v3.5.6
 
@@ -36,7 +36,3 @@
 | OGC specification      | Version of test suite | URL of tested instance                                               | Used parameters                                 | Results                                                          |
 |------------------------|-----------------------|----------------------------------------------------------------------|-------------------------------------------------|------------------------------------------------------------------|
 | OGC API - Features 1.0 | 1.6                   | https://cite.deegree.org/deegree-ogcapi-1.3/datasets/kitaeinrichtung | _**Number of tested collections**_: All collections | https://cite.ogc.org/teamengine/viewSessionLog.jsp?session=s0130 |
-
-# Test results of older reference implementations
-
-Please copy here content of _**Test results of current reference imlementation**_ when compliance renewal is executed.
