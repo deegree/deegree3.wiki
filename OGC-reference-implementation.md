@@ -11,10 +11,10 @@
 
 ## deegree webservices v3.5.6
 
-* TEAM Engine 5.6.1: ​https://cite.ogc.org/teamengine/
 * Date of test execution: 2024-03-22
-* Workspace: [​deegree-workspace-ogcri](https://github.com/deegree/deegree-workspaces/tree/main/deegree-workspace-ogcri)
 * deegree webservices webapp: [​deegree-webservices-3.5.6.war](https://repo.deegree.org/content/repositories/public/org/deegree/deegree-webservices/3.5.6/deegree-webservices-3.5.6.war)
+* deegree workspace: [​deegree-workspace-ogcri](https://github.com/deegree/deegree-workspaces/tree/main/deegree-workspace-ogcri)
+* TEAM Engine 5.6.1: ​https://cite.ogc.org/teamengine/
 
 | OGC specification | Version of test suite | URL of tested instance                                                                                                              | Used parameters                                                                                                    | Results                                                          |
 |-------------------|-----------------------|-------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------|
@@ -28,10 +28,10 @@
 
 ## deegree OGC API v1.3
 
-* TEAM Engine 5.6.1: ​https://cite.ogc.org/teamengine/
 * Date of test execution: 2024-04-25
-* Workspace: [​ogcapi-workspace](https://github.com/deegree/deegree-workspaces/tree/main/ogcapi-workspace)
 * deegree OGC API webapp: [​deegree-ogcapi-1.3-SNAPSHOT.war](https://repo.deegree.org/service/rest/v1/search/assets/download?repository=deegree-ogcapi-snapshots&maven.groupId=org.deegree&maven.artifactId=deegree-ogcapi-webapp-postgres&maven.extension=war&maven.baseVersion=1.3-SNAPSHOT&sort=version)
+* deegree workspace: [​ogcapi-workspace](https://github.com/deegree/deegree-workspaces/tree/main/ogcapi-workspace)
+* TEAM Engine 5.6.1: ​https://cite.ogc.org/teamengine/
 
 | OGC specification      | Version of test suite | URL of tested instance                                               | Used parameters                                 | Results                                                          |
 |------------------------|-----------------------|----------------------------------------------------------------------|-------------------------------------------------|------------------------------------------------------------------|
@@ -39,4 +39,4 @@
 
 # Test results of older reference implementations
 
-Copy here content of _**Test results of current reference imlementation**_ when compliance renewal is executed.
+Please copy here content of _**Test results of current reference imlementation**_ when compliance renewal is executed.
