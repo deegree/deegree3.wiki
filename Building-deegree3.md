@@ -2,7 +2,7 @@ This page describes how to build deegree3 from the command line.
 
 # System requirements
 
-* Compatible JDK 17 ([OpenJDK 17](https://adoptium.net/temurin/releases))
+* Compatible JDK 17 ([OpenJDK 17](https://adoptium.net/de/temurin/releases/?package=jdk&version=17))
 * [Apache Maven 3.9.7 or higher](http://maven.apache.org)
 * [Git 2.40.1 or higher](https://git-scm.com/)
 
