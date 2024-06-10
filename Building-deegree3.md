@@ -2,8 +2,8 @@ This page describes how to build deegree3 from the command line.
 
 # System requirements
 
-* Compatible JDK 11 ([OpenJDK 11](https://adoptium.net/temurin/releases))
-* [Apache Maven 3.9.4 or higher](http://maven.apache.org)
+* Compatible JDK 17 ([OpenJDK 17](https://adoptium.net/temurin/releases))
+* [Apache Maven 3.9.7 or higher](http://maven.apache.org)
 * [Git 2.19.6 or higher](https://git-scm.com/)
 
 # Cloning the deegree3 repository
@@ -24,7 +24,7 @@ Now, change to the ``deegree3`` directory and check out the version that you wan
 git checkout main
 ```
 
-**Hint:** Use ``git checkout 3.4-main`` to get the latest 3.4.x version using Java 8. Or use ``git tag`` to find out all tags (versions) that can be checked out. The following command shows the list of all tags:
+**Hint:**Use ``git checkout 3.5-main`` to get the latest 3.5.x version using **Java 11**. Use ``git checkout 3.4-main`` to get the latest 3.4.x version using **Java **8. Or use ``git tag`` to find out all tags (versions) that can be checked out. The following command shows the list of all tags:
 
 ```bash
 git tag | grep "^deegree-[0-9].*\|^[0-9]." | sort
