@@ -1,5 +1,11 @@
 # Meeting Minutes 2024-06-05 (Code Sprint BaseStack Dortmund - Day 3)
 
+(10:13) &lt;tfr42&gt; Hi and good morning. Welcome to the third and last day of the deegree community code sprint.  
+(10:14) &lt;tfr42&gt; Tweets sent  
+(10:14) &lt;tfr42&gt; https://x.com/deegree_org/status/1798302029875724678   
+(10:15) &lt;tfr42&gt; https://x.com/deegree_org/status/1798625462220173812  
+(10:15) &lt;tfr42&gt; https://x.com/deegree_org/status/1798990537003032952   
+(10:45) &lt;tfr42&gt; new milestone for deegree 3.7 created https://github.com/deegree/deegree3/milestones   
 (11:05) &lt;tfr42&gt;Please vote for the Spring upgrade as documented in https://github.com/deegree/deegree3/issues/1690  
 (11:05) &lt;log-bot_&gt;deegree3#1690 Migrate Spring, Spring Boot and Spring Batch [dependencies]  
 (11:05) &lt;log-bot_&gt;deegree3#1690  lgoltz opened this issue on 2024-06-05 09:19 * updated 2024-06-05 09:20 * 0 comments  
