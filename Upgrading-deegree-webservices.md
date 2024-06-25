@@ -1,6 +1,6 @@
 # From 3.5.x to 3.6.0 
 
-_**NOTE:**_ Before upgrading to version 3.6 install the latest version of 3.5 (at least 3.5.8)!
+_**NOTE:**_ Before upgrading to version 3.6 install the latest version of 3.5 (at least 3.5.8) and verify your active configuration!
 
 ## Changes in prerequisites and runtime environment
 
@@ -19,7 +19,7 @@ _**NOTE:**_ Before upgrading to version 3.6 install the latest version of 3.5 (a
 
 # From 3.4.x to 3.5.0
 
-_**NOTE:**_ Before upgrading to version 3.5 install the latest version of 3.4 (at least 3.4.31)!
+_**NOTE:**_ Before upgrading to version 3.5 install the latest version of 3.4 (at least 3.4.31) and verify your active configuration!
 
 ## Changes in prerequisites and runtime environment
 
