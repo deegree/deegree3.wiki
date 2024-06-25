@@ -1,6 +1,6 @@
 # From 3.5.x to 3.6.0 
 
-_**NOTE:**_ Before upgrading to version 3.6 install the latest version of 3.5 (at least 3.5.7)!
+_**NOTE:**_ Before upgrading to version 3.6 install the latest version of 3.5 (at least 3.5.8)!
 
 ## Changes in prerequisites and runtime environment
 
@@ -11,7 +11,7 @@ _**NOTE:**_ Before upgrading to version 3.6 install the latest version of 3.5 (a
 
 ## Changes in configuration files
 
-* [Issue #1616](https://github.com/deegree/deegree3/issues/1616)/[PR #1708](https://github.com/deegree/deegree3/pull/1708): Requires change of the password format stored in _console.pw_ file used by the deegree admin console.
+* [Issue #1616](https://github.com/deegree/deegree3/issues/1616)/[PR #1708](https://github.com/deegree/deegree3/pull/1708): The password format for the file _console.pw_ changed. Users need to re-create their password used by the deegree admin console when upgrading to deegree 3.6.
 
 ## Changes in behavior
 
