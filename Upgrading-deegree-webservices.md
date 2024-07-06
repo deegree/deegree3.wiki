@@ -23,7 +23,7 @@ _**NOTE:**_ Before upgrading to version 3.5 install the latest version of 3.4 (a
 
 ## Changes in prerequisites and runtime environment
 
-* Requires Java 11
+* Requires [Java 11](Java-SE-11-Support)
 
 ## Changes in configuration files
 
