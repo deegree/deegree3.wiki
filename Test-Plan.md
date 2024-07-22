@@ -1,4 +1,4 @@
-# Test Plan - deegree administration console 
+# Test Plan - deegree service console 
 
 ## **Main Item "general"**
 ### **Test Case-01: Import, start, delete, create and upload workspace**
