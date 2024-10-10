@@ -2,10 +2,10 @@
 
 To make best use of GitHub's [fork and pull development model](https://help.github.com/articles/using-pull-requests#fork--pull), we use the following procedure:
 
-* No major changes are pushed into the main repositories of the deegree group directly
-* Everybody is invited to fork the deegree repositories on GitHub
+* No major changes are pushed into the main repositories of the [deegree group](https://github.com/deegree/) directly
+* Everybody is invited to [fork the deegree repositories](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) on GitHub
 * If you want a code enhancement to be included, please [prepare a pull request](https://help.github.com/articles/using-pull-requests)
-* deegree's technical management committee (TMC) will review pending pull requests and merge the ones that are ready to go into the main repository. This is part of the biweekly [TMC meetings](TmcMeeting).
+* deegree's [technical management committee (TMC)](https://github.com/deegree/deegree3/blob/main/CONTRIBUTING.md#structures-and-procedures-of-the-deegree-project) will review pending pull requests and merge the ones that are ready to go into the main repository. This is part of the biweekly [TMC meetings](TmcMeeting).
 * Everybody is invited to join the TMC meetings to talk about the pull requests, especially the actual implementers!
 
 ## Creating your own pull request
@@ -14,14 +14,14 @@ In order to create a pull request for a new feature or a bugfix it is advisable 
 
 * Create your own fork on GitHub
 * Add the original deegree repository as remote to your local clone, eg. `git remote add deegree git://github.com/deegree/deegree3.git` for the deegree3 repository
-* create a feature branch based on the current deegree master:
-  * `git checkout deegree/master`
+* create a feature branch based on the current deegree `main` branch:
+  * `git checkout deegree/main`
   * `git checkout -b <my-new-branch-name>`
 
 * Implement what you want to implement within your new branch
-* Create a pull request from that branch to the deegree master
+* Create a pull request from that branch to the deegree `main` branch
 
-If the deegree master is changed during your implementation phase, it might be a good idea to merge these changes into your branch from time to time using `git merge deegree/master`. Make sure you've previously fetched the remote changes using `git fetch --all`.
+If the deegree `main` branch is changed during your implementation phase, it might be a good idea to merge these changes into your branch from time to time using `git merge deegree/main`. Make sure you've previously fetched the remote changes using `git fetch --all`.
 
 ## Checklist for pull requests
 
