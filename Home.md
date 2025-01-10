@@ -1,5 +1,5 @@
 # Welcome to the deegree developer wiki!
-* [deegree webservices README](../blob/master/README.md)
+* [deegree webservices README](../blob/main/README.md)
 * [Developer guidelines](wiki/Developer-guidelines)
 * [Developer documentation](wiki/Developer-documentation)
 * [Building deegree3](wiki/Building-deegree3)
