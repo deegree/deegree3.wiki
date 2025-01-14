@@ -9,7 +9,7 @@ _**NOTE:**_ Before upgrading to version 3.6 install the latest version of 3.5 (a
 * Requires PostgreSQL 16.0+
 * Requires PostGIS 3.4+
 
-## Changes in configuration files
+## Changes in configuration files :boom:
 
 * [Issue #1616](https://github.com/deegree/deegree3/issues/1616)/[PR #1708](https://github.com/deegree/deegree3/pull/1708): The password format for the file _console.pw_ changed. Users need to re-create their password used by the deegree admin console when upgrading to deegree 3.6.
 
@@ -25,7 +25,7 @@ _**NOTE:**_ Before upgrading to version 3.5 install the latest version of 3.4 (a
 
 * Requires [Java 11](Java-SE-11-Support)
 
-## Changes in configuration files
+## Changes in configuration files :boom:
 
 * [Issue #1495](https://github.com/deegree/deegree3/issues/1495)/[PR #1496](https://github.com/deegree/deegree3/pull/1496): The XML schema location has been changed. To enable code completion for the last available feature set within your IDE while editing the deegree configuration files you have to change the schema location to https://schemas.deegree.org/core/3.5/.
 * [Issue #1017](https://github.com/deegree/deegree3/issues/1017)/[PR #1337](https://github.com/deegree/deegree3/pull/1337): Requires changes to **all** JDBC database connection files using [Apache DBCP](https://commons.apache.org/proper/commons-dbcp/configuration.html):
