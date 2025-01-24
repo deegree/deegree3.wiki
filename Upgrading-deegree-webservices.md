@@ -1,8 +1,8 @@
 # From 3.5.x to 3.6.0 
 
-_**NOTE:**_ Before upgrading to version 3.6 install the latest version of 3.5 (at least 3.5.8) and verify your active configuration!
+_**NOTE:**_ Before upgrading to version 3.6 install the latest version of 3.5 (at least 3.5.8) and verify your active configurations!
 
-## Changes in prerequisites and runtime environment
+## Changes in prerequisites and runtime environment :computer:
 
 * Requires Java 17
 * Requires Java Servlet API 6.0 compliant container (e.g Apache Tomcat 10.1+)
@@ -13,15 +13,15 @@ _**NOTE:**_ Before upgrading to version 3.6 install the latest version of 3.5 (a
 
 * [Issue #1616](https://github.com/deegree/deegree3/issues/1616)/[PR #1708](https://github.com/deegree/deegree3/pull/1708): The password format for the file _console.pw_ changed. Users need to re-create their password used by the deegree admin console when upgrading to deegree 3.6.
 
-## Changes in behavior
+## Changes in behavior :heavy_exclamation_mark:
 
 * TBD
 
 # From 3.4.x to 3.5.0
 
-_**NOTE:**_ Before upgrading to version 3.5 install the latest version of 3.4 (at least 3.4.31) and verify your active configuration!
+_**NOTE:**_ Before upgrading to version 3.5 install the latest version of 3.4 (at least 3.4.31) and verify your active configurations!
 
-## Changes in prerequisites and runtime environment
+## Changes in prerequisites and runtime environment :computer:
 
 * Requires [Java 11](Java-SE-11-Support)
 
@@ -37,11 +37,11 @@ _**NOTE:**_ Before upgrading to version 3.5 install the latest version of 3.4 (a
     * [ehcache Migration Guide](https://www.ehcache.org/documentation/3.10/migration-guide.html) 
     * [XML configuration](https://www.ehcache.org/documentation/3.10/xml.html)
 
-## Changes in behavior
+## Changes in behavior :heavy_exclamation_mark:
 
 * [Issue #1102](https://github.com/deegree/deegree3/issues/1102)/[PR #1442](https://github.com/deegree/deegree3/pull/1442): deegree no longer sends a version header by default in HTTP response.
 * [Issue #1494](https://github.com/deegree/deegree3/issues/1494)/[PR #1489](https://github.com/deegree/deegree3/pull/1498/): for protecting deegree's REST API against un-authorized access use the HTTP header or parameter instead of BASIC HTTP Authentication.
 
-## Changes in data and storage
+## Changes in data and storage ⚠️ 
 
 * ensure that the PostgreSQL database used for SQLFeatureStore with BLOB mode have the `SRID` set.
