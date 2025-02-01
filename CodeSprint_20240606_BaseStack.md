@@ -33,3 +33,7 @@ Main goal for this code sprint is to finalize the deegree release version 3.6 fo
 * pre-release [3.6.0-pre2](https://github.com/deegree/deegree3/releases/tag/deegree-3.6.0-pre2) with full support for Java 17 and Servlet 6.0 (Tomcat 10.x) created
 * resolved 28 issues, see [task list](https://github.com/orgs/deegree/projects/6) for more details
 * build infrastructure updated to latest versions of Nexus and Jenkins to support Java 17
+
+## Acknowledgement
+
+We want to thank the sponsors of this year’s Community Code Sprint: The [FOSSGIS e.V.](https://www.fossgis.de). And additional thanks to all companies that supported this event by allowing their employees to participate!
