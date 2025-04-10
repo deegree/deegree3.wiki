@@ -12,6 +12,7 @@ _**NOTE:**_ Before upgrading to version 3.6 install the latest version of 3.5 (a
 ## Changes in configuration files :boom:
 
 * [Issue #1616](https://github.com/deegree/deegree3/issues/1616)/[PR #1708](https://github.com/deegree/deegree3/pull/1708): The password format for the file _console.pw_ changed. Users need to re-create their password used by the deegree admin console when upgrading to deegree 3.6.
+* [Issue #1248](https://github.com/deegree/deegree3/issues/1248)/[PR #1783](https://github.com/deegree/deegree3/pull/1783): The default logging provider changed from Apache Log4j2 to Logback. This requires adopting the logging configuration or to re-enable Apache Log4j2 by adding libraries and configuration files.
 
 ## Changes in behavior :heavy_exclamation_mark:
 
