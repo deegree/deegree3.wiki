@@ -1,4 +1,4 @@
-# Meeting Minutes 2025-04-15
+# Meeting Minutes 2025-03-29
 
 (10:51) &lt;StephanR&gt;Welcome to the Code Sprint at the FossGIS 2025 in Münster  
 (10:53) &lt;tfr42&gt;Hi and welcome  
