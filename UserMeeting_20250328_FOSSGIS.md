@@ -1,5 +1,5 @@
 # Venue
-* Universität Münster, Münster, Room: BoF (H.08) at FOSSGIS conference 2025
+* Universität Münster, Münster, Room: BoF1 (S8) at FOSSGIS conference 2025
 
 # Date
 * Friday, 2025-03-28, 09:00-10:10 CET
