@@ -2,8 +2,7 @@
 * Universität Münster, Münster, Room: BoF1 (S8) at FOSSGIS conference 2025
 
 # Date
-* Friday, 2025-03-28, 09:00-10:10 CET
-
+* Friday, 2025-03-28, 09:00-10:00 CET
 
 # Agenda
 * [Announcement (German)](https://pretalx.com/fossgis2025/talk/JFECYY/)
