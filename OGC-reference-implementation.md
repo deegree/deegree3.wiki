@@ -1,8 +1,8 @@
 # OGC reference implementation badges
 
 * deegree-webservices 3.6.0-pre4
-  * Overview: 
-  * Badge: 
+  * Overview: https://portal.ogc.org/public_ogc/compliance/product.php?pid=1849
+  * Badge: https://portal.ogc.org/public_ogc/compliance/srv_ogc_compliance_badge2.php?id=42&pid=1849
 * deegree-ogcapi 1.3.4
   * Overview: https://www.ogc.org/resources/product-details/?pid=1736
   * Badge: https://portal.ogc.org/public_ogc/compliance/srv_ogc_compliance_badge2.php?id=42&pid=1736
