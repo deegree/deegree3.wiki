@@ -32,7 +32,7 @@ Versions of Java, Tomcat and Databases supported by which versions of deegree we
 | deegree | Java SE |  Jakarta EE  | Tomcat | PostgreSQL/PostGIS | Oracle (Spatial) | MS SQL Server |
 |---------|:-------:|:------------:|:------:|:------------------:|:----------------:|:-------------:|
 | 3.7     |   21+   | Servlet 6.1+ | 11.0+  |        TBD         |       TBD        |      TBD      |
-| 3.6     |   17+   | Servlet 6.0+ | 10.1+  |     16.0+/3.4+     |       TBD        |   2016-2022   |
+| 3.6     |   17+   | Servlet 6.0+ | 10.1+  |     16.0+/3.4+     |   19c,21c,23ai   |   2016-2022   |
 | 3.5     | 11+ (*) | Servlet 3.1+ |  9.0+  |     12.0+/3.0+     |   18c,19c,21c    |   2012-2019   |
 | 3.4     |   1.8   | Servlet 3.1+ |  8.5+  |   9.5-11/2.4-2.5   |    11.2,12.2     |  2008,2008R2  |
 | 3.3     |  1.6+   | Servlet 2.5+ |  7.0+  |  8.3-9.3/1.5-2.3   |    10.2,11.2     |  2008,2008R2  |
