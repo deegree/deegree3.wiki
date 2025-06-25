@@ -4,10 +4,11 @@ _**NOTE:**_ Before upgrading to version 3.6 install the latest version of 3.5 (a
 
 ## Changes in prerequisites and runtime environment :computer:
 
-* Requires Java 17
-* Requires Java Servlet API 6.0 compliant container (e.g Apache Tomcat 10.1+)
-* Requires PostgreSQL 16.0+
-* Requires PostGIS 3.4+
+* Supports Java 17
+* Supports Java Servlet API 6.0 compliant container (e.g Apache Tomcat 10.1+)
+* Supports PostgreSQL 16.0+ with PostGIS 3.4+
+* Supports Oracle 19c,21c,23ai
+* Supports MS SQL Server 2016, 2017, 2019, 2022
 
 ## Changes in configuration files :boom:
 
