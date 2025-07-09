@@ -17,7 +17,7 @@ _**NOTE:**_ Before upgrading to version 3.6 install the latest version of 3.5 (a
 
 ## Changes in behavior :heavy_exclamation_mark:
 
-* [Issue #1822](https://github.com/deegree/deegree3/issues/1822)/[PR #1833](https://github.com/deegree/deegree3/pull/1822): When requesting a WMS GFI request on a group layer with this change now all queryable sub-layer are issued.
+* [Issue #1822](https://github.com/deegree/deegree3/issues/1822)/[PR #1833](https://github.com/deegree/deegree3/pull/1822): When processing a WMS GFI request on a group layer all queryable sub-layer are issued now.
 
 # From 3.4.x to 3.5.0
 
