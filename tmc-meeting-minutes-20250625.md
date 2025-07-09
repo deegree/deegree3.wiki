@@ -1,4 +1,4 @@
-# Meeting Minutes 2025-06-26
+# Meeting Minutes 2025-06-25
 
 (17:00) &lt;StephanR&gt;Hi  
 (17:01) &lt;dstenger&gt;Hi  
