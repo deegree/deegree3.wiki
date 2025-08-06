@@ -17,11 +17,10 @@ Below you can find the life cycle for each version of deegree webservice, includ
 
 ```mermaid
 timeline
-    deegree Releases
-        2018 : 3.3 EOL : 3.4 GA
-        2023 : 3.4 EOL : 3.5 GA
-        2025 : 3.5 EOL : 3.6 GA
-        2026 : 3.6 EOL : 3.7 GA
+    2018 : 3.3 EOL : 3.4 GA
+    2023 : 3.4 EOL : 3.5 GA
+    2025 : 3.5 EOL : 3.6 GA
+    2026 : 3.6 EOL : 3.7 GA
 ```
 
 ## Support Matrix
