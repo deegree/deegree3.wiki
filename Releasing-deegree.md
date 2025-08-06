@@ -17,6 +17,7 @@ Tasks do be done when publishing a release version of deegree:
 - [ ] publish tag and use "auto-generate release notes" 
 - [ ] close milestone and add link to release tag
 - [ ] update and publish website as described [here](#update-homepage)
+- [ ] For major and minor versions: check if schema files are published under [schemas.deegree.org](https://schemas.deegree.org/)
 - [ ] update end-of-life matrix: https://github.com/deegree/deegree3/wiki/End-of-Life-and-Support-Matrix
 - [ ] send email out to mailing lists as described [here](#send-release-announcement)
 - [ ] Send a tweet for #deegree_org at twitter: https://twitter.com/deegree_org
