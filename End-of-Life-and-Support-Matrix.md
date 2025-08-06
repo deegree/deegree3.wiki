@@ -24,6 +24,8 @@ timeline
          : 3.4 EOL
     2025 : 3.6 GA
          : 3.5 EOL
+    2026 : 3.7 GA
+         : 3.6 EOL
 ```
 
 ## Support Matrix
