@@ -1,4 +1,4 @@
-# Budget and sponsoring opportunities 2024
+# Budget and sponsoring opportunities
 
 OSGeo deegree is a full featured implementation of OGC and ISO standards with an emphasis on stability and interoperability, licensed under the permissive LGPL v2.1 license. deegree is a recognized [OSGeo project](https://www.osgeo.org/projects/deegree/), managed by [a steering committee](https://github.com/deegree/deegree3/blob/main/CONTRIBUTING.md#structures-and-procedures-of-the-deegree-project) with contributors worldwide, and a strong user community in Europe.
 
