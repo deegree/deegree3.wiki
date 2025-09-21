@@ -3,7 +3,7 @@
 Tasks do be done when publishing a release version of deegree: 
 
 - [ ] create new milestone on github https://github.com/deegree/deegree3/milestones/ 
-- [ ] tag and label all merged PR for this milestone, use a query like [is:pr is:merged merged:>=2022-03-02](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E%3D2022-03-02+). Follow also [Update GitHub pull requests](#update-github-pull-requests)
+- [ ] tag and label all merged PR for this milestone, use a query like [is:pr is:merged merged:>=2025-08-20](https://github.com/deegree/deegree3/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E%3D2025-08-20+). Follow also [Update GitHub pull requests](#update-github-pull-requests)
 - [ ] [run build job](#run-jenkins-jobs) **without perform release enabled** 
 - [ ] _**Continue when no error occurred!**_
 - [ ] [run build job](#run-jenkins-jobs) **with maven release perform enabled**
