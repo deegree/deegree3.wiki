@@ -5,7 +5,7 @@
 **Prepare deegree 3.7 for Java 21**
 
 ## What is planned?
-Main goal for this code sprint is to start with deegree version 3.7 with support for Java 21 and Tomcat 11 (see [Issue #1464](https://github.com/deegree/deegree3/issues/1464)). This includes the preparation of the build environment and all steps need to build the deegree project with Java 21 or 25.
+Main goal for this code sprint is to start with deegree version 3.7 with support for Java 21 and Tomcat 11 (see [Issue #1706](https://github.com/deegree/deegree3/issues/1706)). This includes the preparation of the build environment and all steps need to build the deegree project with Java 21 or 25.
 
 ## Location
 * [Unperfekthaus](https://www.uph.de/), Friedrich-Ebert-Str. 18-26, 45127 Essen, Germany. [OSM](https://www.openstreetmap.org/search?query=unperfekthaus#map=19/51.45885/7.00688)
