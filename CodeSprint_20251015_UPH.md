@@ -24,7 +24,9 @@ Main goal for this code sprint is to start with deegree version 3.7 with support
 * TBD
 
 ## Meeting Minutes
-* TBD
+* [[Day 1|tmc-meeting-minutes-20251015]]
+* [[Day 2|tmc-meeting-minutes-20251016]]
+* [[Day 3|tmc-meeting-minutes-20251017]]
 
 ## Outcome and report
 
