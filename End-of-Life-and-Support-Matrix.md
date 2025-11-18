@@ -4,7 +4,7 @@ Below you can find the life cycle for each version of deegree webservice, includ
 | Release Version | Latest Bugfix | Date of Release | End of regular Releases | End of Life (EoL) |
 |-----------------|---------------|-----------------|-------------------------|-------------------|
 | _3.7_           | --            | __TBA__         | __TBA__                 | __TBA__           |
-| 3.6 (GA)        | _3.6.2_       | 2025-08-20      | __TBA__                 | __TBA__           |
+| 3.6 (GA)        | _3.6.3_       | 2025-08-20      | __TBA__                 | __TBA__           |
 | 3.5 (stable)    | 3.5.17        | 2023-07-12      | 2025-08-20              | 2025-11-20 (*)    |
 | 3.4             | 3.4.35        | 2018-04-20      | 2023-07-28              | 2023-10-26        |
 | 3.3             | 3.3.21        | 2013-05-17      | 2018-02-16              | 2018-04-30        |
