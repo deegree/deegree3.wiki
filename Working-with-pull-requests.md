@@ -4,13 +4,13 @@ To make best use of GitHub's [fork and pull development model](https://help.gith
 
 * No major changes are pushed into the main repositories of the [deegree group](https://github.com/deegree/) directly
 * Everybody is invited to [fork the deegree repositories](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) on GitHub
-* If you want a code enhancement to be included, please [prepare a pull request](https://help.github.com/articles/using-pull-requests)
+* If you want a code enhancement ([bug or feature](Bug-or-Feature)) to be included, please [prepare a pull request](https://help.github.com/articles/using-pull-requests)
 * deegree's [technical management committee (TMC)](https://github.com/deegree/deegree3/blob/main/CONTRIBUTING.md#structures-and-procedures-of-the-deegree-project) will review pending pull requests and merge the ones that are ready to go into the main repository. This is part of the biweekly [TMC meetings](TmcMeeting).
 * Everybody is invited to join the TMC meetings to talk about the pull requests, especially the actual implementers!
 
 ## Creating your own pull request
 
-In order to create a pull request for a new feature or a bugfix it is advisable to follow these steps:
+In order to create a pull request for a new [feature or a bugfix](Bug-or-Feature) it is advisable to follow these steps:
 
 * Create your own fork on GitHub
 * Add the original deegree repository as remote to your local clone, eg. `git remote add deegree git://github.com/deegree/deegree3.git` for the deegree3 repository
@@ -21,7 +21,7 @@ In order to create a pull request for a new feature or a bugfix it is advisable 
 * Implement what you want to implement within your new branch
 * Create a pull request from that branch to the deegree `main` branch
 
-If the deegree `main` branch is changed during your implementation phase, it might be a good idea to merge these changes into your branch from time to time using `git merge deegree/main`. Make sure you've previously fetched the remote changes using `git fetch --all`.
+If the deegree `main` branch is changed during your implementation phase, it might be a good idea to merge these changes into your branch from time to time using `git merge deegree/main` or even better to rebase your working branch with `git rebase main`. Make sure you've previously fetched the remote changes using `git fetch --all`.
 
 ## Checklist for pull requests
 
@@ -35,6 +35,7 @@ Any pull request must meet the following base requirements, before it is conside
 - [ ] New features that add configuration files or options need to include corresponding documentation updates for the handbook.
 - [ ] A pull request for the current version branch (current stable version) must come with a corresponding pull for `main` branch (current unstable version), or otherwise guarantee that the bugfix/improvement is not lost in the next version.
 - [ ] The pull request contains changes related to a single objective. If multiple concerns cannot be avoided, each one is in its own commit and has a separate issue describing it.
+- [ ] Pull requests which actually change the build (changes to Maven `pom.xml` or Jenkins CI pipeline files `Jenkinsfile`) must not contain any other change. Especially changes of any dependencies (libraries) shall have it's own separate PR.
 - [ ] New unit tests have been added covering the changes you made.
 
 ## Pull requests stuck workflow
