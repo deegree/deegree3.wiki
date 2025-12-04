@@ -4,7 +4,7 @@ To make best use of GitHub's [fork and pull development model](https://help.gith
 
 * No major changes are pushed into the main repositories of the [deegree group](https://github.com/deegree/) directly
 * Everybody is invited to [fork the deegree repositories](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) on GitHub
-* If you want a code enhancement ([bug or feature](Bug-or-Feature)) to be included, please [prepare a pull request](https://help.github.com/articles/using-pull-requests)
+* If you want a code enhancement ([a bug fix or a new feature](Bug-or-Feature)) to be included, please [prepare a pull request](https://help.github.com/articles/using-pull-requests)
 * deegree's [technical management committee (TMC)](https://github.com/deegree/deegree3/blob/main/CONTRIBUTING.md#structures-and-procedures-of-the-deegree-project) will review pending pull requests and merge the ones that are ready to go into the main repository. This is part of the biweekly [TMC meetings](TmcMeeting).
 * Everybody is invited to join the TMC meetings to talk about the pull requests, especially the actual implementers!
 
