@@ -3,9 +3,9 @@ Below you can find the life cycle for each version of deegree webservice, includ
 
 | Release Version | Latest Bugfix | Date of Release | End of regular Releases | End of Life (EoL) |
 |-----------------|---------------|-----------------|-------------------------|-------------------|
-| _3.7_           | --            | __TBA__         | __TBA__                 | __TBA__           |
-| 3.6 (GA)        | **3.6.5**     | 2025-08-20      | __TBA__                 | __TBA__           |
-| 3.5 (stable)    | **3.5.17**    | 2023-07-12      | 2025-08-20              | 2025-11-20 (*)    |
+| _3.7_           | --            | _TBA_           | _TBA_                   | _TBA_             |
+| 3.6 (GA)        | **3.6.5**     | 2025-08-20      | _TBA_                   | _TBA_             |
+| 3.5 (stable)    | **3.5.17**    | 2023-07-12      | 2025-08-20              | **2025-11-20** (*)|
 | 3.4             | 3.4.35        | 2018-04-20      | 2023-07-28              | 2023-10-26        |
 | 3.3             | 3.3.21        | 2013-05-17      | 2018-02-16              | 2018-04-30        |
 | 3.2             | 3.2.5         | 2013-03-21      | 2013-10-22              | 2013-12-31        |
@@ -28,7 +28,7 @@ Versions of Java, Tomcat and Databases supported by which versions of deegree we
 
 | deegree | Java SE |  Jakarta EE  | Tomcat | PostgreSQL/PostGIS | Oracle (Spatial) | MS SQL Server |
 |---------|:-------:|:------------:|:------:|:------------------:|:----------------:|:-------------:|
-| 3.7     |   21+   | Servlet 6.1+ | 11.0+  |        TBD         |       TBD        |      TBD      |
+| 3.7     |   21+   | Servlet 6.1+ | 11.0+  |        _TBD_       |       _TBD_      |      _TBD_    |
 | 3.6     |   17+   | Servlet 6.0+ | 10.1+  |     16.0+/3.4+     |   19c,21c,23ai   |   2016-2022   |
 | 3.5     |  11(*)  | Servlet 3.1+ |  9.0+  |     12.0+/3.0+     |   18c,19c,21c    |   2012-2019   |
 | 3.4     |   1.8   | Servlet 3.1+ |  8.5+  |   9.5-11/2.4-2.5   |    11.2,12.2     |  2008,2008R2  |
