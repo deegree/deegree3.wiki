@@ -2,6 +2,7 @@
 * [Contributor guidelines](https://github.com/deegree/deegree3/blob/master/CONTRIBUTING.md)
 * [Test Practices](Test-Practices)
 * [What to do when fixing a bug or implementing a feature?](Bug-or-Feature)
+* [Build deegree from scratch](Building-deegree3)
 
 ## Source code formatting
 
