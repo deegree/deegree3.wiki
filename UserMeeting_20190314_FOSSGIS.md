@@ -1,5 +1,5 @@
 # Venue
-* University of Dresden, Room: Z208, see detailed information at (https://www.fossgis-konferenz.de/2019/anreise/)
+* University of Dresden, Room: Z208, see detailed information at [FOSSGIS conference 2019](https://www.fossgis-konferenz.de/2019/anreise/)
 
 # Date
 * Thursday, 2019-03-14, 17:30-19:30 CET
