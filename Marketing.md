@@ -7,6 +7,6 @@ The following resources with marketing material for OSGeo deegree exists:
 # Presentations
 
 - [FOSS4G Europe 2026, Timisoara, Romania](https://2026.europe.foss4g.org/)
-- [FOSS4 2025, Belém, Brasil](https://2024.foss4g.org/en/), [slides](https://talks.osgeo.org/foss4g-2024/talk/UYAG8X/)
 - [FOSS4G Europe 2025, Mostar, Bosnia-Herzegovina](https://2025.europe.foss4g.org/)
+- [FOSS4 2024, Belém, Brasil](https://2024.foss4g.org/en/), [slides](https://talks.osgeo.org/foss4g-2024/talk/UYAG8X/)
 - [FOSS4G Europe 2024, Tartu, Estonia](https://2024.europe.foss4g.org/), [video recording](https://www.youtube.com/watch?v=Mdgr2LgvlDQ&list=PLqa06jy1NEM0QkCSb94zkEFvzRAMgaFY5&index=131)
