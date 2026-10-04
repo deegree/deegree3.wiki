@@ -1,8 +1,7 @@
 # deegree community user meetings
 ## Planned User Meetings
 
-- [User Meeting 2027](UserMeeting_2027MMDD_FOSSGIS) at FOSSGIS 2027 conference, Germany
-- FOSS4G Europe 2026, Timisoara Romania
+- [User Meeting 2027](UserMeeting_2027MMDD_FOSSGIS) at [FOSSGIS 2027 conference, Heidelberg, Germany](https://www.fossgis-konferenz.de/2027/)
 
 ## Past User Meetings
 - [User Meeting 2026](UserMeeting_20260326_FOSSGIS) at FOSSGIS 2026 conference, Germany
