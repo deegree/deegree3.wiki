@@ -1,6 +1,6 @@
 The deegree community comes together in person at code sprints to collaborate on major changes and further develop the project.
 
-Find out how you can support the deegree community on our [Sponsoring](Sponsoring) page.
+Find out how you can support the deegree community on our [Sponsoring](Sponsorship) page.
 
 List of community events of the last years:
 
