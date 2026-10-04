@@ -12,6 +12,7 @@ The following resources with marketing material for OSGeo deegree exists:
 - [FOSS4G Europe 2024, Tartu, Estonia](https://2024.europe.foss4g.org/), [video recording](https://www.youtube.com/watch?v=Mdgr2LgvlDQ&list=PLqa06jy1NEM0QkCSb94zkEFvzRAMgaFY5&index=131)
 - [FOSS4G 2023, Prizren, Kosovo](https://2023.foss4g.org/)
 - [FOSS4G 2022, Firenze, Italy](https://2022.foss4g.org/)
-- [FOSS4G 2019, Bucharest, Romania](https://2019.foss4g.org),[video recording](https://media.ccc.de/v/bucharest-128-state-of-deegree-2019)
+- [FOSS4G 2019, Bucharest, Romania](https://2019.foss4g.org), [video recording](https://media.ccc.de/v/bucharest-128-state-of-deegree-2019)
 - [FOSS4G 2016, Bonn, Germany](https://foss4g2016.org/)
 - [FOSS4G 2013, Nottingham, UK](https://2013.foss4g.org/)
+- [FOSS4G 2010, Barcelona, Spain](https://2010.foss4g.org/), [slides](https://2010.foss4g.org/presentations_show.php%3Fid=3685.html)
