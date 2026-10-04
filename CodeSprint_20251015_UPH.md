@@ -29,7 +29,7 @@ Main goal for this code sprint is to start with deegree version 3.7 with support
 * [[Day 3|tmc-meeting-minutes-20251017]]
 
 ## Outcome and report
-- released [deegree 3.6.2](https://github.com/deegree/deegree3/releases/tag/deegree-3.6.2) full of nice enhancements and deadly needed bug fixed
+- released [deegree 3.6.2](https://github.com/deegree/deegree3/releases/tag/deegree-3.6.2) full of nice enhancements and deadly needed bug fixes
 
 ## Acknowledgements
 
