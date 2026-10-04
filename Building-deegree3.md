@@ -74,6 +74,8 @@ In order to check if your code changes compile correctly and do not break any ex
 mvn clean install -P integration-tests
 ```
 
+Read more about integration test in our [test practices](Test-Practices) wiki page.
+
 # Building API documentation with JavaDoc
 
 To build the API documentation run:
