@@ -1,5 +1,5 @@
 # Venue
-* University of Göttingen, Göttingen, Germany, Room: BoF1 (ZHG_001) at FOSSGIS conference 2026
+* Georg-August-Universität Göttingen, Göttingen, Germany, Room: BoF1 (ZHG_001) at FOSSGIS conference 2026
 
 # Date
 * Thursday, 2026-03-26, 11:10-12:10 CET
