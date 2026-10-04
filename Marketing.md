@@ -14,4 +14,4 @@ The following resources with marketing material for OSGeo deegree exists:
 - [FOSS4G 2022, Firenze, Italy](https://2022.foss4g.org/)
 - [FOSS4G 2019, Bucharest, Romania](https://2019.foss4g.org),[video recording](https://media.ccc.de/v/bucharest-128-state-of-deegree-2019)
 - [FOSS4G 2016, Bonn, Germany](https://foss4g2016.org/)
-- [FOSS4G 2013, Nottingham, UK](https://foss4g2013.org/)
+- [FOSS4G 2013, Nottingham, UK](https://2013.foss4g.org/)
