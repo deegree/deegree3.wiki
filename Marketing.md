@@ -16,4 +16,4 @@ The following resources with marketing material for OSGeo deegree exists:
 - [FOSS4G 2016, Bonn, Germany](https://foss4g2016.org/)
 - [FOSS4G 2013, Nottingham, UK](https://2013.foss4g.org/)
 - [FOSS4G 2010, Barcelona, Spain](https://2010.foss4g.org/), [slides](https://2010.foss4g.org/presentations_show.php%3Fid=3685.html)
-- [FOSS4G 2006, Lausanne, Switzerland](https://2010.foss4g.org/)
+- [FOSS4G 2006, Lausanne, Switzerland](https://2006.foss4g.org/)
