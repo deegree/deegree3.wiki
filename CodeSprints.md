@@ -1,3 +1,9 @@
+The deegree community comes together in person at code sprints to collaborate on major changes and further develop the project.
+
+Find out how you can support the deegree community on our [Sponsoring](Sponsoring) page.
+
+List of community events of the last years:
+
 * 2025 Essen - https://github.com/deegree/deegree3/wiki/CodeSprint_20251015_UPH
 * 2024 Dortmund - https://github.com/deegree/deegree3/wiki/CodeSprint_20240606_BaseStack
 * 2023 Essen - https://github.com/deegree/deegree3/wiki/CodeSprint_20231130_UPH
