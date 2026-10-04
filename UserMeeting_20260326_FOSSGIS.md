@@ -2,7 +2,7 @@
 * University of Göttingen, Göttingen, Room: BoF1 (ZHG_001) at FOSSGIS conference 2026
 
 # Date
-* Friday, 2026-03-26, 11:10-12:10 CET
+* Thursday, 2026-03-26, 11:10-12:10 CET
 
 # Agenda
 * [Announcement (German)](https://pretalx.com/fossgis2026/talk/T87QKS/) with link to slides (English)
