@@ -33,10 +33,10 @@ Any pull request must meet the following base requirements, before it is conside
 - [ ] It must be possible to merge the pull request automatically. You can check this yourself by opening the PR in GitHub.
 - [ ] It must compile without errors and must not break any existing unit or integration tests. [Here's a description](Building-deegree3) for checking this yourself. Check the [CI Jobs](https://buildserver.deegree.org/view/All/job/pull-request/view/change-requests/) running on our Jenkins CI for errors. 
 - [ ] New features that add configuration files or options need to include corresponding documentation updates for the handbook.
+- [ ] New unit tests have been added covering the changes you made.
 - [ ] A pull request for the current version branch (current stable version) must come with a corresponding pull for `main` branch (current unstable version), or otherwise guarantee that the bugfix/improvement is not lost in the next version.
 - [ ] The pull request contains changes related to a single objective. If multiple concerns cannot be avoided, each one is in its own commit and has a separate issue describing it.
 - [ ] Pull requests which actually change the build (changes to Maven `pom.xml` or Jenkins CI pipeline files `Jenkinsfile`) must not contain any other change. Especially changes of any dependencies (libraries) shall have it's own separate PR.
-- [ ] New unit tests have been added covering the changes you made.
 
 ## Pull requests stuck workflow
 
