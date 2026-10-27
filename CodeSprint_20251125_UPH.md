@@ -1,0 +1,32 @@
+#  Community Code Sprint 25-27th November 2026 at Unperfekthaus, Essen, Germany
+
+## Mission
+
+**Prepare next deegree webservices major version**
+
+## What is planned?
+Main goal for this code sprint is to start with deegree version 3.7 with support for Java 21 and Tomcat 11 (see [Issue #1706](https://github.com/deegree/deegree3/issues/1706)). This includes the preparation of the build environment and all steps need to build the deegree project with Java 21 or 25.
+
+## Location
+- [Unperfekthaus](https://www.uph.de/), Friedrich-Ebert-Str. 18-26, 45127 Essen, Germany. [OSM](https://www.openstreetmap.org/search?query=unperfekthaus#map=19/51.45885/7.00688)
+
+## Accommodation
+- Please organize the accommodation yourself.
+
+## Public Transport
+- Train station nearby: [Essen Hbf](https://www.bahn.de/),
+- Bus and tram stop: [Berliner Platz (bus 105, U11, U17, U18)](http://efa.vrr.de/).
+
+## Sponsors
+- FOSSGIS e.V., [Request for funding](https://www.fossgis.de/wiki/F%C3%B6rderantr%C3%A4ge/deegree_Code_Sprint_2026)
+
+## Poll for participants
+- TBD
+
+## Meeting Minutes
+- TBD
+
+## Outcome and report
+- TBD
+
+## Acknowledgements
