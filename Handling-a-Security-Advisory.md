@@ -1,6 +1,6 @@
 # Handling a security advisory for deegree3
 1. **Review the advisory**: Check the report on the repository’s [Security Advisories](https://github.com/deegree/deegree3/security/advisories) page (triage). Confirm it is complete and plausible, that it affects a supported version [per the policy](https://github.com/deegree/deegree3/security/policy), and rate its severity. Keep all details private and work only inside the advisory. 
-1. **Test the vulnerability**: Reproduce the issue with the reporter’s steps on an affected version. Record the affected versions and the exact conditions. If you cannot reproduce it, ask the reporter for more information in the advisory.
+1. **Test the vulnerability**: Reproduce the issue with the reporter’s steps on an affected version. Record the affected versions in the advisory page and the exact conditions in the description. If you cannot reproduce it, ask the reporter for more information in the advisory.
 1. **Move it to draft**: Now move the advisory from triage to draft!
 1. **Create a private fork and branch**: Use “Create a temporary private fork” from the advisory and add a branch for the fix there (for example `fix/GHSA-xxxx`) as it is described on the page. This keeps the fix hidden until it is released!
 1. **Prepare the fix**: Implement the fix and commit it to that branch as it is described. Add a regression test that fails without the fix and passes with it.
