@@ -8,5 +8,6 @@
 1. **Document the outcome in the advisory**: Add comments with the reproduction result, the fix description, the build and test results, and the verification result to the advisory.
 1. **Pair review and TMC confirmation**: A second person reviews the fix and the tests. At least one TMC member then confirms in the advisory that the fix and the tests are complete. Document this in the advisory additional to the regular TMC chat log protocol!
 1. **Merge the fix**: Merge the fix into the main branch (and into the supported maintenance branch, if needed) via the advisory’s private fork, then publish the advisory once the release is available.
+1. **Build a release version**: Follow [the steps to build a release](Releasing-deegree) and create the release notes.
 1. **Add a note to the release notes**: Describe the vulnerability, the affected and fixed versions, the advisory or CVE reference, and credit the reporter, if they agree.
 1. **Move it to published**: As soon as the fix version is public available, publish the advisory and move it to published.
