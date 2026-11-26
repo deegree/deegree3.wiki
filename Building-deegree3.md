@@ -3,7 +3,7 @@ This page describes how to build deegree3 from the command line.
 # System requirements
 
 * Compatible JDK 17 ([OpenJDK 17](https://adoptium.net/de/temurin/releases/?package=jdk&version=17))
-* [Apache Maven 3.9.9 or higher](http://maven.apache.org)
+* [Apache Maven 3.10.0 or higher](http://maven.apache.org)
 * [Git 2.40.1 or higher](https://git-scm.com/)
 
 # Cloning the deegree3 repository
@@ -44,6 +44,8 @@ mvn install
 ```
 
 This will build deegree-webservices and all dependent deegree3 modules. You can find the deegree-webservices artifacts in ``deegree-services/deegree-webservices/target``.
+
+*Hint:* Starting with deegree 3.6.16 the Maven build uses [Maven remote repository filtering (RRF)](https://maven.apache.org/resolver/remote-repository-filtering.html). So, if you encounter any build issue where a dependency or plugin artifact can not be downloaded or found in the repositories, inspect the configuration in the `.mvn` sub-directory (see PR https://github.com/deegree/deegree3/pull/2063 for more information). You may disable the filtering by setting it to `-Daether.remoteRepositoryFilter.prefixes=false`.
 
 # List of Maven profiles
 
