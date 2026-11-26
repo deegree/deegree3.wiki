@@ -42,6 +42,11 @@ Invoke Maven to start the build process:
 ```bash
 mvn install
 ```
+or using the Maven wrapper:
+
+```bash
+./mvnw install
+```
 
 This will build deegree-webservices and all dependent deegree3 modules. You can find the deegree-webservices artifacts in ``deegree-services/deegree-webservices/target``.
 
