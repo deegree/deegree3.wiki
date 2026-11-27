@@ -27,7 +27,9 @@ Main goal for this code sprint is to start with deegree webservices and ogcapi w
 - Please get in contact with the TMC if you would like to participate in person (seats are limited).
 
 ## Meeting Minutes
-- TBD
+- [2026-11-25](tmc-meeting-minutes-20261125)
+- [2026-11-26](tmc-meeting-minutes-20261126)
+- [2026-11-27](tmc-meeting-minutes-20261127)
 
 ## Outcome and report
 - TBD
