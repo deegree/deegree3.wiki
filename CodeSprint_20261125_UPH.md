@@ -33,6 +33,7 @@ Main goal for this code sprint is to start with deegree webservices and ogcapi w
 
 ## Outcome and report
 - Issue board: https://github.com/orgs/deegree/projects/10/views/1
+- released [deegree 3.6.16](https://github.com/deegree/deegree3/releases/tag/deegree-3.6.16) full of deadly needed bug fixes and an improved build process
 
 ## Acknowledgements
 We want to thank the sponsors of this year’s Community Code Sprint: The [FOSSGIS e.V.](https://www.fossgis.de). And additional thanks to all companies that supported this event by allowing their employees to participate!
