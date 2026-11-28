@@ -1,4 +1,4 @@
-#  Community Code Sprint 15-17th October 2025 at  Unperfekthaus, Essen, Germany
+#  Community Code Sprint 15-17th October 2025 at Unperfekthaus, Essen, Germany
 
 ## Mission
 
