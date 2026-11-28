@@ -10,8 +10,8 @@ Main goal for this code sprint is to start with deegree webservices and ogcapi w
 ## Location
 - [Unperfekthaus](https://www.uph.de/), Friedrich-Ebert-Str. 18-26, 45127 Essen, Germany. [OSM](https://www.openstreetmap.org/search?query=unperfekthaus#map=19/51.45885/7.00688)
    - Wed, 25 Nov – Seminar Room 304, full day, starting at 10:00 a.m.
-   - Thu, 26 Nov – Seminar Room 104, full day, starting at 9:00 a.m.
-   - Fri, 27 Nov – Seminar Room 104, half day, starting at 9:00 a.m.
+   - Thu, 26 Nov – Seminar Room 102, full day, starting at 9:00 a.m.
+   - Fri, 27 Nov – Seminar Room 102, half day, starting at 9:00 a.m.
 
 ## Accommodation
 - Please organize the accommodation yourself.
@@ -32,6 +32,6 @@ Main goal for this code sprint is to start with deegree webservices and ogcapi w
 - [2026-11-27](tmc-meeting-minutes-20261127)
 
 ## Outcome and report
-- TBD
+- Issue board: https://github.com/orgs/deegree/projects/10/views/1
 
 ## Acknowledgements
