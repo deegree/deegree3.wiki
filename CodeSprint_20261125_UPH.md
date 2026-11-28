@@ -35,3 +35,4 @@ Main goal for this code sprint is to start with deegree webservices and ogcapi w
 - Issue board: https://github.com/orgs/deegree/projects/10/views/1
 
 ## Acknowledgements
+We want to thank the sponsors of this year’s Community Code Sprint: The [FOSSGIS e.V.](https://www.fossgis.de). And additional thanks to all companies that supported this event by allowing their employees to participate!
