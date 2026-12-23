@@ -20,7 +20,7 @@ timeline
     2018 : 3.3 EOL : 3.4 GA
     2023 : 3.4 EOL : 3.5 GA
     2025 : 3.5 EOL : 3.6 GA
-    2026 : 3.6 EOL : 3.7 GA
+    2027 : 3.6 EOL : 3.7 GA
 ```
 
 ## Support Matrix
